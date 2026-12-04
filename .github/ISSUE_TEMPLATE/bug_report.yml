@@ -10,7 +10,7 @@ body:
 
         > *"File a bug report for this issue"*
 
-        The **filing-bug-reports** skill captures environment details, reproduction steps, error output, and minimal reproductions automatically. Paste the generated report below.
+        The **simulink-file-toolkit-bug-report** skill captures environment details, reproduction steps, error output, and minimal reproductions automatically. Paste the generated report below.
 
   - type: textarea
     id: skill-report

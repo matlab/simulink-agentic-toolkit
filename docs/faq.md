@@ -35,7 +35,7 @@ For each warning or failure, `satk_doctor` provides a suggested corrective actio
 | GitHub Copilot CLI | In a terminal, run `copilot mcp list` | Run `/skills list` |
 | OpenAI Codex | In a terminal, run `codex mcp list` | Ask the agent to list its skills |
 
-The list includes the `matlab` MCP server with tools such as `model_overview`, `model_read`, `model_edit`, `model_query_params`, `model_resolve_params`, and `model_test`. For skills, look for the Model-Based Design skills (for example, `building-simulink-models`, `testing-simulink-models`, `simulating-simulink-models`).
+The list includes the `matlab` MCP server with tools such as `model_overview`, `model_read`, `model_edit`, `model_query_params`, `model_resolve_params`, and `model_test`. For skills, look for the Model-Based Design skills (for example, `simulink-build-model`, `simulink-test-model`, `simulink-simulate-model`).
 
 **Common fixes for failures:**
 
@@ -46,7 +46,7 @@ The list includes the `matlab` MCP server with tools such as `model_overview`, `
 - **MATLAB MCP Server or Model-Based Design skills are unavailable:** Run `agentic-toolkit-installer configure`, then restart your agent.
 
 
-## Skill: testing-simulink-models
+## Skill: simulink-test-model
 
 ### Why Does the Toolkit Use Gherkin for Test Authoring?
 

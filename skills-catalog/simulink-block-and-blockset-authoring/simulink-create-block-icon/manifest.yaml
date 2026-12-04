@@ -3,7 +3,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "0.1.1"
+version: "0.1.2"
 human-description: Create and register dynamic SVG icons on Simulink blocks.
 matlab-release: ">=R2026a"
 required-tools:

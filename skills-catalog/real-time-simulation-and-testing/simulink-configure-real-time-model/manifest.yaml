@@ -2,7 +2,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "1.0"
+version: "1.0.1"
 human-description: Configure a Simulink model for Simulink Real-Time code generation, including system target file selection, fixed-step solver settings, and SLRT build options.
 matlab-release: ">=R2026a"
 required-tools:

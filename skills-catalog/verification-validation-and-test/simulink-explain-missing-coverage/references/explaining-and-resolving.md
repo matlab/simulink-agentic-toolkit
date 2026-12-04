@@ -108,7 +108,7 @@ linked + uncovered = "untested but required."
   `AND` that should be `OR`) → present the change and its intent; apply only on explicit
   approval, never silently to the original.
 - **New test** for testable outcomes → this skill *recommends the scenario in words*; it
-  does not author the test. Hand off to `testing-simulink-models` to build it.
+  does not author the test. Hand off to `simulink-test-model` to build it.
 
 ----
 

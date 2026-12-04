@@ -13,7 +13,7 @@ description: >
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Checking Rapid Accelerator Compatibility
@@ -28,7 +28,7 @@ Statically analyze a Simulink model for all raccel incompatibilities in one pass
 
 ## When NOT to Use
 
-- Model is only intended for Normal or Accelerator mode — use `simulating-simulink-models` instead
+- Model is only intended for Normal or Accelerator mode — use `simulink-simulate-model` instead
 - User is debugging a runtime error (model builds fine but crashes) — **exception**: if the model crashes in raccel, run this check anyway; the root cause may be a static incompatibility that manifests as a runtime crash
 - Issue is purely a compiler/toolchain problem (not model content)
 - General code generation for GRT/ERT targets (not raccel-specific)

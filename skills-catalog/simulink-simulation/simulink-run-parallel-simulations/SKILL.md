@@ -6,7 +6,7 @@ description: >-
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.1"
+  version: "1.1.1"
 ---
 
 # Running Multiple Simulations in Parallel
@@ -22,9 +22,9 @@ Set up and run parallel simulations with `parsim`, `batchsim`, or `simulink.mult
 
 ## When NOT to Use
 
-- Single simulation → `simulating-simulink-models`
-- Pass/fail tests → `testing-simulink-models`
-- Model editing → `building-simulink-models`
+- Single simulation → `simulink-simulate-model`
+- Pass/fail tests → `simulink-test-model`
+- Model editing → `simulink-build-model`
 
 
 ## Prerequisites

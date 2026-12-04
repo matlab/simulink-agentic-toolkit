@@ -50,9 +50,9 @@
     {
       "title": "Generate formal requirements and validate",
       "prompt": "Create formal requirements for how the system detects and corrects yaw instability — from sensing through to brake actuation. Use the generating requirements skill to create them in the appropriate format, and validate them.",
-      "notes": "Key demo moment: Agent synthesizes its model understanding into formal, machine-parseable requirements spanning multiple subsystems. Agent loads the generate-requirement-drafts skill, detects whether Requirements Toolbox is available, and routes accordingly: slreq path creates .slreqx with traceability links to model blocks; YAML path generates a structured requirements YAML file and validates it parses correctly.",
+      "notes": "Key demo moment: Agent synthesizes its model understanding into formal, machine-parseable requirements spanning multiple subsystems. Agent loads the simulink-draft-requirements skill, detects whether Requirements Toolbox is available, and routes accordingly: slreq path creates .slreqx with traceability links to model blocks; YAML path generates a structured requirements YAML file and validates it parses correctly.",
       "look_for": [
-        "Agent loads generate-requirement-drafts skill",
+        "Agent loads simulink-draft-requirements skill",
         "Agent probes for Requirements Toolbox availability",
         "Requirements span sensing, control law, and actuation (not just one subsystem)",
         "Requirements are specific and testable with threshold values",
@@ -73,9 +73,9 @@
       "simulink_cli"
     ],
     "skills": [
-      "building-simulink-models",
-      "testing-simulink-models",
-      "generate-requirement-drafts"
+      "simulink-build-model",
+      "simulink-test-model",
+      "simulink-draft-requirements"
     ],
     "good_looks_like": [
       "Agent provides a clear, multi-level explanation of the model (system → subsystem → algorithm)",

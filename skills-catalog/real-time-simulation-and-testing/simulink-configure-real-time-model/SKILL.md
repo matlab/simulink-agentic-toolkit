@@ -4,7 +4,7 @@ description: Configure a Simulink model for Simulink Real-Time code generation a
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Configure Simulink Real-Time Models
@@ -132,7 +132,7 @@ After Step 6, `SolverType` is already `Fixed-step` — skip it. After a manual o
 
 Set `FixedStep` only to a value the user gave; otherwise preserve the current value unless it is invalid. `auto` infers the fundamental sample time from the model. Solver choice depends on the model: `FixedStepDiscrete` for a fully discrete model, `ode1`/`ode3`/`ode4` when continuous states are present, or `FixedStepAuto` to let Simulink choose.
 
-Do not switch continuous to discrete dynamics, change solver order, or change the base rate as a silent cleanup — those change numerical behavior, real-time load, and test results. Involve the user when the tradeoff is not obvious; for structured regression checks, use `testing-simulink-models`.
+Do not switch continuous to discrete dynamics, change solver order, or change the base rate as a silent cleanup — those change numerical behavior, real-time load, and test results. Involve the user when the tradeoff is not obvious; for structured regression checks, use `simulink-test-model`.
 
 ### 9. Preserve User Intent Around Stop Time
 

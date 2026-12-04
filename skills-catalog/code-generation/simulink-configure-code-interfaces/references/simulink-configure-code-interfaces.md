@@ -13,7 +13,7 @@ Ordered steps for taking a model that has no code mappings all the way to genera
 1. **Configure the model for code generation** *(prerequisite — NOT this skill; use the `simulink-configure-model-for-code-generation` skill)*
    Set the ERT target and any hardware/optimization/objective settings first. Full interface functionality requires `SystemTargetFile = "ert.tlc"`. If this is not done, do it before anything below.
 
-   *If the algorithm itself still needs structural work (adding/wiring blocks, subsystems, ports) — NOT this skill; use the `building-simulink-models` skill (skills-catalog/model-based-design-core) before configuring interfaces.*
+   *If the algorithm itself still needs structural work (adding/wiring blocks, subsystems, ports) — NOT this skill; use the `simulink-build-model` skill (skills-catalog/model-based-design-core) before configuring interfaces.*
 
 2. **Decide the interface mode** — Data Interface or Service Interface (see *Mode Selection*). Default to Data Interface when ambiguous. *(this skill)*
 

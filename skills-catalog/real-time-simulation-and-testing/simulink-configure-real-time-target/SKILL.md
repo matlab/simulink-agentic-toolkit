@@ -4,7 +4,7 @@ description: Manage Simulink Real-Time target computers from MATLAB — list ava
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Configuring Simulink Real-Time Targets
@@ -30,7 +30,7 @@ If the task crosses one of these lines, **STOP and load the named skill first** 
 - **Model configuration** — system target file, fixed-step solver, Simulink Real-Time options → `simulink-configure-real-time-model`.
 - **Application build, run, and tuning** — `slbuild`, `load(tg, app)`, `start`, `stop`, `tg.Stimulation`, `setStopTime`, `getparam`, `setparam`, `getsignal`, runtime parameters, recording, file logs, live streaming → `simulink-run-real-time-application`.
 - **Signal capture** — `slrealtime.Instrument`, `addForFileLog`, `addForSDI`, `addForMATLAB` → `simulink-instrument-real-time-application`.
-- **Model-level tests** — Gherkin `.feature` files, `model_test` → `testing-simulink-models`. `slrealtime.testSetup` here is a connectivity check, not a model test.
+- **Model-level tests** — Gherkin `.feature` files, `model_test` → `simulink-test-model`. `slrealtime.testSetup` here is a connectivity check, not a model test.
 - **I/O networks on the target** (CAN, EtherCAT) — application-level.
 
 ## Prerequisites

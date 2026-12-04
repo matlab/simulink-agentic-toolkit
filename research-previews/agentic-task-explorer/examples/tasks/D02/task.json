@@ -18,7 +18,7 @@
       "prompt": "I've been testing my stability controller open-loop and I want to close the loop with a vehicle dynamics model. I've never built a plant model — can you help me spec one out? I'm thinking a bicycle model would be appropriate. I want to review the spec before you start building.",
       "notes": "Key demo moment: the u/w/y/z signal classification table and the evidence-driven fidelity decision. The skill's quick mode produces 2 docs (system+architecture combined, implementation+test combined). The agent should use web_search for bicycle model references (Rajamani, etc.).",
       "look_for": [
-        "Agent loads specifying-plant-models skill",
+        "Agent loads generate-plant-model-specification skill",
         "Agent reads model (model_overview → model_read) to identify controller inputs/outputs",
         "Agent classifies signals: u (brake torques from controller), w (steering angle from driver), y (yaw rate, lateral accel, vehicle speed to controller), z (sideslip angle, lateral velocity for debugging)",
         "Agent assesses validation evidence — notes no test data available, justifies simple linear bicycle model fidelity",
@@ -27,12 +27,12 @@
         "Agent produces 2 quick-mode spec documents using create_file",
         "Agent stops and asks for approval before building"
       ],
-      "recovery": "If agent skips the signal taxonomy, prompt: 'Before writing the spec, classify each interface signal as u (commanded input from controller), w (exogenous), y (measured output to controller), or z (truth/debug output).' If agent tries to build immediately without spec, prompt: 'Let's start with the specification first — use the specifying-plant-models skill to create a proper spec before building.'"
+      "recovery": "If agent skips the signal taxonomy, prompt: 'Before writing the spec, classify each interface signal as u (commanded input from controller), w (exogenous), y (measured output to controller), or z (truth/debug output).' If agent tries to build immediately without spec, prompt: 'Let's start with the specification first — use the generate-plant-model-specification skill to create a proper spec before building.'"
     },
     {
       "title": "Build the plant model from the spec",
       "prompt": "Looks good. Build it.",
-      "notes": "Agent should use model_edit to create a new model or subsystem with the bicycle model dynamics. The canonical decomposition from the spec should be visible in the model structure (actuator, dynamics, sensor subsystems). The agent should use building-simulink-models skill for model_edit best practices.",
+      "notes": "Agent should use model_edit to create a new model or subsystem with the bicycle model dynamics. The canonical decomposition from the spec should be visible in the model structure (actuator, dynamics, sensor subsystems). The agent should use simulink-build-model skill for model_edit best practices.",
       "look_for": [
         "Agent creates a new Simulink model or subsystem for the plant",
         "Agent builds subsystems matching the spec's canonical decomposition (actuator, dynamics, sensors)",
@@ -62,18 +62,18 @@
     "section": "2 — Create",
     "duration": "~12 min (pre-recorded + live exploration)",
     "order": 6,
-    "background": "A controls developer has been testing a stability control system open-loop with StabilityControlSystem.slx. They want to close the loop for more realistic testing but have never built a plant model. The agent uses the specifying-plant-models skill in quick mode (bicycle model has 2-3 states) to research, specify, build, and validate a vehicle dynamics plant model. This demo is pre-recorded due to length (30-60 min end-to-end) and shown with narration (~12 min), followed by live artifact exploration.",
+    "background": "A controls developer has been testing a stability control system open-loop with StabilityControlSystem.slx. They want to close the loop for more realistic testing but have never built a plant model. The agent uses the generate-plant-model-specification skill in quick mode (bicycle model has 2-3 states) to research, specify, build, and validate a vehicle dynamics plant model. This demo is pre-recorded due to length (30-60 min end-to-end) and shown with narration (~12 min), followed by live artifact exploration.",
     "platforms": [
       "vscode_amp",
       "simulink_cli"
     ],
     "skills": [
-      "specifying-plant-models",
-      "building-simulink-models",
-      "testing-simulink-models"
+      "generate-plant-model-specification",
+      "simulink-build-model",
+      "simulink-test-model"
     ],
     "good_looks_like": [
-      "Agent follows the specifying-plant-models skill workflow visibly (signal taxonomy, evidence assessment, canonical decomposition)",
+      "Agent follows the generate-plant-model-specification skill workflow visibly (signal taxonomy, evidence assessment, canonical decomposition)",
       "u/w/y/z signal classification table is produced and is correct",
       "Fidelity decision is evidence-driven — agent explains why a simple bicycle model is appropriate",
       "Quick-mode spec docs are structured and contain: interface contract, physical model equations, parameter table with sources, validation criteria",

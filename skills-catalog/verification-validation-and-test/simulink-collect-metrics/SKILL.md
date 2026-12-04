@@ -12,7 +12,7 @@ description: >
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Collect Quality Metrics
@@ -33,8 +33,8 @@ Assess the quality and completeness of model edits and testing work using `metri
 - No MATLAB project is open — `metric.Engine` requires an open project
 - Writing or running tests — use `matlab-testing`
 - Static code analysis or coding standards — use `matlab-review-code`
-- Model Advisor compliance checks — use `checking-model-compliance`
-- Building or editing Simulink models — use `building-simulink-models`
+- Model Advisor compliance checks — use `model-advisor-check-model-compliance`
+- Building or editing Simulink models — use `simulink-build-model`
 - Digital thread configuration (`digitalthread.settings`)
 - Requirements authoring (`slreq` APIs)
 - Custom metric authoring (writing new metric algorithms)

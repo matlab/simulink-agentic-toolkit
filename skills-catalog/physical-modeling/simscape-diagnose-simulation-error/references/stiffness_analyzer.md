@@ -69,7 +69,7 @@ tau = 1 / abs(stiffest.stiffness);             % decay time constant
 ```
 
 If `simError` is not empty, report it to the user, then continue with `data`.
-See Stiffness path, Step 5 in SKILL.md to turn the rows into a fix.
+See Step 5 of the Stiffness path to turn the rows into a fix.
 
 ---
 

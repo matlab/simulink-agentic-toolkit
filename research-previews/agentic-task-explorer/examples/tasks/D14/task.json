@@ -50,8 +50,8 @@
       "simulink_cli"
     ],
     "skills": [
-      "building-simulink-models",
-      "testing-simulink-models"
+      "simulink-build-model",
+      "simulink-test-model"
     ],
     "good_looks_like": [
       "Agent correctly identifies the diagonal vs lateral wiring bug in Mux4 (blk_128)",

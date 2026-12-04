@@ -41,8 +41,8 @@
       "simulink_cli"
     ],
     "skills": [
-      "building-simulink-models",
-      "testing-simulink-models"
+      "simulink-build-model",
+      "simulink-test-model"
     ],
     "good_looks_like": [
       "1-D Lookup Table block: VehicleSpeedCtrl input → derating factor (0.3 / 1.0 / 0.6)",

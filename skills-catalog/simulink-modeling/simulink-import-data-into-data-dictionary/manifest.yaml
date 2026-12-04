@@ -1,0 +1,28 @@
+# Copyright 2026 The MathWorks, Inc.
+# manifest.yaml — Tooling metadata for simulink-import-data-into-data-dictionary
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: product-specific
+version: "1.0"
+human-description: Import external data files (for example JSON, Excel, or CSV) into a Simulink Data Dictionary — guided field mapping, validation, Design Data and Architecture Data routing, and code generation property selection.
+matlab-release: ">=R2023b"
+required-tools:
+  - evaluate_matlab_code
+  - model_edit
+required-skills: []
+reference-files:
+  - assets/code_preview_functions.m
+  - references/archdata_api.md
+  - references/ingest_examples.md
+  - references/matlab_api.md
+  - references/model_attachment.md
+  - references/script_generation.md
+  - references/storage_classes.md
+  - references/validation_rules.md
+required-products:
+  - Simulink
+  - Simulink Coder
+  - Embedded Coder
+  - System Composer
+optional-products: []
+toolkit: simulink-agentic-toolkit

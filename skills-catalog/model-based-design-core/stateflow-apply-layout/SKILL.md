@@ -10,7 +10,7 @@ description: >
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "2.4.0"
+  version: "2.4.1"
 ---
 
 # Apply Stateflow Layout
@@ -34,7 +34,7 @@ Apply auto-layout to Stateflow subviewers using `applySFAutolayout`. Use after A
 ## When NOT to Use
 
 - Arranging Simulink **blocks** in a block diagram — that is `model_edit`'s `layout_mode`, not this skill
-- Creating or editing Stateflow objects (states, transitions, junctions) — use `building-simulink-models` skill
+- Creating or editing Stateflow objects (states, transitions, junctions) — use `simulink-build-model` skill
 - Querying chart structure without modification
 - Re-arranging a diagram that `model_edit` just laid out for you (see below)
 

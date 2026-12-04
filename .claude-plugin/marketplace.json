@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "model-based-design-core",
-      "version": "0.13.0",
+      "version": "0.15.0",
       "description": "Foundational Model-Based Design capabilities for the Simulink product family",
       "author": {
         "name": "MathWorks"
@@ -20,7 +20,7 @@
     },
     {
       "name": "model-based-system-engineering",
-      "version": "0.3.3",
+      "version": "0.4.1",
       "description": "Model-Based Systems Engineering capabilities for System Composer architecture models",
       "author": {
         "name": "MathWorks"
@@ -33,7 +33,7 @@
     },
     {
       "name": "verification-validation-and-test",
-      "version": "0.8.4",
+      "version": "0.9.0",
       "description": "Author custom Model Advisor checks, run compliance reviews against industry standards (MISRA, MAB, ISO 26262, DO-178C, AUTOSAR, SLCI), author persistent, requirement-traceable Simulink Test cases, inject faults for robustness testing, perform safety analysis (FMEA, FHA, FTA), detect design errors with root cause analysis using Simulink Design Verifier, fix SLDV incompatibilities, explain missing coverage objectives, and collect quality metrics (maintainability, complexity, testing, coverage) using metric.Engine",
       "author": {
         "name": "MathWorks"
@@ -46,7 +46,7 @@
     },
     {
       "name": "code-generation",
-      "version": "0.7.3",
+      "version": "0.8.0",
       "description": "Prepare Simulink models for production code generation, including single-precision conversion, optimizing generated embedded code for runtime, memory, and MISRA compliance, configuring Embedded Coder deployment settings, and customizing A2L calibration files",
       "author": {
         "name": "MathWorks"
@@ -58,8 +58,21 @@
       "skills": "./"
     },
     {
+      "name": "code-verification",
+      "version": "0.1.0",
+      "description": "Check the code generated from Simulink models with Polyspace Bug Finder and Polyspace Code Prover, and trace each finding to its block",
+      "author": {
+        "name": "MathWorks"
+      },
+      "keywords": ["simulink", "polyspace", "bug-finder", "code-prover", "generated-code", "misra", "cert", "cwe", "autosar", "static-analysis"],
+      "source": "./skills-catalog/code-verification",
+      "category": "development",
+      "strict": false,
+      "skills": "./"
+    },
+    {
       "name": "simulink-simulation",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "description": "Create input signal datasets, import data into the Simulation Data Inspector, run multiple Simulink simulations and check Rapid Accelerator compatibility for Simulink model simulation",
       "author": {
         "name": "MathWorks"
@@ -72,12 +85,12 @@
     },
     {
       "name": "simulink-modeling",
-      "version": "0.2.0",
-      "description": "Configure and integrate C/C++ and Python code into Simulink models via C Function and Python Code blocks",
+      "version": "0.4.0",
+      "description": "Configure and integrate C/C++ and Python code into Simulink models via C Function and Python Code blocks, and import external data into Simulink Data Dictionaries",
       "author": {
         "name": "MathWorks"
       },
-      "keywords": ["simulink", "c-function", "custom-code", "legacy-code", "cpp", "python", "python-code", "integration"],
+      "keywords": ["simulink", "c-function", "custom-code", "legacy-code", "cpp", "python", "python-code", "integration", "data-dictionary", "sldd"],
       "source": "./skills-catalog/simulink-modeling",
       "category": "development",
       "strict": false,
@@ -85,7 +98,7 @@
     },
     {
       "name": "control-systems",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "description": "Control system design and analysis for Simulink models",
       "author": {
         "name": "MathWorks"
@@ -98,7 +111,7 @@
     },
     {
       "name": "simulink-environment-fundamentals",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "description": "Core Simulink environment capabilities, including discovering shipped example models",
       "author": {
         "name": "MathWorks"
@@ -111,7 +124,7 @@
     },
     {
       "name": "signal-processing",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Frame-based streaming DSP models in Simulink using DSP System Toolbox — correct block selection, frame configuration, tunable filters, buffering, multirate, variable-rate decimation",
       "author": {
         "name": "MathWorks"
@@ -124,7 +137,7 @@
     },
     {
       "name": "physical-modeling",
-      "version": "0.2.0",
+      "version": "0.4.0",
       "description": "Model, simulate, and analyze multidomain physical systems with the Simscape product family",
       "author": {
         "name": "MathWorks"
@@ -137,7 +150,7 @@
     },
     {
       "name": "real-time-simulation-and-testing",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Configure, deploy, and run Simulink models on real-time target computers with Simulink Real-Time",
       "author": {
         "name": "MathWorks"
@@ -150,7 +163,7 @@
     },
     {
       "name": "simulink-block-and-blockset-authoring",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "description": "Author the appearance of custom Simulink blocks, such as dynamic SVG block icons",
       "author": {
         "name": "MathWorks"
@@ -163,7 +176,7 @@
     },
     {
       "name": "aerospace",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Aerospace skills for Simulink models using Aerospace Blockset",
       "author": {
         "name": "MathWorks"

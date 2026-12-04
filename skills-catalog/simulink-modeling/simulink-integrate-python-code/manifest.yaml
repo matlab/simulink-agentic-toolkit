@@ -2,7 +2,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "1.0"
+version: "1.0.1"
 human-description: Run and integrate Python code inside a Simulink model with the Python Code block.
 matlab-release: ">=R2025a"
 toolkit: simulink-agentic-toolkit

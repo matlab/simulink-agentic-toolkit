@@ -4,7 +4,7 @@ description: Sanitize and anonymize a Simulink model for external sharing. Use w
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Sanitize Model
@@ -20,8 +20,8 @@ Produces a self-contained, anonymized copy with all proprietary content removed.
 ## When NOT to Use
 
 - Simply sharing a model internally — no sanitization needed
-- Model editing/building — use `building-simulink-models`
-- Model testing/simulation — use `testing-simulink-models` or `simulating-simulink-models`
+- Model editing/building — use `simulink-build-model`
+- Model testing/simulation — use `simulink-test-model` or `simulink-simulate-model`
 
 ---
 

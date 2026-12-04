@@ -2,7 +2,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "2.2.0"
+version: "2.2.1"
 human-description: Configure Simulink models for ERT, GRT, or AUTOSAR code generation.
 matlab-release: ">=R2023b"
 required-tools:

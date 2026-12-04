@@ -1,0 +1,23 @@
+# Copyright 2026 The MathWorks, Inc.
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: product-specific
+version: "1.0"
+human-description: Justify Polyspace findings on generated code in the Simulink model or the results.
+matlab-release: ">=R2024a"
+toolkit: simulink-agentic-toolkit
+required-products:
+  - Simulink
+  - Embedded Coder
+  - Simulink Coder
+  - MATLAB Coder
+  - Polyspace Bug Finder
+  - Polyspace Code Prover
+optional-products: []
+required-tools:
+  - evaluate_matlab_code
+  - model_query_params
+  - model_edit
+required-skills:
+  - polyspace-analyze-generated-code
+reference-files: []

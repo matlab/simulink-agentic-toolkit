@@ -5,6 +5,8 @@ This page shows you how to configure and troubleshoot the Simulink® Agentic Too
 
 Use the [Agentic Toolkit Installer](https://github.com/matlab/agentic-toolkit-installer) to install and configure the toolkit.
 
+If the installer does not support your agent, use the installer to install the toolkit, and then configure your agent manually. For instructions, see [Manual Coding Agent Setup](Manual-Coding-Agent-Setup.md).
+
 See the installer README for information about:
 
 - Checking requirements, including supported MATLAB versions, platforms, and AI coding agents
@@ -74,7 +76,7 @@ shareMATLABSession
 
 ## Report Bugs
 
-If you encounter a bug, use the **filing-bug-reports** skill to generate a report before opening a GitHub issue. Ask your agent:
+If you encounter a bug, use the **simulink-file-toolkit-bug-report** skill to generate a report before opening a GitHub issue. Ask your agent:
 
 ```
 File a bug report for this issue

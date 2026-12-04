@@ -28,7 +28,7 @@ skill-groups:
 
   - name: simulink-modeling
     display-name: "Simulink Modeling"
-    description: "Configuring and integrating C/C++ and Python code into Simulink models via C Function and Python Code blocks"
+    description: "Configuring and integrating C/C++ and Python code into Simulink models via C Function and Python Code blocks, and importing external data into Simulink Data Dictionaries"
     path: skills-catalog/simulink-modeling
     requires-products:
       - Simulink
@@ -78,6 +78,18 @@ skill-groups:
       - Simulink Coder
       - Embedded Coder
       - Fixed-Point Designer
+
+  - name: code-verification
+    display-name: "Code Verification"
+    description: "Polyspace Bug Finder and Code Prover analysis of the code generated from Simulink models"
+    path: skills-catalog/code-verification
+    requires-products:
+      - Simulink
+      - MATLAB Coder
+      - Simulink Coder
+      - Embedded Coder
+      - Polyspace Bug Finder
+      - Polyspace Code Prover
 
   - name: simulink-environment-fundamentals
     display-name: "Simulink Environment Fundamentals"

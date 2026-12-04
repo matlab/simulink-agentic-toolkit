@@ -89,7 +89,7 @@ This opens the workspace in VS Code with the model loaded. Paste the prompt into
     "order": 1,                              // Sort order (lower = first)
     "duration": "5-8 min",                   // Estimated time
     "background": "Context for the presenter.",
-    "skills": ["building-simulink-models"],   // Skills staged in workspace
+    "skills": ["simulink-build-model"],   // Skills staged in workspace
     "good_looks_like": ["Success criteria"],
     "recording": "https://...",              // Link to pre-recorded video
     "visible": true                          // false to hide from menu
@@ -114,7 +114,7 @@ Shared files (`$/`) are copied first; task-local files are copied second and ove
 
 ### presentation
 
-All fields are optional. Defaults: `skills` defaults to `["building-simulink-models", "testing-simulink-models", "generate-requirement-drafts"]`, `visible` defaults to `true`, everything else defaults to empty.
+All fields are optional. Defaults: `skills` defaults to `["simulink-build-model", "simulink-test-model", "simulink-draft-requirements"]`, `visible` defaults to `true`, everything else defaults to empty.
 
 Set `"visible": false` to hide a work-in-progress task from the menu while keeping it stageable by ID.
 

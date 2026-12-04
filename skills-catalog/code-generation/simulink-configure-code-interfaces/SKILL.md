@@ -5,7 +5,7 @@ description: Use the skill to control and verify the code interface configuratio
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Configuring Code Interfaces
@@ -36,7 +36,7 @@ target file (`SystemTargetFile = "grt.tlc"`), only basic configuration operation
 ## When NOT to Use
 
 - When configuring non-mapping-related aspects of the model for code generation (such as specifying the target platform, hardware, or objective). For these purposes, use the skill `simulink-configure-model-for-code-generation`.
-- When opening, editing, or building a model or its structure. For these purposes, use the skill `building-simulink-models`.
+- When opening, editing, or building a model or its structure. For these purposes, use the skill `simulink-build-model`.
 - When **customizing the exported A2L (ASAP2) calibration file** — COMPU_METHODs, GROUPs, STD_AXIS→COM_AXIS, BIT_OPERATIONs, or VARIANT_CODING. For these purposes, use the skill `simulink-customize-a2l` (`coder.asap2.*`). This skill owns the **model-side** calibration attributes that code mappings carry (`Export`, `CalibrationAccess`, `BitMask`, `CompuMethod`, `DisplayIdentifier`, `Format`) and that the A2L export then reads; it does not edit the A2L file.
 - When the code generation target is not C/C++ through Simulink Coder or Embedded Coder. For example, when it is one of these:
   - HDL Coder, which uses `hdlcoder.*` APIs and generates VHDL/Verilog.

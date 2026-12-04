@@ -1,0 +1,26 @@
+# Copyright 2026 The MathWorks, Inc.
+# manifest.yaml — Tooling metadata for system-composer-author-software-architecture
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: cross-product
+version: "0.1"
+human-description: Build System Composer software architecture models with functions, interfaces, and behavior models.
+matlab-release: ">=R2024b"
+toolkit: simulink-agentic-toolkit
+required-products:
+  - Simulink
+  - System Composer
+optional-products: []
+required-tools:
+  - model_read
+  - model_query_params
+  - model_edit
+  - model_check
+  - evaluate_matlab_code
+required-skills: []
+reference-files:
+  - references/software-architecture-workflow.md
+  - references/client-server-modeling.md
+  - references/export-function-models.md
+  - references/generated-behavior-models.md
+  - references/renaming-with-behavior-models.md

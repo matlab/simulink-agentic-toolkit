@@ -3,7 +3,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: cross-product
-version: "1.0"
+version: "1.0.1"
 human-description: Sanitize and anonymize a Simulink model for external sharing.
 matlab-release: ">=R2023a"
 toolkit: simulink-agentic-toolkit

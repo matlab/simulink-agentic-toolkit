@@ -14,12 +14,12 @@ description: >
   Real-Time/Speedgoat targets (simulink-configure-real-time-model), Classic
   AUTOSAR component mapping/ports/runnables/ARXML authoring
   (simulink-author-classic-autosar-swc), auditing a model against MISRA
-  guidelines (checking-model-compliance), or iterative optimization of
-  existing generated code (simulink-optimizing-embedded-code).
+  guidelines (model-advisor-check-model-compliance), or iterative optimization of
+  generated code (simulink-optimize-embedded-code).
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Configure a Simulink Model for Code Generation
@@ -35,17 +35,17 @@ Configure Simulink models for Embedded Coder (ERT), Simulink Coder (GRT rapid-pr
 
 ## When NOT to Use
 
-- Measure/apply/re-measure optimization of existing generated code → use `simulink-optimizing-embedded-code`
+- Measure/apply/re-measure optimization of existing generated code → use `simulink-optimize-embedded-code`
 - Simulink Real-Time, Speedgoat, Real-Time Linux, or HIL rigs → use `simulink-configure-real-time-model` (configure) and `simulink-run-real-time-application` (build/deploy)
 - Classic AUTOSAR SWC authoring (mappings, runnables, ports, IRVs, BSW callers, ARXML import/update) → use `simulink-author-classic-autosar-swc`
-- Checking or auditing MISRA or other guideline compliance, or fixing block-level violations → use `checking-model-compliance`
+- Checking or auditing MISRA or other guideline compliance, or fixing block-level violations → use `model-advisor-check-model-compliance`
 - Storage classes, function names/prototypes, Embedded Coder dictionaries → use `simulink-configure-code-interfaces`
-- Simulation-only tasks (running a model, tuning parameters, viewing signals) → use `simulating-simulink-models`
-- Test harness creation or coverage analysis → use `testing-simulink-models`
-- SLCI code-inspection readiness → use `slci-compatibility-analysis`
+- Simulation-only tasks (running a model, tuning parameters, viewing signals) → use `simulink-simulate-model`
+- Test harness creation or coverage analysis → use `simulink-test-model`
+- SLCI code-inspection readiness → use `simulink-code-inspector-check-compatibility`
 - Rapid Accelerator builds → use `simulink-check-rapid-accelerator-compatibility`
-- Double→single precision conversion → use `simulink-single-precision-conversion`
-- Integrating legacy C/C++ code into a model → use `simulink-use-c-function-block`
+- Double→single precision conversion → use `simulink-convert-to-single-precision`
+- Integrating legacy C/C++ code into a model → use `simulink-configure-c-function-block`
 - GRT shared-library variants (`grt_malloc.tlc` + manual `-shared -fPIC` linking) — no clean happy path; out of scope
 - MISRA on GRT (pick ERT if MISRA is required) or AUTOSAR on GRT — see the GRT refusal rule below
 - DDS (Data Distribution Service) or ROS targets — out of scope

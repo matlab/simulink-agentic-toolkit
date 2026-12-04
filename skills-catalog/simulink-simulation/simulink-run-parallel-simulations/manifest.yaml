@@ -2,7 +2,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "1.1"
+version: "1.1.1"
 human-description: Run multiple Simulink simulations in parallel with parsim, batchsim, and DesignStudy.
 matlab-release: ">=R2023a"
 toolkit: simulink-agentic-toolkit

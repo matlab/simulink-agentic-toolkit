@@ -4,7 +4,7 @@ description: "Create and register Simulink block icons programmatically. Use whe
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # Simulink Block Icon Creator
@@ -22,8 +22,8 @@ Use this skill when the user wants to create, design, or register a graphical ic
 
 ## When NOT to Use
 
-- Editing a model's structure, parameters, ports, or connections (adding/wiring/deleting blocks, changing block parameters, Stateflow internals) — that is model building, not icon appearance (e.g. `building-simulink-models`, if available).
-- Registering or configuring `.slx` block libraries for model building — that is library setup, not icon creation (e.g. `setup-custom-libraries`, if available).
+- Editing a model's structure, parameters, ports, or connections (adding/wiring/deleting blocks, changing block parameters, Stateflow internals) — that is model building, not icon appearance (e.g. `simulink-build-model`, if available).
+- Registering or configuring `.slx` block libraries for model building — that is library setup, not icon creation (e.g. `simulink-setup-custom-libraries`, if available).
 
 **Mixed requests.** If a request also needs something outside icon authoring (e.g. a port that
 doesn't exist yet), tell the user up front that this part is out of this skill's scope. If they

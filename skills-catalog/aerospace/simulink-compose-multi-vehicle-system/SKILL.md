@@ -15,7 +15,7 @@ description: >
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.2"
+  version: "1.2.1"
 ---
 
 # Compose Multi-Vehicle Systems
@@ -44,16 +44,16 @@ needs R2026b or later and stop.
 
 | Companion skill | Skill group | Delegate for |
 |-----------------|-------------|--------------|
-| `building-simulink-models` | Model-Based Design Core | Block placement, wiring, bus configuration, data dictionary API |
-| `building-architecture-models` | Model-Based System Engineering | System Composer models, components, ports |
-| `managing-simulink-projects` | Model-Based Design Core | MATLAB Project creation, paths, startup and shutdown |
-| `simulating-simulink-models` | Model-Based Design Core | Running `sim`, `SimulationInput`, logged data |
+| `simulink-build-model` | Model-Based Design Core | Block placement, wiring, bus configuration, data dictionary API |
+| `system-composer-build-architecture-model` | Model-Based System Engineering | System Composer models, components, ports |
+| `simulink-manage-project` | Model-Based Design Core | MATLAB Project creation, paths, startup and shutdown |
+| `simulink-simulate-model` | Model-Based Design Core | Running `sim`, `SimulationInput`, logged data |
 | `simulink-run-parallel-simulations` | Simulink Simulation | Parameter sweeps with `parsim`, `batchsim`, `DesignStudy` |
-| `testing-simulink-models` | Verification, Validation & Test | Test harnesses and regression tests |
+| `simulink-test-model` | Verification, Validation & Test | Test harnesses and regression tests |
 
 Model-Based Design Core installs by default. If a companion skill from another group is not
 installed, name the group to install. For example, scenes with three or more vehicles use
-`building-architecture-models` from Model-Based System Engineering.
+`system-composer-build-architecture-model` from Model-Based System Engineering.
 
 ## Workflow
 
@@ -209,7 +209,7 @@ Run these checks through the MCP tools after you build or change a model.
 | Frame consistency | `model_query_params` with `params: ["actorFrame"]` on every actor block. All values must match | After you add or change an actor |
 | Trajectory | Plot `xNorth` against `yEast` for each trajectory | Before wiring |
 | Compile | `evaluate_matlab_code`: `mdl([],[],[],'compile'); mdl([],[],[],'term')` | After wiring buses |
-| Simulation | Run through `simulating-simulink-models` and plot each vehicle's path | After compile passes |
+| Simulation | Run through `simulink-simulate-model` and plot each vehicle's path | After compile passes |
 | Mission intent | Compare simulated results against numbers you wrote down before the build | Before you report complete |
 
 **Mission intent.** Before you build, write down the numbers the scenario must

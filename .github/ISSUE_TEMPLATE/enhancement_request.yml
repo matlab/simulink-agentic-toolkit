@@ -21,7 +21,7 @@ body:
     attributes:
       label: Relevant Skill or MCP Tool
       description: "Which skill or MCP tool is this related to, if any?"
-      placeholder: "e.g., model-based-design-core:testing-simulink-models, model_edit"
+      placeholder: "e.g., model-based-design-core:simulink-test-model, model_edit"
     validations:
       required: false
 

@@ -3,7 +3,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: product-specific
-version: "0.2"
+version: "0.3.1"
 human-description: Diagnose and fix Simscape simulation errors and solver warnings.
 matlab-release: ">=R2023a"
 required-tools:

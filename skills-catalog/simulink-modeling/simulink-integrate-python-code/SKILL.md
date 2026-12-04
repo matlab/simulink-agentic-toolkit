@@ -13,7 +13,7 @@ description: |
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Python Code Block Reference
@@ -51,7 +51,7 @@ state.
 - Pure MATLAB-side Python calls with no model involved — use `py.*` directly, no block needed
 - MATLAB Function blocks or S-Functions — those are different mechanisms
 - Running a pretrained deep-learning model (PyTorch/TensorFlow/ONNX) — use the Deep Learning Toolbox *Model Predict* blocks (PyTorch/TensorFlow/ONNX/Custom Python Model Predict), which run via Python co-execution and are configured through the block's model-file tabs, not `SymbolSpec`
-- General Simulink model construction unrelated to Python — use the `building-simulink-models` skill
+- General Simulink model construction unrelated to Python — use the `simulink-build-model` skill
 
 ## Workflow
 
@@ -84,7 +84,7 @@ parameters for common patterns; read them only when the pattern isn't covered
 here.
 
 To run the model programmatically and inspect results (sim/parsim,
-`Simulink.SimulationInput`, `logsout`), use the `simulating-simulink-models` skill.
+`Simulink.SimulationInput`, `logsout`), use the `simulink-simulate-model` skill.
 
 ## Block Parameters
 

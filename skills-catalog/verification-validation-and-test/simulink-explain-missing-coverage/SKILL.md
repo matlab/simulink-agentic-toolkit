@@ -4,7 +4,7 @@ description: "Use this skill when the user asks to summarize, or asks why Simuli
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "0.1"
+  version: "0.1.2"
   toolbox_dependencies:
     - Simulink Coverage
     - Simulink Design Verifier
@@ -49,11 +49,11 @@ fabricating evidence.
 
 - **Collecting coverage / simulating to measure coverage** → this skill reads a result, it
   does not collect one; tell the user to collect coverage first, then return here.
-- **Authoring or generating tests** → `testing-simulink-models`. This skill recommends a
+- **Authoring or generating tests** → `simulink-test-model`. This skill recommends a
   scenario in words; it does not build a harness or generate vectors.
 - **Design-error detection / fixing runtime defects** (divide-by-zero, overflow) →
-  `resolve-design-errors`.
-- **Model compliance against a standard** (MISRA, MAB, JMAAB) → `checking-model-compliance`.
+  `design-verifier-resolve-design-errors`.
+- **Model compliance against a standard** (MISRA, MAB, JMAAB) → `model-advisor-check-model-compliance`.
 - **Requirement verification** → not this skill (it only *queries* existing links, read-only).
 
 ## Coverage Sources

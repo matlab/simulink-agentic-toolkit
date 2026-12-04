@@ -35,11 +35,13 @@ Your agent reads **skills** for domain knowledge, then calls **MCP tools** to in
 ## Requirements
 
 - **MATLAB R2023a or later** with **Simulink**
-- An AI coding agent that supports MCP servers and skills. The installer configures supported agents automatically. To manually configure the MCP server and install skills, see the documentation for your agent. Supported agents include:
+- An AI coding agent that supports MCP servers and skills. The installer configures supported agents automatically. Supported agents include:
   - [Claude Code](https://claude.com/product/claude-code)
   - [GitHub Copilot in Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview)
   - [GitHub Copilot CLI](https://github.com/features/copilot/cli)
   - [OpenAI Codex](https://openai.com/codex/)
+
+  If you use an agent that the installer does not support, follow the instructions in [Manual Coding Agent Setup](Manual-Coding-Agent-Setup.md).
 - **Simulink Test** *(optional)* — required only for the `model_test` tool
 - Some skills require additional toolboxes (e.g., System Composer, Simscape, Stateflow). Check the `requires-products` field in each skill's `manifest.yaml` under [`skills-catalog/`](skills-catalog/) for additional requirements.
 
@@ -50,6 +52,8 @@ These steps show you how to install the Simulink Agentic Toolkit and the MATLAB 
 ### Install the Simulink Agentic Toolkit
 
 To install, update, or uninstall the Simulink Agentic Toolkit and MATLAB MCP Server together, use the **[Agentic Toolkit Installer](https://github.com/matlab/agentic-toolkit-installer)**. Follow the installation instructions in the repository. The installer downloads the toolkit and MATLAB MCP Server, installs the required MATLAB toolboxes, and configures the MCP server and skills for your agent.
+
+If the installer does not support your agent, use the installer to install the toolkit, and then configure your agent manually. For instructions, see [Manual Coding Agent Setup](Manual-Coding-Agent-Setup.md).
 
 When you use the installer, you do not need to set up the toolkit for each MATLAB session. The toolkit is automatically available on the MATLAB path, and agents can connect to MATLAB automatically. To use an existing MATLAB session and retain its workspace and loaded models, run `shareMATLABSession` in that session.
 
@@ -102,7 +106,7 @@ To use your own custom Simulink block libraries with the toolkit, register them 
 ```matlab
 satk.Configuration.setCustomLibraries("C:\path\to\customLibs")
 ```
-This declares your custom libraries. By default (`GenerateKB=false`), the toolkit does not build the knowledge base immediately. Instead, the agent indexes the libraries into a knowledge base on the next model-building task or when you invoke the **setup-custom-libraries** skill. Indexing takes about 3–5 minutes and enables the agent to use custom blocks alongside built-in ones.
+This declares your custom libraries. By default (`GenerateKB=false`), the toolkit does not build the knowledge base immediately. Instead, the agent indexes the libraries into a knowledge base on the next model-building task or when you invoke the **simulink-setup-custom-libraries** skill. Indexing takes about 3–5 minutes and enables the agent to use custom blocks alongside built-in ones.
 
 Each entry is either a folder, which registers every `.slx` and `.mdl` file in
 it, or the path to a single library file. To register more than one entry, pass
@@ -116,8 +120,14 @@ satk.Configuration.setCustomLibraries(["C:\path\to\motorLibs", "C:\path\to\senso
 satk.Configuration.setCustomLibraries(["C:\libs\motorLib.slx", "C:\libs\sensorLib.slx"])
 ```
 
-Each call **replaces** the full set of registered custom libraries instead of
-adding to it, so list every library that you want in a single call.
+By default, each call **replaces** the full set of registered custom libraries.
+To keep the registered libraries and add more, use `Mode="add"`:
+
+```matlab
+satk.Configuration.setCustomLibraries("C:\libs\valveLib.slx", Mode="add")
+```
+
+To unregister one library, use `satk.Configuration.removeCustomLibrary`.
 
 #### Options
 
@@ -146,40 +156,39 @@ alongside the custom libraries.
 
 The agent finds blocks through the knowledge base (KB), markdown pages in the OKF format at `.satk/library-kg/`. The toolkit generates the pages: `setToolboxes` adds toolbox pages, and `setCustomLibraries` registers your custom libraries.
 
-#### Maintaining the Knowledge Base
+#### Curating the Knowledge Base
 
-Maintain the Knowledge Base with `satk.Configuration`. All methods act on the effective KB; pass `Location="global"`, `"project"`, or a folder to target a specific one.
+Use `satk.Configuration` to review and correct how the agent sees your custom library blocks. All methods act on the effective KB; pass `Location="global"`, `"project"`, or a folder to target a specific one.
 
-| Task | Method | Description |
-|------|--------|-------------|
-| Read | `listPages` | Table of pages with ID, type, title, description, tags, and status. Filter by folder (`Under=`), page type (`Type=`), or tag (`Tag=`). |
-| | `getPage` | Return one page: its ID, path, frontmatter, and markdown body. |
-| | `getBacklinks` | Return the IDs of the pages that link to a page. |
-| | `listBlocks` | Table of blocks with each block's library, category, and description, and whether you set that description yourself. Filter by library (`Library=`) or category (`Category=`). |
-| | `getBlock` | Look up a block by its display name or `ReferenceBlock`. |
-| Curate blocks | `setBlockDescription` | Set a block's description and regenerate its page. |
-| | `setBlockCategory` | Move blocks to a category, creating the category if it is new, and regenerate. |
-| Edit pages | `addPage` | Add a page, such as a guide or a new category page. `OnExist=` sets what happens if the page already exists: `"error"` (default), `"skip"`, `"update"` (merge the fields you pass), or `"replace"` (overwrite the page). |
-| | `addPages` | Add several pages from a JSON manifest and report a result for each entry. Accepts the same `OnExist=` option. |
-| | `updatePage` | Change a page's frontmatter (status, title, description, tags) or its body. |
-| | `removePage` | Remove a page and return the pages that still link to it. A removed generated page stays removed when you regenerate. |
-| | `renamePage` | Rename a page and rewrite the links to it. Renaming a generated category page also renames the category. A generated page cannot move to another library folder. |
-| Maintain | `regeneratePages` | Regenerate the generated pages from your libraries. `Reset=true` drops all page edits and brings back removed pages, but keeps the block descriptions and categories you set. `Discard="<page id>"` resolves a page marked `conflict`: it backs up your hand edit under `.satk/backup/hand-edits/` and takes the generated version. |
-| | `lint` | Report broken links, unknown `ReferenceBlock` values, wrong block counts, blocked blocks that are listed, and edits that conflict with the generated pages. Fix a conflict with `regeneratePages(Discard="<page id>")`. |
-| | `reindex` | Rebuild every `index.md`, for example after you copy pages into the KB by hand. |
-| | `removeCustomLibrary` | Unregister a library and remove its pages. The block descriptions and categories you set, and your block policy, are kept. |
-| Export | `pack` | Zip the KB so you can share it. Relative links keep working. |
-| | `viz` | Write an interactive HTML graph of the links between pages. Opening it needs network access. |
-
-- Descriptions and categories you set are saved in `.satk/library-curation.json` and survive regeneration.
-- KB write methods accept `By=` to record who made a change in `log.md`, for example `By="human:alice"`. The default is `process:satk-configuration`.
-- A KB created by an earlier release is migrated on the first write call, and the old folder is kept under `.satk/backup/`.
-
-#### Checking the Knowledge Base Status
+| Method | Description |
+|--------|-------------|
+| `listBlocks` | Table of blocks with each block's library, category, and description. Filter by library (`Library=`) or category (`Category=`). |
+| `setBlockDescription` | Set a block's description. The block's pages are regenerated in the same call. |
+| `setBlockCategory` | Move blocks to a category, creating the category if it is new. The affected pages are regenerated in the same call. |
+| `pack` | Zip the KB so you can share it. Relative links keep working. |
 
 ```matlab
-satk.Configuration.getStatus().kg        % page, block, and lint counts
+% See the blocks of one library, with their categories and descriptions
+t = satk.Configuration.listBlocks(Library="MotorLib")
+
+% Improve a block's description so the agent picks it for the right task
+satk.Configuration.setBlockDescription("SpeedController", "PI speed loop with anti-windup")
+
+% Move a block to an existing category
+satk.Configuration.setBlockCategory("CurrentObserver", "Estimators")
+
+% Move several blocks to a new category (it is created automatically)
+satk.Configuration.setBlockCategory(["LegacyPI", "OldPID"], "Deprecated Controllers")
+
+% Check the result
+satk.Configuration.listBlocks(Category="Deprecated Controllers")
 ```
+
+- Descriptions and categories you set are saved in `.satk/library-curation.json` and survive regeneration.
+- You can also edit the KB pages directly in an editor. Your edits are never lost or silently overwritten: they are picked up on the next write call or `model_edit`. Editing a block's description in a page table, or moving a block's row to another category page, is saved the same way as `setBlockDescription` and `setBlockCategory`. Changes to a page's title, description, tags, status, or notes are kept as page edits.
+- The KB regenerates automatically when your libraries, curation, or block policy change, so you do not need to rebuild it by hand.
+- A KB created by an earlier release is migrated on the first write call, and the old folder is kept under `.satk/backup/`.
+
 
 ### Clearing Configuration
 
@@ -230,12 +239,13 @@ After you install the Simulink Agentic Toolkit, your agent can use the skills in
 | [Model-Based System Engineering](skills-catalog/model-based-system-engineering/) | Model-Based System Engineering skills for System Composer architecture models |
 | [Verification, Validation, and Test](skills-catalog/verification-validation-and-test/) | Author custom Model Advisor checks, run compliance reviews against industry standards (MISRA, MAB, ISO 26262, DO-178C, etc.), fix SLDV incompatibilities, and explain missing coverage |
 | [Simulink Simulation](skills-catalog/simulink-simulation/) | Skills for constructing simulation input datasets and configuring simulation workflows |
-| [Simulink Modeling](skills-catalog/simulink-modeling/) | Configure and integrate C/C++ and Python code into Simulink models via C Function and Python Code blocks |
+| [Simulink Modeling](skills-catalog/simulink-modeling/) | Configure and integrate C/C++ and Python code into Simulink models via C Function and Python Code blocks, and import external data into Simulink Data Dictionaries |
 | [Control Systems](skills-catalog/control-systems/) | Control system design and analysis skills for Simulink models |
 | [Simulink Environment Fundamentals](skills-catalog/simulink-environment-fundamentals/) | Core Simulink environment capabilities, including discovering shipped example models |
 | [Signal Processing](skills-catalog/signal-processing/) | Build frame-based streaming DSP models in Simulink by using DSP System Toolbox |
 | [Physical Modeling](skills-catalog/physical-modeling/) | Model, simulate, and analyze multidomain physical systems with the Simscape product family |
 | [Code Generation](skills-catalog/code-generation/) | Prepare Simulink models for production code generation, including single-precision conversion, optimizing generated embedded code, configuring Embedded Coder deployment settings, and customizing A2L calibration files |
+| [Code Verification](skills-catalog/code-verification/) | Check the code generated from Simulink models with Polyspace Bug Finder and Polyspace Code Prover, and trace each finding to its block |
 | [Real-Time Simulation and Testing](skills-catalog/real-time-simulation-and-testing/) | Configure, deploy, and run Simulink models on real-time target computers with Simulink Real-Time |
 | [Simulink Block and Blockset Authoring](skills-catalog/simulink-block-and-blockset-authoring/) | Author the appearance of custom Simulink blocks, such as dynamic SVG block icons |
 | [Aerospace](skills-catalog/aerospace/) | Aerospace skills for Simulink models using Aerospace Blockset |
@@ -265,7 +275,7 @@ Select a task from the interactive UI. The explorer stages it into an isolated w
 ---
 ## Report Bugs
 
-If you encounter a bug, use the **filing-bug-reports** skill to generate a report before opening a GitHub issue. Ask your agent:
+If you encounter a bug, use the **simulink-file-toolkit-bug-report** skill to generate a report before opening a GitHub issue. Ask your agent:
 
 ```
 File a bug report for this issue

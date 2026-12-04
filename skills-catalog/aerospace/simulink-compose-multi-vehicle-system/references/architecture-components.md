@@ -7,7 +7,7 @@
 - **3+ vehicles or a complex mission:** a System Composer architecture model is
   the top level. It wires the vehicle models and the coordination model through
   explicit ports. Create it with `systemcomposer.createModel`; delegate the
-  mechanics to `building-architecture-models`.
+  mechanics to `system-composer-build-architecture-model`.
 - A mission is **complex** when it has several coordination modes, sensor
   interactions between vehicles, or mixed vehicle types.
 - **Exactly 2 vehicles, simple scene:** a plain Simulink top model that
@@ -168,7 +168,7 @@ the next. A generator run only once at the end hides which stage broke.
 | Large or long-running campaigns on a cluster | `batchsim` |
 | Structured catalog of what-if scenarios | `simulink.multisim.DesignStudy` |
 
-Delegate execution to `simulating-simulink-models` or
+Delegate execution to `simulink-simulate-model` or
 `simulink-run-parallel-simulations`. In a sweep, override parameters per
 simulation. Never write to the shared dictionary from parallel workers: the
 workers conflict on the same file.

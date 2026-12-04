@@ -1,0 +1,18 @@
+# Copyright 2026 The MathWorks, Inc.
+# manifest.yaml — Tooling metadata for simulink-setup-custom-libraries
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: cross-product
+version: "2.1.0"
+human-description: Register, add, or update existing custom Simulink block libraries and configure block policy and knowledge index. Use when a user wants to register, set up, configure, or add existing .slx library files for agent-assisted model building. Do NOT use when the user wants to create or author a new library from scratch.
+matlab-release: ">=R2023a"
+required-tools:
+  - model_edit
+required-skills:
+  - simulink-curate-library-knowledge-graph
+reference-files:
+  - references/library-setup.md
+required-products:
+  - Simulink
+optional-products: []
+toolkit: simulink-agentic-toolkit
