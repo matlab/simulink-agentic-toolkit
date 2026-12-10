@@ -1,9 +1,9 @@
 ---
 type: Simulink Block Category
 title: Utilities
-description: Environment settings and fault injection for simulation configuration (3 blocks)
-tags: [toolbox-kb, electrical, environment, fault, configuration, simulation, parameters]
-status: stable
+description: Simscape Electrical > Utilities (3 blocks)
+tags: [toolbox-kb, electrical]
+status: draft
 sources:
   - resource: matlab:ee_lib
 source: toolbox_kb
@@ -12,7 +12,7 @@ library: Electrical
 kb_folder: electrical
 category: utilities
 block_count: 3
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:19Z" }
+generated: { by: satk-toolbox-build/1, at: "2026-12-03T15:55:48Z" }
 ---
 
 # Utilities
@@ -21,6 +21,6 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:19Z" }
 
 | Block | ReferenceBlock | Since | Intent |
 |---|---|---|---|
-| Environment Parameters | ee_lib/Utilities/Environment Parameters | R2023a+ | Set global simulation parameters for Simscape Electrical — use to configure solver settings, ambient temperature, or network parameters |
-| Fault | ee_lib/Utilities/Fault | R2023a+ | Inject a configurable fault on a single-phase circuit — use for protection system testing, fault analysis, or transient stability studies |
-| Fault (Three-Phase) | ee_lib/Utilities/Fault (Three-Phase) | R2023a+ | Inject configurable faults on a three-phase system — use for symmetrical and asymmetrical fault studies, relay testing, or stability analysis |
+| Environment Parameters | ee_lib/Utilities/Environment Parameters | R2023a+ | This block controls the SPICE environment parameters of all SPICE-compatible blocks in the electrical network to which it is connected. Not all SPICE environment parameters have a direct equivalent in Simscape Electrical, and many relate to Simulink Solver parameters and/or parameters in the Solver Configuration block. |
+| Fault | ee_lib/Utilities/Fault | R2023a+ | The block can be used to represent a circuit connection fault or a component fault. Faults can be triggered by one or more of three mechanisms; at specified times, when permissible ranges are exceeded, and using the external fault input F. Output X is 1 if the component is faulted, and 0 otherwise. |
+| Fault (Three-Phase) | ee_lib/Utilities/Fault (Three-Phase) | R2023a+ | This block can be used to represent any permutation of single, double or three-phase grounded or ungrounded fault. Faults can be triggered at specified times or using the external fault input F. Optional output X is 1 if the component is faulted, and 0 otherwise. |

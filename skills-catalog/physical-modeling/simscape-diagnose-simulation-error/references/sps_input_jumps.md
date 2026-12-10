@@ -40,9 +40,9 @@ search (default 1). A few controller sample periods is usually enough.
 
 Look for a jump in one sample that is large for what the signal represents,
 just before `tFail`. A `Jump` that is a sizable fraction of `Range` means the
-input steps rather than varies smoothly. That input is the likely cause: trace
-it upstream to the block that makes it step (e.g. a Data Store written by a
-discrete controller), smooth it (Steps 4–5), and re-run.
+input steps rather than varies smoothly. That input is the likely cause: use
+`model_read` to trace it upstream to the block that makes it step (e.g. a Data
+Store written by a discrete controller), smooth it (Steps 4–5), and re-run.
 
 ----
 

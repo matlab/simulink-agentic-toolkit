@@ -1,7 +1,5 @@
 # Failures, Iteration, and Common Mistakes
 
-Loaded on demand from SKILL.md: read when a call errors, returns without moving anything, or produces a result that reads poorly.
-
 ## Iterating on a Result
 
 A first call that returns cleanly but reads badly is a normal outcome, not an error. `applySFAutolayout` is safe to call repeatedly on the same content — reach for a second call rather than reporting a poor diagram as finished.
@@ -43,10 +41,13 @@ These are not argument mistakes — the call was well formed and the engine or e
 | Keying `incMap` by a subchart's SID | Only chart-level keys are supported; the result is undefined even when layout appears to run | Key by the parent chart's SID; pass the subchart's SID as `viewerSID` |
 | Keying `incMap` by an AtomicSubchart's own SID | The key must be a Chart; an AtomicSubchart is not one | Key by `atomicSubchart.Subchart` |
 | Bare-number `viewerSID` (`"7"`) | Missing the model-name prefix | Use the full SID from `Simulink.ID.getSID` |
-| Expecting `type='orthogonal'` to apply to incremental | Forced to `'hierarchical'` internally | Only set `type` for full layout |
+| Expecting `type='orthogonal'` for a nested incremental addition | A listed object with graphical children, or inside a State or Box, switches that subviewer to `'hierarchical'` | Report the hierarchical layout; for a flat addition, the configured `type` is kept |
+| Expecting existing elements to move on a flat incremental addition | Partial layout keeps them in place in the subviewer that holds the listed objects | Unchanged existing positions are correct; use full layout to rearrange |
+| Expecting the all-subviewers form to leave subviewers without new objects alone | Every subviewer in which none of the listed objects is drawn gets a full layout with the configured `type`, including the subcharts of a keyed chart. A tidy one usually comes back unchanged; a messy one is rearranged | Pass the subviewer that holds the new objects as `viewerSID` to leave the rest alone; report other subviewers' positions from a read-back |
 | Passing Requirements Table SID | It is class `Stateflow.Chart` but not a valid subviewer | Filter before calling layout |
+| `isRequirementsTable(chart.Id)` or a block handle | `Undefined function 'isRequirementsTable' for input arguments of type 'double'` | Pass the `Stateflow.Chart` object itself |
 | Passing LinkChart SID | Not a valid subviewer | Skip `Stateflow.LinkChart` objects |
-| No editability check | Confusing error: `'X' is locked` | Check `.Locked` and `.Iced` on the correct chart first |
+| No editability check | Confusing error: `'X' is locked`. The all-subviewers form does not skip a locked chart either: the call stops there, so later charts are not laid out | Check `.Locked` and `.Iced` on the correct chart first; enumerate, skip the locked ones, and target the rest by SID |
 | Checking parent chart for AtomicSubchart | Parent lock doesn't affect AtomicSubchart | Check `atomicSubchart.Subchart.Locked` instead |
 | Reporting success without saying the model is unsaved | Layout lives in memory only; closing the model loses it silently | Report the change and that it is unsaved (SKILL.md Step 9) |
 | Saving the model to "finish the job" | Closing without saving is the only undo; saving also commits unrelated in-memory edits | Leave saving to the user unless they asked |

@@ -3,7 +3,7 @@
 schema-version: 1
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 scope: cross-product
-version: "2.4.1"
+version: "2.5.0"
 human-description: Apply auto-layout to any Stateflow subviewer — chart, subchart state, box or function, atomic subchart, or atomic box — with correct calling conventions for full, incremental, mixed, and subviewer-targeted layout.
 matlab-release: ">=R2023a"
 toolkit: simulink-agentic-toolkit

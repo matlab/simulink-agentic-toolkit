@@ -1,919 +1,6 @@
 {
   "libraryName": "Driveline",
-  "generatedAt": "2026-08-19T14:30:52",
   "blockCount": 101,
-  "blocks": [
-    {
-      "name": "10-Speed",
-      "referenceBlock": "sdl_lib/Transmissions/10-Speed",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "10-Speed",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "4-Speed CR-CR",
-      "referenceBlock": "sdl_lib/Transmissions/4-Speed CR-CR",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "4-Speed CR-CR",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "4-Speed Ravigneaux",
-      "referenceBlock": "sdl_lib/Transmissions/4-Speed Ravigneaux",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "4-Speed Ravigneaux",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "6-Speed Lepelletier",
-      "referenceBlock": "sdl_lib/Transmissions/6-Speed Lepelletier",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "6-Speed Lepelletier",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "7-Speed Lepelletier",
-      "referenceBlock": "sdl_lib/Transmissions/7-Speed Lepelletier",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "7-Speed Lepelletier",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "8-Speed",
-      "referenceBlock": "sdl_lib/Transmissions/8-Speed",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "8-Speed",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "9-Speed",
-      "referenceBlock": "sdl_lib/Transmissions/9-Speed",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "9-Speed",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Band Brake",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Band Brake",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Band Brake",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Disc Brake",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Disc Brake",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Disc Brake",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Double-Shoe Brake",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Double-Shoe Brake",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Double-Shoe Brake",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Loaded-Contact Rotational Friction",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Loaded-Contact Rotational Friction",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Loaded-Contact\nRotational Friction",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rotational Detent",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Rotational Detent",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rotational Detent",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Loaded-Contact Translational Friction",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Translational/Loaded-Contact Translational Friction",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Loaded-Contact\nTranslational\nFriction",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Translational Detent",
-      "referenceBlock": "sdl_lib/Brakes & Detents/Translational/Translational Detent",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Translational Detent",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Cone Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Cone Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Cone Clutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Disc Friction Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Disc Friction Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Disc Friction Clutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Dog Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Dog Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Dog Clutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Double-Sided Synchronizer",
-      "referenceBlock": "sdl_lib/Clutches/Double-Sided Synchronizer",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Double-Sided\nSynchronizer",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Logic-Controlled Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Logic-Controlled Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Logic-Controlled\nClutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Synchronizer",
-      "referenceBlock": "sdl_lib/Clutches/Synchronizer",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Synchronizer",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Unidirectional Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Unidirectional Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Unidirectional\nClutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Fundamental Friction Clutch",
-      "referenceBlock": "sdl_lib/Clutches/Fundamental Components/Fundamental Friction Clutch",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Fundamental Friction\nClutch",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Air Spring",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Air Spring",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Air Spring",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Bearing",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Bearing",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Bearing",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Belt Drive",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Belt Drive",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Belt Drive",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Belt Pulley",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Belt Pulley",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Belt Pulley",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Cable",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Cable",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Cable",
-      "introducedIn": "2023b"
-    },
-    {
-      "name": "Chain Drive",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Chain Drive",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Chain Drive",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Flexible Shaft",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Flexible Shaft",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Flexible Shaft",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rod",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Rod",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rod",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rope Drum",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Rope Drum",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rope Drum",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Shock Absorber",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Shock Absorber",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Shock Absorber",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Torque Converter",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Torque Converter",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Torque Converter",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Torsional Spring-Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Torsional Spring-Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Torsional\nSpring-Damper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Universal Joint",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Universal Joint",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Universal Joint",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Ratio Transmission",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Variable Ratio Transmission",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable Ratio\nTransmission",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Nonlinear Translational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Translational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Nonlinear\nTranslational Damper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Nonlinear Translational Spring",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Translational Spring",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Nonlinear\nTranslational Spring",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Nonlinear Rotational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Rotational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Nonlinear Rotational\nDamper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Nonlinear Rotational Spring",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Rotational Spring",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Nonlinear Rotational\nSpring",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rotational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Rotational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rotational Damper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Translational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Translational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Translational Damper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Translational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Translational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable\nTranslational Damper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Translational Spring",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Translational Spring",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable\nTranslational Spring",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Rotational Damper",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Rotational Damper",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable Rotational\nDamper",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Rotational Spring",
-      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Rotational Spring",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable Rotational\nSpring",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Aerodynamic Propeller",
-      "referenceBlock": "sdl_lib/Engines & Motors/Aerodynamic Propeller",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Aerodynamic\nPropeller",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Generic Engine",
-      "referenceBlock": "sdl_lib/Engines & Motors/Generic Engine",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Generic Engine",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Marine Propeller",
-      "referenceBlock": "sdl_lib/Engines & Motors/Marine Propeller",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Marine Propeller",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Motor & Drive",
-      "referenceBlock": "sdl_lib/Engines & Motors/Motor & Drive",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Motor & Drive",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Piston",
-      "referenceBlock": "sdl_lib/Engines & Motors/Piston",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Piston",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Piston Engine",
-      "referenceBlock": "sdl_lib/Engines & Motors/Piston Engine",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Piston Engine",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Spark Ignition Engine",
-      "referenceBlock": "sdl_lib/Engines & Motors/Spark Ignition Engine",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Spark Ignition\nEngine",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Wind Turbine",
-      "referenceBlock": "sdl_lib/Engines & Motors/Wind Turbine",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Wind Turbine",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Air Intake",
-      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Air Intake",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Air Intake",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Crankshaft",
-      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Crankshaft",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Crankshaft",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Exhaust Manifold Thermal",
-      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Exhaust Manifold Thermal",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Exhaust Manifold\nThermal",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Ignition Trigger",
-      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Ignition Trigger",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Ignition Trigger",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "SI Combustion Cylinder",
-      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/SI Combustion Cylinder",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "SI Combustion\nCylinder",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Compound Planetary Gear",
-      "referenceBlock": "sdl_lib/Gears/Compound Planetary Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Compound Planetary\nGear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Cycloidal Drive",
-      "referenceBlock": "sdl_lib/Gears/Cycloidal Drive",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Cycloidal Drive",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Differential",
-      "referenceBlock": "sdl_lib/Gears/Differential",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Differential",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Double-Pinion Planetary Gear",
-      "referenceBlock": "sdl_lib/Gears/Double-Pinion Planetary Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Double-Pinion\nPlanetary Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Harmonic Drive",
-      "referenceBlock": "sdl_lib/Gears/Harmonic Drive",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Harmonic Drive",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Limited-Slip Differential",
-      "referenceBlock": "sdl_lib/Gears/Limited-Slip Differential",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Limited-Slip\nDifferential",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Planetary Gear",
-      "referenceBlock": "sdl_lib/Gears/Planetary Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Planetary Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Ravigneaux Gear",
-      "referenceBlock": "sdl_lib/Gears/Ravigneaux Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Ravigneaux Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Simple Gear",
-      "referenceBlock": "sdl_lib/Gears/Simple Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Simple Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Simple Gear with Variable Efficiency",
-      "referenceBlock": "sdl_lib/Gears/Simple Gear with Variable Efficiency",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Simple Gear with\nVariable Efficiency",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Transmission",
-      "referenceBlock": "sdl_lib/Gears/Transmission",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Transmission",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Worm Gear",
-      "referenceBlock": "sdl_lib/Gears/Worm Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Worm Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Planet-Planet",
-      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Planet-Planet",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Planet-Planet",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Ring-Planet",
-      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Ring-Planet",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Ring-Planet",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sun-Planet",
-      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sun-Planet",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sun-Planet Bevel",
-      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet Bevel",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sun-Planet Bevel",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sun-Planet Worm Gear",
-      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet Worm Gear",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sun-Planet Worm Gear",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Leadscrew",
-      "referenceBlock": "sdl_lib/Gears/Rotational- Translational/Leadscrew",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Leadscrew",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rack & Pinion",
-      "referenceBlock": "sdl_lib/Gears/Rotational- Translational/Rack & Pinion",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rack & Pinion",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Unbalanced Load",
-      "referenceBlock": "sdl_lib/Inertias & Loads/Unbalanced Load",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Unbalanced Load",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Inertia",
-      "referenceBlock": "sdl_lib/Inertias & Loads/Variable Inertia",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable Inertia",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Variable Mass",
-      "referenceBlock": "sdl_lib/Inertias & Loads/Variable Mass",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Variable Mass",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rotational Power Sensor",
-      "referenceBlock": "sdl_lib/Sensors/Rotational Power Sensor",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rotational Power\nSensor",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Translational Power Sensor",
-      "referenceBlock": "sdl_lib/Sensors/Translational Power Sensor",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Translational Power\nSensor",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Battery (System-Level)",
-      "referenceBlock": "sdl_lib/Sources/Battery (System-Level)",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Battery\n(System-Level)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Force Noise Source",
-      "referenceBlock": "sdl_lib/Sources/Force Noise Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Force Noise Source",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rotational Velocity Noise Source",
-      "referenceBlock": "sdl_lib/Sources/Rotational Velocity Noise Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rotational Velocity\nNoise Source",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sinusoidal Rotational Velocity Source",
-      "referenceBlock": "sdl_lib/Sources/Sinusoidal Rotational Velocity Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sinusoidal\nRotational Velocity\nSource",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sinusoidal Translational Velocity Source",
-      "referenceBlock": "sdl_lib/Sources/Sinusoidal Translational Velocity Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sinusoidal\nTranslational\nVelocity Source",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sinusoidal Force Source",
-      "referenceBlock": "sdl_lib/Sources/Sinusoidal Force Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sinusoidal Force\nSource",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Sinusoidal Torque Source",
-      "referenceBlock": "sdl_lib/Sources/Sinusoidal Torque Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Sinusoidal Torque\nSource",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Torque Noise Source",
-      "referenceBlock": "sdl_lib/Sources/Torque Noise Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Torque Noise Source",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Translational Velocity Noise Source",
-      "referenceBlock": "sdl_lib/Sources/Translational Velocity Noise Source",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Translational\nVelocity Noise\nSource",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Longitudinal Vehicle",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Longitudinal Vehicle",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Longitudinal Vehicle",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Road Profile",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Road Profile",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Road Profile",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Three-Axle Vehicle Body",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Three-Axle Vehicle Body",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Three-Axle Vehicle\nBody",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Tire (Friction Parameterized)",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Friction Parameterized)",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Tire (Friction\nParameterized)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Tire (Magic Formula)",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Magic Formula)",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Tire (Magic Formula)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Tire (Simple)",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Simple)",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Tire (Simple)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Vehicle Body",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Vehicle Body",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Vehicle Body",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Rolling Resistance",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire Subcomponents/Rolling Resistance",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Rolling Resistance",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Tire-Road Interaction (Magic Formula)",
-      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire Subcomponents/Tire-Road Interaction (Magic Formula)",
-      "blockType": "SimscapeBlock",
-      "description": "",
-      "category": "",
-      "maskType": "Tire-Road\nInteraction (Magic\nFormula)",
-      "introducedIn": "2023a"
-    }
-  ],
-  "annotatedAt": "2026-08-20T01:00:10",
   "releasesScanned": [
     "2023a",
     "2023b",
@@ -921,7 +8,1121 @@
     "2024b",
     "2025a",
     "2025b",
-    "2026a"
+    "2026a",
+    "2026b"
   ],
-  "earliestRelease": "2023a"
+  "earliestRelease": "2023a",
+  "blocks": [
+    {
+      "name": "Band Brake",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Band Brake",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Band Brake",
+      "maskDescription": "Represents a brake arranged as a band wrapped around a drum and tightened with an external force. This force causes the band to exert friction torque on the shaft.\n\nConnection S is a conserving rotational terminal associated with the shaft. Connection F is a physical signal port representing the belt tensioning force. Positive force creates friction torque that resists shaft rotation. Optionally include thermal effects and expose thermal conserving port H by setting Thermal port to Model.",
+      "pathCategory": "Brakes & Detents/Rotational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Disc Brake",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Disc Brake",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Disc Brake",
+      "maskDescription": "Represents a brake arranged as a cylinder applying pressure to one or more pads that can contact the shaft rotor. Pressure from the cylinder causes the pads to exert friction torque on the shaft. The component models a dry brake if the Viscous friction coefficient is set to zero and a wet brake if it is set to a positive value.\n\nConnection S is a conserving rotational terminal associated with the shaft. Connection P [bar] is a physical signal port representing the cylinder pressure. Positive pressure creates friction torque that resists shaft rotation. Optionally include thermal effects and expose thermal conserving port H by setting Thermal port to Model.",
+      "pathCategory": "Brakes & Detents/Rotational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Double-Shoe Brake",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Double-Shoe Brake",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Double-Shoe Brake",
+      "maskDescription": "Represents a brake arranged as two pivoted rigid shoes symmetrically installed inside or outside a drum and operated by one actuator. The actuator force causes the shoes to exert a friction torque on a shaft connected to the drum.\n\nConnection S is a conserving rotational terminal associated with the drum shaft. Connection F is a physical signal port representing the force input to the actuator. Positive force creates friction torque that resists shaft rotation. Optionally include thermal effects and expose thermal conserving port H by setting Thermal port to Model.",
+      "pathCategory": "Brakes & Detents/Rotational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Loaded-Contact Rotational Friction",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Loaded-Contact Rotational Friction",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Loaded-Contact\nRotational Friction",
+      "maskDescription": "Represents a model of a loaded-contact rotational friction that transmits torque between two rotating surfaces. The friction is applied when the normal force presented at the physical signal port N exceeds the Threshold force. For the surfaces to lock, the relative follower-base speed must be less than the Velocity tolerance, and the transmitted torque must be less than the static friction limit. The surfaces remain locked unless the torque transmitted exceeds the static friction limit.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Brakes & Detents/Rotational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotational Detent",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Rotational/Rotational Detent",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Rotational Detent",
+      "maskDescription": "Represents a mechanical rotational detent that resists relative motion between rod (R) and case (C) until the applied torque reaches its preset value. An applied torque greater than the preset value allows relative rotation between bodies.\n\nMultiple detents per revolution are supported.\n\nViscous and kinetic friction are included and can both be set to zero.\n\nConnections R and C are mechanical rotational conserving ports.",
+      "pathCategory": "Brakes & Detents/Rotational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Loaded-Contact Translational Friction",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Translational/Loaded-Contact Translational Friction",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Loaded-Contact\nTranslational\nFriction",
+      "maskDescription": "Represents a model of a loaded-contact translational friction that transmits force between two surfaces. The friction is applied when the normal force presented at the physical signal port N exceeds the Threshold force. For the surfaces to lock, the relative follower-base speed must be less than the Velocity tolerance, and the transmitted force must be less than the static friction limit. The surfaces remain locked unless the force transmitted exceeds the static friction limit.\n\nConnections B (base) and F (follower) are mechanical translational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Brakes & Detents/Translational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Translational Detent",
+      "referenceBlock": "sdl_lib/Brakes & Detents/Translational/Translational Detent",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "brakes-and-detents",
+      "maskType": "Translational Detent",
+      "maskDescription": "Represents a double-sided mechanical translational spring-loaded detent that resists relative motion between rod (R) and case (C) until applied force reaches its preset value. An applied force greater than the preset value pushes the detent member into its hole, allowing relative motion between bodies.\n\nViscous and kinetic friction are included. Both of these can be set to zero.\n\nConnections R and C are mechanical translational conserving ports.",
+      "pathCategory": "Brakes & Detents/Translational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Cone Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Cone Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Cone Clutch",
+      "maskDescription": "Represents a model of a cone clutch or brake that transmits torque between two rotating shafts. It can be used to model a synchromesh that equalizes the speeds of two shafts prior to engaging a dog clutch.\n\nThe friction is applied when the normal force exceeds the Threshold force. The parameter Shift linkage control determines if the normal force is specified directly via a physical signal input N or from the system with translational conserving port S. For the shafts to lock, the relative follower-base speed must be less than the Velocity tolerance, and the transmitted torque must be less than the static friction limit. The shafts remain locked unless the torque transmitted exceeds the static friction limit.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Disc Friction Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Disc Friction Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Disc Friction Clutch",
+      "maskDescription": "Represents a model of controllable friction clutch or brake that allows or restricts transmission of torque between the driving and driven shafts. The clutch starts to engage when the control pressure presented at the physical signal port P exceeds the Engagement threshold pressure. For the clutch to lock, the relative follower-base speed must be less than the Clutch velocity tolerance, and the transmitted torque must be less than the static friction limit. A locked clutch remains locked unless the torque transmitted across the clutch exceeds the static friction limit.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Dog Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Dog Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Dog Clutch",
+      "maskDescription": "Represents a dog clutch with rectangular teeth. To engage the clutch, translate the ring toward the hub until the teeth mesh. Choose between four torque transmission models. The Two-mode clutch model simulates engage-disengage behavior in an abstract manner and is suitable for system level simulation. The Dynamic modal clutch model simulates the shift linkage dynamics with abstract engage-disengage dog clutch behavior. The Friction clutch approximation option does not model backlash and is suitable for linearization, fixed-step simulation, or HIL. Optionally include thermal effects and enable the thermal conserving port T by setting Thermal port to Model. The Dynamic with backlash option adds backlash, as well as modeling the tooth-tooth friction in the shift linkage dynamics.\n\nConnections R and H are mechanical rotational conserving ports associated with the ring and hub, respectively. The parameter Shift linkage control determines if the port S specifies shift linkage position directly via a physical signal or from the system with a translational conserving port. The two-mode model also supports logical signal for the linkage. Connection X is a physical signal output reporting the shift linkage position. X is zero when the clutch is fully disengaged, and has a magnitude equal to the sum of the hub-ring gap and the tooth height when fully engaged. For two-mode model with logical linkage input, X reports the clutch engagement status as a logical value.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Double-Sided Synchronizer",
+      "referenceBlock": "sdl_lib/Clutches/Double-Sided Synchronizer",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Double-Sided\nSynchronizer",
+      "maskDescription": "Represents a double-sided synchronizer modeled by two back-to-back dog clutches, two back-to-back cone clutches, and a detent. As the shift linkage translates in the negative direction, the clutches engage the ring, R, with hub A, HA. When the linkage translates in the positive direction, the clutches engage the ring, R, with hub B, HB. When the magnitude of the shift linkage translation is less than the cone clutch ring-hub gap, the synchronizer is in neutral and does not transmit torque.\n\nConnection S is a mechanical translational conserving port representing the ring shifter handle. Connections X1 and X2 are physical signal outputs reporting the shift linkage positions of the dog clutches and cone clutches, respectively. X1 and X2 are zero when the synchronizer is fully disengaged. Optionally include thermal effects and expose thermal conserving port T by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Fundamental Friction Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Fundamental Components/Fundamental Friction Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Fundamental Friction\nClutch",
+      "maskDescription": "Represents a clutch coupling the input base (B) and output follower (F) ports with kinetic and upper and lower static locking friction values specified as input signals. The kinetic friction signal should be positive or zero.\n\nThe clutch can be bidirectional, with the follower port rotating relative to the base port with either sign, or unidirectional, with the follower moving relative to the base with positive sign only. The unidirectional clutch is equivalent to a friction clutch connected in parallel to a one-way clutch that disengages when the relative motion reverses.\n\nFor the clutch to lock, the relative follower-base speed must be less than the velocity tolerance, and the kinetic friction must be positive. A locked clutch remains locked unless the torque transmitted across the clutch falls outside the static friction limits.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Thermal port to On.",
+      "pathCategory": "Clutches/Fundamental Components",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Logic-Controlled Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Logic-Controlled Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Logic-Controlled\nClutch",
+      "maskDescription": "This block represents a clutch that is controlled by an input from 0 to 1. When the input at physical signal port E is 1, the clutch engages, provides friction, and can lock. When the input is 0, the clutch does not provide friction or lock. Optionally smooth the friction application with a first-order time constant or scale friction to the input between 0 for no friction and 1 for full friction.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Synchronizer",
+      "referenceBlock": "sdl_lib/Clutches/Synchronizer",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Synchronizer",
+      "maskDescription": "Represents a synchronizer modeled by a dog clutch, cone clutch, and detent. The translation of the shift linkage first brings the cone clutch into engagement, bringing the two shafts to equal speed. When the force on the shift linkage exceeds the detent force, the dog clutch can engage.\n\nConnections R and H are mechanical rotational conserving ports associated with ring and hub, respectively. Connection S is a mechanical translational conserving port representing the ring shifter handle. Connections X1 and X2 are physical signal outputs reporting the shift linkage positions of the dog clutch and cone clutch, respectively. X1 and X2 are zero when the synchronizer is fully disengaged. Optionally include thermal effects and expose thermal conserving port T by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Unidirectional Clutch",
+      "referenceBlock": "sdl_lib/Clutches/Unidirectional Clutch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "clutches",
+      "maskType": "Unidirectional\nClutch",
+      "maskDescription": "Represents a clutch that transmits torque when the relative velocity between the hub (H) and the ring (R) becomes either positive or negative, depending on the direction set by the Transmission direction parameter.\n\nConnections H and R are mechanical rotational conserving ports associated with the hub and ring, respectively.",
+      "pathCategory": "Clutches",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Air Spring",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Air Spring",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Air Spring",
+      "maskDescription": "Represents a sealed translational air spring. It can be parameterized as load or stiffness as a function of height. Optional hard stops can be included at the top and bottom of the travel range.\n\nConnections R and C are mechanical translational conserving ports. The positive direction is from port R to port C. The force is positive if it acts from R to C.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Bearing",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Bearing",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Bearing",
+      "maskDescription": "Models either a ball or roller type bearing or a journal bearing. Torque, T, is calculated as T = f * L * r, where f is the coefficient of friction, L the load on the bearing, and r is the bearing radius. The coefficient of friction is a scalar or vector input parameter for the ball or roller bearing. For the journal bearing, the lubrication is assumed to be a Newtonian fluid with both thick and thin-film behavior modeled. The coefficient of friction is defined by a lookup table of the normalized coefficient of friction as a function of normalized Hersey number.  The normalization point is (fmin, BM) where fmin is the minimum coefficient of friction and BM the bearing modulus.\n\nConnections B, F, and C are mechanical rotational conserving ports. The optional Load input port can be used to define a variable bearing load. When active, F is connected to B so that they have the same angular velocity.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Belt Drive",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Belt Drive",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Belt Drive",
+      "maskDescription": "Represents a pair of pulleys connect by a flexible flat belt or V-belt. The model accounts for friction between the flexible belt and the pulley peripheries and allows slip if the friction force is not sufficient to drive the load. The relationship between the tensions in the tight and loose sides conforms to the Euler equation. The model accounts for centrifugal loading in the flexible belt, pulley inertia and bearing friction.\n\nConnections A and B are conserving rotational terminals associated with the pulley shafts. When the Drive type parameter is set to Open belt, the pulleys will tend to rotate in the same direction. When the Drive type parameter is set to Crossed belt, the pulleys will tend to rotate in opposite directions.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Belt Pulley",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Belt Pulley",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Belt Pulley",
+      "maskDescription": "Represents a pulley wrapped with a flexible flat belt or V-belt. Optionally model pulley translation. The model accounts for friction between the flexible belt and the pulley periphery and allows slip if the friction force is not sufficient to drive the load. The relationship between the tensions in the tight and loose sides conforms to the Euler equation. The model accounts for centrifugal loading in the flexible belt, pulley inertia, and bearing friction.\n\nConnection S is a conserving rotational port associated with the pulley shaft. Connections A and B are the conserving translational ports associated with the belt ends. When the angular velocity at S is positive, the translational velocity at B is positive and the translational velocity at A is negative (or positive) when the Belt Ends move in the opposite (or same) direction. When translation is enabled, Connection C is a conserving translational port associated with the pulley center. A positive pulley center velocity is in the same direction as a positive velocity at belt end B.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Cable",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Cable",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Cable",
+      "maskDescription": "This block represents a cable or rope segment with longitudinal motion. The block models axial stiffness and damping. Optionally include slack, mass, and gravity effects. Model the cable properties as constants or functions of rest length.\n\nThe ideal cable model implements stiffness and damping throughout all cable stretch values. The cable model with slack applies stiffness and damping only when the cable stretch is greater than 0. Rate of stretch is base velocity minus follower velocity.\n\nWhen modeling mass or gravity, half the cable mass or gravity force is applied to each end of the cable segment, respectively. The force of gravity is cable mass multiplied by g*cos(θ).\n\nConnections B (base) and F (follower) are mechanical translational conserving ports that represent contact points between the cable segment and adjacent objects. Velocities at connections B and F are the instantaneous velocities at the contact points. The cable stretches in tension when the base port leads the follower port. Optional port L is the physical signal port that specifies the variable length. Length is base position minus follower position.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "Chain Drive",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Chain Drive",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Chain Drive",
+      "maskDescription": "Represents a drive built of two sprockets connected by a roller chain. The model accounts for slack in the chain and can be backdriven.\n\nThe drive ratio is the ratio of the sprocket A pitch radius to the sprocket B pitch radius. The model allows the chain to flex and accounts for chain stiffness and damping along with viscous damping in the sprocket bearings. All damping terms can be set to zero.\n\nIf a maximum chain tension is specified and the chain tension exceeds this maximum value, simulation stops with an error.\n\nConnections A and B are the mechanical rotational conserving ports associated with sprocket A and sprocket B, respectively.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Flexible Shaft",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Flexible Shaft",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Flexible Shaft",
+      "maskDescription": "Represents a driveline shaft with optional torsional and bending compliance.\n\nTo approximate the associated distributed parameter equation, the torsional dynamics of the flexible shaft uses an N-element lumped mass method. The equivalent circuit is comprised of N+1 lumped inertias in series with N parallel spring-dampers.\n\nYou can model static mass unbalances or external forces at one or more shaft locations that cause bending dynamics. To represent the bending dynamics, the block can use either an N-element lumped mass model with N+1 inertias connected in series by N flexible elements or M eigenmodes that are derived from the lumped mass model. The bending shaft can have rigid disks or ideal point masses concentrically attached to it. The eigenmode model is typically more computationally efficient than the lumped mass model.\n\nThe bending dynamics are completely contained within the block and are not transmitted between blocks. The torsion dynamics are input excitations to the bending model, but the bending dynamics do not affect the torsion dynamics.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports that transmit the torsion dynamics.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rod",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Rod",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Rod",
+      "maskDescription": "Represents the longitudinal dynamics of a rod using an N-element lumped parameter model to approximate the associated distributed parameter equations. The rod is represented by an equivalent circuit comprised of (N+1) lumped masses connected in series by N springs. Each spring also has a parallel damper.\n\nCompression is assumed purely longitudinal with no bending.\n\nConnections B (base) and F (follower) are mechanical translational conserving ports.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rope Drum",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Rope Drum",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Rope Drum",
+      "maskDescription": "Represents a rope tightly wound around a rotating drum. The rope is appropriately tensioned such that the rope and the drum do not slip with respect to each other. The rope can be wound such that its ends travel in the same or in the opposite translational direction. A positive translation of rope end A corresponds to a positive rotation of the drum.\n\nConnection S is a mechanical rotational conserving port associated with the rotational axis of the drum. Connections A and B are mechanical translational ports associated with the two ends of the rope.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Shock Absorber",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Shock Absorber",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Shock Absorber",
+      "maskDescription": "Represents a translational shock absorber. The initial spring force is zero if the initial deformation is set to zero. The damping force is the sum of viscous and Coulomb friction forces. Optionally you can include compliant hard stops that limit the spring-damper travel. Hard stop bounds are defined relative to the zero spring deformation point.\n\nConnections R and C are mechanical translational conserving ports. The positive direction is from port R to port C. The force is positive if it acts from R to C.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Nonlinear Rotational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Rotational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Nonlinear Rotational\nDamper",
+      "maskDescription": "Models a nonlinear rotational damper.\n\nIf Parameterization is set to By polynomial, torque, T, is calculated as T = b1 * w + sign(w) * b2 * w^2 ... + b5 * w^5, where b1 through b5 are the first through fifth-order coefficients, and w is the rotational velocity of port R minus the rotational velocity of port C. The unit specified is the unit of b1.\n\nIf Parameterization is set to By table lookup, torque is calculated using the tabulated values of torque and angular velocity. The torque must be zero when the angular velocity is zero.\n\nConnections R and C are mechanical rotational conserving ports.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Nonlinear Rotational Spring",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Rotational Spring",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Nonlinear Rotational\nSpring",
+      "maskDescription": "Models a nonlinear rotational spring.\n\nIf Parameterization is set to By polynomial, torque, T, is calculated as T = k1 * theta + sign(theta) * k2 * theta^2 ... + k5 * theta^5, where k1 through k5 are the first through fifth-order coefficients, and theta is the current deformation. The unit specified is the unit of k1.\n\nIf Parameterization is set to By table lookup, torque is calculated using the tabulated values of torque and deformation. The torque must be zero when the deformation is zero.\n\nConnections R and C are mechanical rotational conserving ports.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Nonlinear Translational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Translational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Nonlinear\nTranslational Damper",
+      "maskDescription": "Models a nonlinear translational damper.\n\nIf Parameterization is set to By polynomial, force, F, is calculated as F = b1 * v + sign(v) * b2 * v^2 ... + b5 * v^5, where b1 through b5 are the first through fifth-order coefficients, and v is the velocity of port R minus the velocity of port C. The unit specified is the unit of b1.\n\nIf Parameterization is set to By table lookup, force is calculated using the tabulated values of force and velocity. The force must be zero when the velocity is zero.\n\nConnections R and C are mechanical translational conserving ports.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Nonlinear Translational Spring",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Nonlinear Translational Spring",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Nonlinear\nTranslational Spring",
+      "maskDescription": "Models a nonlinear translational spring.\n\nIf Parameterization is set to By polynomial, force, F, is calculated as F = k1 * x + sign(x) * k2 * x^2 ... + k5 * x^5, where k1 through k5 are the first through fifth-order coefficients, and x is the current deformation. The unit specified is the unit of k1.\n\nIf Parameterization is set to By table lookup, force is calculated using the tabulated values of force and deformation. The force must be zero when the deformation is zero.\n\nConnections R and C are mechanical translational conserving ports.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Rotational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Rotational Damper",
+      "maskDescription": "Models a faultable linear rotational damper. The block can trigger fault events at a specified time or when the magnitude of the rotational acceleration exceeds a limit for a specified number of shocks.\n\nConnections R and C are mechanical rotational conserving ports. The block positive direction is from port R to port C. This means that the torque is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Translational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Translational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Translational Damper",
+      "maskDescription": "Models a faultable linear translational damper. The block can trigger fault events at a specified time or when the magnitude of the translational acceleration exceeds a limit for a specified number of shocks.\n\nConnections R and C are mechanical translational conserving ports. The block positive direction is from port R to port C. This means that the force is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Rotational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Rotational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Variable Rotational\nDamper",
+      "maskDescription": "Models a linear variable rotational damper. Torque, T, is calculated as T = B * w, where B is the physical signal input and w is the relative angular velocity between connections R and C. The Minimum damping coefficient prevents non-physical negative B values.\n\nConnections R and C are mechanical rotational conserving ports. The block positive direction is from port R to port C. This means that the torque is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Rotational Spring",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Rotational Spring",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Variable Rotational\nSpring",
+      "maskDescription": "Models a linear variable rotational spring. Torque, T, is calculated as T = K * theta, where K is the physical signal input and theta is the current deformation. The Minimum spring rate prevents non-physical negative K values.\n\nConnections R and C are mechanical rotational conserving ports. The block positive direction is from port R to port C. This means that the torque is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Translational Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Translational Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Variable\nTranslational Damper",
+      "maskDescription": "Models a linear variable translational damper. Force, F, is calculated as F = B * v, where B is the physical signal input and v is the relative velocity between connections R and C. The Minimum damping coefficient prevents non-physical negative B values.\n\nConnections R and C are mechanical translational conserving ports. The block positive direction is from port R to port C. This means that the force is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Translational Spring",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Springs & Dampers/Variable Translational Spring",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Variable\nTranslational Spring",
+      "maskDescription": "Models a linear variable translational spring. Force, F, is calculated as F = K * x, where K is the physical signal input and x is the current deformation. The Minimum spring rate prevents non-physical negative K values.\n\nConnections R and C are mechanical translational conserving ports. The block positive direction is from port R to port C. This means that the force is positive if it acts in the direction from R to C.",
+      "pathCategory": "Couplings & Drives/Springs & Dampers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Torque Converter",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Torque Converter",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Torque Converter",
+      "maskDescription": "Represents a torque converter that consists of an impeller, a turbine, and a stator. The block supports both driving, when power flows from the impeller to the turbine, and coasting, when power flows from the turbine to the impeller. The block only supports positive impeller speeds.\n\nWhen you set Coast mode modeling to Two-mode, you can specify different parameters for driving and coasting. You can optionally include inertia, damping, and lock-up clutch behavior.\n\nWhen you set Coast mode modeling to Continuous, the block uses the same parameters for both modes.\n\nConnections I and T are mechanical rotational conserving ports associated with the impeller and turbine, respectively. Positive torque flows from port I to port T. The physical signal input L specifies the lock-up clutch pressure.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Torsional Spring-Damper",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Torsional Spring-Damper",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Torsional\nSpring-Damper",
+      "maskDescription": "Represents a torsional spring-damper. The initial spring force is zero if the initial deformation is set to zero. The damping force is the sum of viscous and Coulomb friction forces. Optionally you can include compliant hard stops that limit the spring-damper travel. Hard stop bounds are defined relative to the zero spring deformation point.\n\nConnections R and C are mechanical rotational conserving ports. The positive direction is from port R to port C. The torque is positive if it acts from R to C.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Universal Joint",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Universal Joint",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Universal Joint",
+      "maskDescription": "Represents a joint that connects two rotating components. The physical signal input, A, specifies the angle in radians between the rotational axes of the components attached to rotational mechanical conserving ports B and F. Joint compliance can be specified with the Joint stiffness and Joint damping parameters.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Ratio Transmission",
+      "referenceBlock": "sdl_lib/Couplings & Drives/Variable Ratio Transmission",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "couplings-and-drives",
+      "maskType": "Variable Ratio\nTransmission",
+      "maskDescription": "Represents a variable ratio transmission for systems like mechanical belt CVT, electric, or hydraulic transmissions. The block includes transmission compliance.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. The physical signal input r specifies the ratio of follower to base torques, which equals the ratio of base to follower angular velocities. The Output shaft rotates parameter determines whether the rotational directions of the base and follower are the same or reversed when the ratio is positive. When the ratio is zero, there is no power transfer between the connections.",
+      "pathCategory": "Couplings & Drives",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Aerodynamic Propeller",
+      "referenceBlock": "sdl_lib/Engines & Motors/Aerodynamic Propeller",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Aerodynamic\nPropeller",
+      "maskDescription": "Represents an aerodynamic propeller that converts rotary motion to linear thrust. Propeller thrust and power are based on nondimensional coefficients that are a function of the vehicle's advance ratio, J, or advance angle, β, or on blade element momentum theory with airfoil table lookup. kT is the nondimensional thrust coefficient and kP is the nondimensional power coefficient. Distinct coefficients for four quadrant operation can be specified using advance angle, β, and nondimensional thrust and torque coefficients, Ct and Cq, respectively. Cl and Cd are blade airfoil lift and drag coefficients, respectively, which can be specified for multiple airfoils at different radial locations along the blades.\n\nThe Rotational connections parameter determines if the physical signals w and Q specify the rotational velocity and resistive torque, respectively, or if the mechanical rotational port, R1, is associated with the shaft. The Translational connections parameter determines if the physical signals Va, Vv, and Th specify the advance velocity, vehicle velocity, and thrust force, respectively, or if the mechanical translational conserving ports, R2 and C2, specify the vehicle and reference fluid, respectively. For the first four parameterizations, specify the direction of propeller rotation that produces positive thrust.\n\nFor a propeller with controllable-pitch blades, the physical signal input θ controls the pitch angle at a reference blade section. For the Airfoil parameterization, optionally enable transverse flow to expose the physical signal ports corresponding to the angle, ξ between external airflow and propeller shaft, and the longitudinal and lateral cyclic pitch inputs, θ_1s and θ_1c, respectively. This option also exposes the physical signal output ports corresponding to the longitudinal force, Fx, lateral force, Fy, roll moment, Mx, and pitch moment, My. Optionally specify variable density and expose physical signal input Rho by setting Fluid density specification to Variable. Optionally enable an efficiency sensor to expose the physical signal output E.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Air Intake",
+      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Air Intake",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Air Intake",
+      "maskDescription": "Represents an abstract air intake system to compute lumped-parameter air flow dynamics, designed for use with the internal combustion engine blocks. The model takes throttle angle and engine speed as input and computes intake manifold pressure.\n\nThe throttle input signal Thr lies between zero and one and specifies the normalized throttle open angle. The engine speed input signal EngSpd takes the crank rotational speed. Connection Pim is physical signal output port through which intake manifold pressure is reported.",
+      "pathCategory": "Engines & Motors/Engine Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Crankshaft",
+      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Crankshaft",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Crankshaft",
+      "maskDescription": "Represents an abstract engine crank to compute rotational motion of crankshaft, designed for use with internal combustion engine blocks. Connect this block with combustion cylinder block to compute crank-angle-resolved, instantaneous torque.\n\nConnection R is the mechanical rotational conserving port associated with the rotational dynamics at the crankshaft. Connection CrkPos is the physical output port for the crank position. Connection Spd is the physical output port for the crank rotational speed. Connection CylPwr is the physical array input port for the cylinder powers. Connections CylPwr1, CylPwr2, CylPwr3, and CylPwr4 are the physical input port for the cylinder power from the first, second, third, and fourth combustion cylinder, respectively. Connection AvrSpd is the physical output port for the cycle-average crank speed. Connection AvrTrq is the physical output port for the cycle-average net-indicated crank torque. Connection Trq is the physical output port for the instantaneous net-indicated crank torque.",
+      "pathCategory": "Engines & Motors/Engine Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Exhaust Manifold Thermal",
+      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Exhaust Manifold Thermal",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Exhaust Manifold\nThermal",
+      "maskDescription": "Represents the abstract exhaust manifold thermodynamics associated with the SI Combustion Cylinder block. The block takes the exhaust gas flow from the combustion cylinders and computes the exhaust manifold temperature.\n\nThe gas energy flow input signal Qeng takes the energy flow rate at the combustion cylinder outlets. Connection Texh is the physical signal output port that reports the exhaust manifold temperature.",
+      "pathCategory": "Engines & Motors/Engine Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Ignition Trigger",
+      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/Ignition Trigger",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Ignition Trigger",
+      "maskDescription": "Represents an abstract ignition trigger system, designed for use with the spark ignition engine component blocks.\n\nThe spark angle input signal SA takes the angle to trigger spark and is measured from top-dead center to the direction opposite to the crank rotation. The igniter switch input signal Sw takes 0 or 1 to turn off or on the igniter, respectively. The cam input signal Cam takes the crank position in 720-degree cycles. Connection Trig is physical signal output port through which asynchronous spark trigger event is reported.",
+      "pathCategory": "Engines & Motors/Engine Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "SI Combustion Cylinder",
+      "referenceBlock": "sdl_lib/Engines & Motors/Engine Subcomponents/SI Combustion Cylinder",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "SI Combustion\nCylinder",
+      "maskDescription": "Represents a crank-angle-resolved, instantaneous pressure production dynamics of spark-ignited, four-stroke internal combustion engine. This block takes control inputs such as fuel injection, spark, and valve timings, and it computes instantaneous cylinder pressure. To obtain instantaneous torque, connect this block with the Crankshaft block.\n\nThe ignition trigger event input signal IgTrig takes a rise edge from 0 to 1 to trigger spark. It must fall before next trigger. The air/fuel ratio input signal AfrCmd takes positive value representing the weight ratio of air to fuel. The stoichiometric AFR in the block is 14.6. The injector pulse width InjPw takes the duration for which the injector injects fuel. The intake VVT and exhaust VVT input signals InVT and ExVT, respectively, takes the angle to shift valve timings. Positive value for intake VVT or exhaust VVT advances or retards the valve timings, respectively. The intake manifold pressure Pim, instead of throttle, can be input signal. The back pressure Pback takes the pressure at the exhaust manifold. The crank position input signal CrkPos takes the crank position of the combustion cylinder. The speed input signal Spd takes the rotational speed of crankshaft. Connection CylPwr is physical signal output port through which combustion cylinder power is reported. Connections Weo, Vcyl, Pcyl, Tcyl, AFR, AirMassFlow, and FuelMassFlow are physical signal output ports through which engine outlet gas energy flow, cylinder volume, cylinder pressure, cylinder temperature, air/fuel ratio, air mass flow, and fuel mass flow are reported, respectively.",
+      "pathCategory": "Engines & Motors/Engine Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Generic Engine",
+      "referenceBlock": "sdl_lib/Engines & Motors/Generic Engine",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Generic Engine",
+      "maskDescription": "Represents a system-level model of internal combustion engines. Optional idle speed and red line controllers are included.<br/> <br/> The block can take throttle or torque command as input. The throttle input signal Thr lies between zero and one and specifies the torque demanded from the engine as a fraction of the maximum possible torque. The torque command input signal Trq takes torque reference value between zero and the maximum torque.<br/> <br/> If the engine speed falls below the speed determined by the sum of Stall speed threshold and Stall speed or the first element of Speed vector, the engine torque is blended to zero. If the engine speed exceeds the Maximum speed, the simulation stops and issues an error message.<br/> <br/> Connections F and B are mechanical rotational conserving ports associated with the engine crankshaft and engine block, respectively. Connections P and FC are physical signal output ports through which engine power and fuel consumption rate are reported.<br/> <br/> To plot engine torque and power curves, click the <b>Engine properties </b> button in the <b>Utilities</b> section.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Marine Propeller",
+      "referenceBlock": "sdl_lib/Engines & Motors/Marine Propeller",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Marine Propeller",
+      "maskDescription": "Represents a marine propeller that converts rotary motion to linear thrust. Thrust and rotational drag are based on nondimensional coefficients that are a function of the vehicle's advance ratio, J. kT is the nondimensional thrust coefficient and kQ is the nondimensional resistive torque coefficient. Distinct coefficients for four quadrant operation can be specified using advance angle, β, and nondimensional thrust and torque coefficients, Ct and Cq, respectively.\n\nThe Rotational connections parameter determines if the physical signals w and Q specify the rotational velocity and resistive torque, respectively, or if the mechanical rotational port, R1, is associated with the shaft. The Translational connections parameter determines if the physical signals Va, Vv, and Th specify the advance velocity, vessel velocity, and thrust force, respectively, or if the mechanical translational conserving ports, R2 and C2, specify the vessel and reference fluid, respectively.\n\nFor a propeller with controllable-pitch blades, the physical signal input PR controls the blade pitch-diameter ratio. Optionally specify variable density and expose physical signal input Rho by setting Fluid density specification to Variable. Optionally enable an efficiency sensor to expose the physical signal output E.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Motor & Drive",
+      "referenceBlock": "sdl_lib/Engines & Motors/Motor & Drive",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Motor & Drive",
+      "maskDescription": "This block represents a generic motor and drive operating in torque-control mode, or equivalently current-control mode. The block supports both motoring and generating regimes, and you can use it to represent servomotor and traction applications at a system level. The motor's permissible range of torques and speeds is defined by a torque-speed envelope, and the output torque tracks the torque reference demand Tr with time constant Tc.\n\nThe block must be connected to a DC supply network. The electrical losses are proportional to the square of the torque.\n\nThe block produces a positive torque acting from the mechanical C to R ports.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Piston",
+      "referenceBlock": "sdl_lib/Engines & Motors/Piston",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Piston",
+      "maskDescription": "Represents a piston and cylinder in a combustion engine. Cylinder pressure resulting from combustion and the flow of gas is specified by table lookups as a function of crank angle, angular velocity, and throttle (T). The piston stroke and rod are used to convert the pressure on the piston to torque applied from the base (B) to the follower (F). Optionally include fuel consumption from the port FC [kg/s].",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Piston Engine",
+      "referenceBlock": "sdl_lib/Engines & Motors/Piston Engine",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Piston Engine",
+      "maskDescription": "Represents an engine with individual pistons and optional shaft dynamics modeled.\n\nCylinder pressure resulting from combustion and the flow of gas is specified by table lookups as a function of crank angle, angular velocity, and throttle (T). The piston stroke and rod are used to convert the pressure on the piston to torque applied to the crankshaft. Pistons can have differing offsets to produce a more even net torque output.\n\nWith shaft dynamics enabled, the compliance is assumed equally distributed between the pistons with the last piston at the crankshaft connection, F.\n\nConnections B and F are mechanical rotational conserving ports associated with the engine block and engine crankshaft, respectively. Optionally include fuel consumption with the port FC [kg/s].",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Spark Ignition Engine",
+      "referenceBlock": "sdl_lib/Engines & Motors/Spark Ignition Engine",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Spark Ignition\nEngine",
+      "maskDescription": "Represents a naturally aspirated spark-ignited internal combustion engine. This block computes crank-angle-resolved, instantaneous speed and net indicated torque according to input commands such as throttle, air/fuel ratio, spark angle, and variable valve timings. If the engine speed exceeds the Engine speed simulation limit, the engine continues to operate but combustion is prevented from happening.<br/> <br/> The throttle input signal Thr lies between zero and one and specifies the normalized throttle open angle. The intake manifold pressure Pim can be an input signal instead of throttle. The igniter switch input signal IgSw takes 0 or 1 to turn off or on the igniter, respectively. The spark angle input signal SA takes crank angle to trigger spark and is measured from top-dead center to the direction opposite to crank rotation. The ignition trigger event input signal IgTrig takes a rise edge from 0 to 1 to trigger spark. It must fall before next trigger. The air/fuel ratio input signal AfrCmd takes positive value representing the weight ratio of air to fuel. The stoichiometric AFR in the block is 14.6. The injector pulse width InjPw takes the duration for which the injector injects fuel. The intake VVT and exhaust VVT input signals InVT and ExVT, respectively, takes the angle to shift valve timings. Positive value for intake VVT or exhaust VVT advances or retards the valve timings, respectively.<br/> The back pressure Pback takes the pressure at the exhaust manifold.<br/> <br/> Connection F is mechanical rotational conserving ports associated with the engine crankshaft.<br/> <br/> Connections AvrTrq, AvrSpd, crkpos, Pim, AirMassFlow, FuelMassFlow, AFR, Vcyl, Pcyl, Tcyl, Texh are physical signal output ports through which cycle-average net indicated torque, cycle-average speed, crank position, intake manifold pressure, cylinder air mass flow, cylinder fuel mass flow, air/fuel ratio, cylinder volume, cylinder pressure, cylinder temperature, and exhaust manifold temperature are reported, respectively.<br> <br/> To visualize engine performance, click the <b>Engine properties </b> button in the <b>Utilities</b> section.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Wind Turbine",
+      "referenceBlock": "sdl_lib/Engines & Motors/Wind Turbine",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "engines-and-motors",
+      "maskType": "Wind Turbine",
+      "maskDescription": "Represents a wind turbine that converts the kinetic energy of the wind into mechanical power. Optionally output thrust.\n\nModel power based on the nondimensional power coefficient, Cp, that is a function of the tip speed ratio and blade pitch angle, or airfoil lift and drag coefficients, Cl and Cd, that are functions of angle of attack along the blades.\n\nPhysical signal inputs V and β are the wind speed and blade pitch at the root. The optional physical signal output T senses thrust on the wind turbine. Port R is the mechanical rotational conserving port associated with the shaft.",
+      "pathCategory": "Engines & Motors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Compound Planetary Gear",
+      "referenceBlock": "sdl_lib/Gears/Compound Planetary Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Compound Planetary\nGear",
+      "maskDescription": "Represents a compound planetary gear train of two degrees of freedom consisting of carrier, ring, planet, and sun gears. The ring to planet and sun to planet ratios can be individually specified. The block is built as a structural model using Sun-Planet and Ring-Planet planetary subcomponent blocks. Compliance is not modeled in this block. Optionally include inertia and losses from gear meshing and viscous bearing friction. Meshing losses are parameterized in terms of the ordinary efficiencies of the sun-planet and ring-planet engagements. The ordinary efficiency is the efficiency with the carrier fixed.\n\nConnections C, R, and S are mechanical rotational conserving ports associated with the carrier, ring, and sun shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Cycloidal Drive",
+      "referenceBlock": "sdl_lib/Gears/Cycloidal Drive",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Cycloidal Drive",
+      "maskDescription": "Represents a cycloidal drive. The base shaft is eccentrically connected to a cycloid disc which rotates rollers connected to the follower shaft. The cycloid disc teeth mesh with a stationary ring gear. The follower shaft rotates in the opposite direction to the base shaft. Cycloidal drives typically have very low efficiency when backdriven.\n\nConnections B (base), F (follower), and R (ring) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Differential",
+      "referenceBlock": "sdl_lib/Gears/Differential",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Differential",
+      "maskDescription": "Represents a differential which is arranged as a planetary bevel gear train equipped with an additional bevel gear transmission between the driveshaft and the carrier. The pinion gear of this transmission is attached to the driveshaft while the large bevel crown gear is affixed to the carrier. Compliance is not modeled in this block. Optionally include inertia and losses from gear meshing and viscous bearing friction.\n\nConnections D, S1, and S2 are mechanical rotational conserving ports associated with the driveshaft and the two output shafts, respectively. S1 and S2 are the shafts belonging to the two sun gears. When there is no relative slippage across the differential, ports S1 and S2 both rotate in the positive direction when port D rotates in a positive direction if the crown gear is located to the right of centerline. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Double-Pinion Planetary Gear",
+      "referenceBlock": "sdl_lib/Gears/Double-Pinion Planetary Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Double-Pinion\nPlanetary Gear",
+      "maskDescription": "Represents a double-pinion planetary gear train. The block is built as a structural model using Ring-Planet, Planet-Planet, and Sun-Planet subcomponent blocks. Compliance is not modeled in this block. Optionally include inertia and losses from gear meshing and viscous bearing friction. Meshing losses are parameterized in terms of the ordinary efficiencies of the sun-planet, ring-planet, and planet-planet engagements. The ordinary efficiency is the efficiency with the carrier fixed.\n\nConnections C, S, and R are mechanical rotational conserving ports associated with the carrier, sun, and the ring shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Harmonic Drive",
+      "referenceBlock": "sdl_lib/Gears/Harmonic Drive",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Harmonic Drive",
+      "maskDescription": "Represents a harmonic drive using strain wave gearing. The base shaft connects to a strain wave generator inside an elliptical gear. This gear meshes with an external circular gear, connected to the follower shaft. Rotation of the base shaft causes a slower rotation of the follower shaft in the reverse direction.\n\nConnections B (base, strain wave generator), F (follower, flexible elliptical gear), and C (circular ring) are mechanical rotational conserving ports. Optionally include thermal effects and expose thermal conserving port H.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Limited-Slip Differential",
+      "referenceBlock": "sdl_lib/Gears/Limited-Slip Differential",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Limited-Slip\nDifferential",
+      "maskDescription": "Represents a limited slip differential which combines a differential with a disk friction clutch. The clutch plates are pressed together via a spring preload, and serve to reduce the velocity difference between the two connected shafts.\n\nConnections D, S1, and S2 are mechanical rotational conserving ports associated with the driveshaft and the two output shafts, respectively. S1 and S2 are the shafts belonging to the two sun gears. When there is no relative slippage across the differential, ports S1 and S2 both rotate in the positive direction when port D rotates in a positive direction if the crown gear is located to the right of centerline. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Planetary Gear",
+      "referenceBlock": "sdl_lib/Gears/Planetary Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Planetary Gear",
+      "maskDescription": "Represents a planetary gear train of two degrees of freedom consisting of carrier, ring, planet, and sun gears. The block is built as a structural model using Sun-Planet and Ring-Planet planetary subcomponent blocks. Compliance is not modeled in this block. Optionally include inertia and losses from gear meshing and viscous bearing friction. Meshing losses are parameterized in terms of the ordinary efficiencies of the sun-planet and ring-planet engagements. The ordinary efficiency is the efficiency with the carrier fixed.\n\nConnections C, R, and S are mechanical rotational conserving ports associated with the carrier, ring, and sun shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Planet-Planet",
+      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Planet-Planet",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Planet-Planet",
+      "maskDescription": "Represents a planetary mechanism of two degrees of freedom consisting of a carrier and a pair of meshed planet pinions installed on the carrier at two different locations relative to the axis of rotation. The block is primarily intended to be used as a building block for planetary trains with spur or helical gears with reversing planet or with multiple pinions on the same pinion shaft. No inertia or compliance is modeled in this block. You can optionally include gear meshing and viscous bearing losses. Meshing losses are parameterized in terms of the ordinary efficiency; that is, the efficiency of the path between the inner and outer planet links with the carrier fixed.\n\nConnections C, Pi, and Po are mechanical rotational conserving ports associated with the carrier, internal and outer planets, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Planetary Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Ring-Planet",
+      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Ring-Planet",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Ring-Planet",
+      "maskDescription": "Represents a planetary mechanism of two degrees of freedom consisting of a carrier with planetary gears meshing with a ring gear. The block is primarily intended to be used as a building block for a variety of planetary trains with spur or helical gears. No inertia or compliance is modeled in this block. You can optionally include gear meshing and viscous bearing losses. Meshing losses are parameterized in terms of the ordinary efficiency; that is, the efficiency of the path between the planet and the ring gear links with the carrier fixed.\n\nConnections C, P, and R are mechanical rotational conserving ports associated with the carrier, planet, and ring shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Planetary Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sun-Planet",
+      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Sun-Planet",
+      "maskDescription": "Represents a planetary mechanism of two degrees of freedom consisting of a carrier with planetary gears meshing with a sun gear. The block is primarily intended to be used as a building block for a variety of planetary trains with spur or helical gears. No inertia or compliance is modeled in this block. You can optionally include gear meshing and viscous bearing losses. Meshing losses are parameterized in terms of the ordinary efficiency; that is, the efficiency of the path between the planet and the sun gear links with the carrier fixed.\n\nConnections C, P, and S are mechanical rotational conserving ports associated with the carrier, planet, and sun shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Planetary Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sun-Planet Bevel",
+      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet Bevel",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Sun-Planet Bevel",
+      "maskDescription": "Represents a planetary mechanism of two degrees of freedom consisting of a carrier with bevel planetary gears meshing with a bevel sun gear. The block is primarily intended to be used as a building block for a variety of planetary trains with bevel gears. No inertia or compliance is modeled in this block. You can optionally include gear meshing and viscous bearing losses. Meshing losses are parameterized in terms of the ordinary efficiency; that is, the efficiency of the path between the planet and the sun gear links with the carrier fixed.\n\nConnections C, P, and S are mechanical rotational conserving ports associated with the carrier, planet, and sun shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Planetary Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sun-Planet Worm Gear",
+      "referenceBlock": "sdl_lib/Gears/Planetary Subcomponents/Sun-Planet Worm Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Sun-Planet Worm Gear",
+      "maskDescription": "Represents a two degree-of-freedom planetary mechanism consisting of a carrier with planetary gears meshing with a sun gear. The sun and planet gears are crossed helical spur gears arranged as a worm-gear transmission in which the planet gear is the worm. No inertia or compliance is modeled in this block.\n\nYou can optionally include gear meshing and viscous bearing losses. Meshing losses are parameterized in terms of the ordinary efficiency, which is the efficiency of the path between the worm (planet) and the sun gear with the carrier fixed. The efficiency depends on the direction of power flow. You can either specify the efficiency directly or derive it from geometrical parameters. Reverse efficiency (from sun to worm) can be negative, which results in self-locking.\n\nConnections C, W, and S are the mechanical rotational conserving ports associated with the carrier, worm (planet), and sun shafts, respectively. If the Worm thread type is set to Right-hand, a positive worm rotation gives rise to a positive sun gear rotation. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Planetary Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Ravigneaux Gear",
+      "referenceBlock": "sdl_lib/Gears/Ravigneaux Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Ravigneaux Gear",
+      "maskDescription": "Represents a Ravigneaux planetary gear train that can be used as a part of an automatic transmission. The block is built as a structural model using Ring-Planet, Planet-Planet, and two Sun-Planet subcomponent blocks connected in accordance with the Ravigneaux gear layout. Compliance is not modeled in this block. Optionally include inertia and losses from gear meshing and viscous bearing friction. Meshing losses are parameterized in terms of the ordinary efficiencies of the sun-planet, ring-planet, and planet-planet engagements. The ordinary efficiency is the efficiency with the carrier fixed.\n\nConnections C, SS, SL, and R are mechanical rotational conserving ports associated with the carrier, small sun, large sun, and the ring shafts, respectively. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Leadscrew",
+      "referenceBlock": "sdl_lib/Gears/Rotational- Translational/Leadscrew",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Leadscrew",
+      "maskDescription": "Represents a leadscrew that converts rotational motion into translational motion and vice versa. You can optionally include friction losses specified either in terms of the friction coefficient and geometrical parameters, or in terms of efficiencies for forward (from screw to nut) and reverse (from nut to screw) power flows. If efficiency for reverse power flow is set to a negative value, the mechanism exhibits so-called self-locking features, and power can not be transmitted from nut to screw unless some torque is applied to the screw to release the locked mechanism.\n\nConnection S is the mechanical rotational conserving port corresponding to the screw. Connection N is the mechanical translational conserving port corresponding to the nut. The nut moves in positive direction if a right-hand screw is rotated in positive direction. The thread type can be set to the left-hand helix to reverse the nut motion. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Rotational- Translational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rack & Pinion",
+      "referenceBlock": "sdl_lib/Gears/Rotational- Translational/Rack & Pinion",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Rack & Pinion",
+      "maskDescription": "Represents a rack and pinion gear. No inertia or compliance is modeled in this block. You can optionally include gear meshing and viscous losses.\n\nConnections P and R are the mechanical rotational and translational conserving ports associated with the pinion and rack, respectively. Specify the direction of the rack motion with the Rack direction parameter. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears/Rotational- Translational",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simple Gear",
+      "referenceBlock": "sdl_lib/Gears/Simple Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Simple Gear",
+      "maskDescription": "Represents a fixed-ratio gear or gear box. No inertia or compliance is modeled in this block. You can optionally include gear meshing, backlash, and viscous bearing losses.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Specify the relation between base and follower rotation directions with the Output shaft rotates parameter. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simple Gear with Variable Efficiency",
+      "referenceBlock": "sdl_lib/Gears/Simple Gear with Variable Efficiency",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Simple Gear with\nVariable Efficiency",
+      "maskDescription": "Represents a fixed-ratio gear or gear box. The meshing efficiency is set with a physical signal input E. No inertia or compliance is modeled in this block. You can optionally include viscous bearing losses.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports. Specify the relation between base and follower rotation directions with the Output shaft rotates parameter. Optionally include thermal effects and expose thermal conserving port H by setting Thermal port to Model.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Transmission",
+      "referenceBlock": "sdl_lib/Gears/Transmission",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Transmission",
+      "maskDescription": "Represents a system level powertrain transmission. The physical signal input, G, determines which gear ratio is selected. An input of -1 indicates reverse while an input of 0 indicates neutral. Optionally include shift lag to place the transmission in neutral while changing gears.\n\nConnections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Worm Gear",
+      "referenceBlock": "sdl_lib/Gears/Worm Gear",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "gears",
+      "maskType": "Worm Gear",
+      "maskDescription": "Represents a worm gear. You can optionally include friction losses by specifying either the friction coefficient and geometrical parameters, or the efficiencies for forward (from worm to gear) and reverse (from gear to worm) power flows. If you set efficiency for reverse power flow to a negative value, the worm gear self-locks in such a way that power can not be transmitted from gear to worm, unless some torque is applied to the worm to release the locked mechanism.\n\nConnections W and G are mechanical rotational conserving ports associated with the worm and gear, respectively. If the Worm thread type is set to Right-hand, then a positive rotation at W results in a positive rotation at G. Optionally include thermal effects and expose thermal conserving port H by setting Friction model to a temperature-dependent setting.",
+      "pathCategory": "Gears",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Unbalanced Load",
+      "referenceBlock": "sdl_lib/Inertias & Loads/Unbalanced Load",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "inertias-and-loads",
+      "maskType": "Unbalanced Load",
+      "maskDescription": "The block represents an unbalanced load with an instantaneous rotational inertia dependent on the angle. The inertia can be specified in terms of the path of its rotation or directly as a function of rotation angle.",
+      "pathCategory": "Inertias & Loads",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Inertia",
+      "referenceBlock": "sdl_lib/Inertias & Loads/Variable Inertia",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "inertias-and-loads",
+      "maskType": "Variable Inertia",
+      "maskDescription": "The block represents an ideal variable inertia.\n\nThe block has one mechanical rotational conserving port and one physical signal input representing the inertia. The block saturates the input inertia to be greater than or equal to the Minimum inertia.\n\nThe block positive direction is from its port to the reference point. This means that the inertia torque is positive if the inertia is accelerated in positive direction.",
+      "pathCategory": "Inertias & Loads",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Variable Mass",
+      "referenceBlock": "sdl_lib/Inertias & Loads/Variable Mass",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "inertias-and-loads",
+      "maskType": "Variable Mass",
+      "maskDescription": "The block represents an ideal variable mass.\n\nThe block has one mechanical translational conserving port and one physical signal input representing the mass. The block saturates the input mass to be greater than or equal to the Minimum mass.\n\nThe block positive direction is from its port to the reference point. This means that the inertia force is positive if mass is accelerated in positive direction.",
+      "pathCategory": "Inertias & Loads",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotational Power Sensor",
+      "referenceBlock": "sdl_lib/Sensors/Rotational Power Sensor",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sensors",
+      "maskType": "Rotational Power\nSensor",
+      "maskDescription": "The block calculates the power taken by the load connected across the R and C ports under the assumption that only the load is connected to the R port. Refer to the block icon for the arrangement of internal torque and angular velocity sensors.\n\nThe sensor can return either instantaneous power, power averaged over a fixed time period, power averaged over each vibration cycle, or power averaged over each revolution.\n\nConnections R, C, and S are mechanical rotational conserving ports. Port P is a physical signal output.",
+      "pathCategory": "Sensors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Translational Power Sensor",
+      "referenceBlock": "sdl_lib/Sensors/Translational Power Sensor",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sensors",
+      "maskType": "Translational Power\nSensor",
+      "maskDescription": "The block calculates the power taken by the load connected across the R and C ports under the assumption that only the load is connected to the R port. Refer to the block icon for the arrangement of internal force and velocity sensors.\n\nThe sensor can return either instantaneous power, power averaged over a fixed time period, or power averaged over each vibration cycle.\n\nConnections R, C, and S are mechanical translational conserving ports. Port P is a physical signal output.",
+      "pathCategory": "Sensors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Battery (System-Level)",
+      "referenceBlock": "sdl_lib/Sources/Battery (System-Level)",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Battery\n(System-Level)",
+      "maskDescription": "This block models a battery. If you select Infinite for the Battery charge capacity parameter, the block models the battery as a series internal resistance and a constant voltage source. If you select Finite for the Battery charge capacity parameter, the block models the battery as a series internal resistance plus a charge-dependent voltage source defined by:\n\n  V = Vnom*SOC/(1-beta*(1-SOC))\n\nwhere SOC is the state of charge and Vnom is the nominal voltage. Coefficient beta is calculated to satisfy a user-defined data point [AH1,V1].",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Force Noise Source",
+      "referenceBlock": "sdl_lib/Sources/Force Noise Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Force Noise Source",
+      "maskDescription": "The block produces zero-mean normally (Gaussian) distributed force based on the power spectral density input and a random noise source. The seed can be regenerated for each simulation run, fixed at the time of block creation, or fixed to a user-provided value. The input port, P, is the single-sided noise power spectral density in N^2/Hz.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotational Velocity Noise Source",
+      "referenceBlock": "sdl_lib/Sources/Rotational Velocity Noise Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Rotational Velocity\nNoise Source",
+      "maskDescription": "The block produces zero-mean normally (Gaussian) distributed rotational velocity based on the power spectral density input and a random noise source. The seed can be regenerated for each simulation run, fixed at the time of block creation, or fixed to a user-provided value. The input port, P, is the single-sided noise power spectral density in (rad/s)^2/Hz.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sinusoidal Force Source",
+      "referenceBlock": "sdl_lib/Sources/Sinusoidal Force Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Sinusoidal Force\nSource",
+      "maskDescription": "The block produces sinusoidal force with a constant offset.\n\nBlock connections B and F are mechanical translational conserving ports. A positive force value generates force acting from B to F.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sinusoidal Rotational Velocity Source",
+      "referenceBlock": "sdl_lib/Sources/Sinusoidal Rotational Velocity Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Sinusoidal\nRotational Velocity\nSource",
+      "maskDescription": "The block produces sinusoidal rotational velocity with a constant offset.\n\nBlock connections B and F are mechanical rotational conserving ports. The relative velocity is determined as W = W_F - W_B, where W_B and W_F are the absolute rotational velocities of terminals B and F, respectively.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sinusoidal Torque Source",
+      "referenceBlock": "sdl_lib/Sources/Sinusoidal Torque Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Sinusoidal Torque\nSource",
+      "maskDescription": "The block produces sinusoidal torque with a constant offset.\n\nBlock connections B and F are mechanical rotational conserving ports. A positive torque value generates torque acting from B to F.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sinusoidal Translational Velocity Source",
+      "referenceBlock": "sdl_lib/Sources/Sinusoidal Translational Velocity Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Sinusoidal\nTranslational\nVelocity Source",
+      "maskDescription": "The block produces sinusoidal translational velocity with a constant offset.\n\nBlock connections B and F are mechanical translational conserving ports. The relative velocity is  determined as V = V_F - V_B, where V_B and V_F are the absolute velocities of terminals B and F, respectively.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Torque Noise Source",
+      "referenceBlock": "sdl_lib/Sources/Torque Noise Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Torque Noise Source",
+      "maskDescription": "The block produces zero-mean normally (Gaussian) distributed torque based on the power spectral density input and a random noise source. The seed can be regenerated for each simulation run, fixed at the time of block creation, or fixed to a user-provided value. The input port, P, is the single-sided noise power spectral density in (N*m)^2/Hz.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Translational Velocity Noise Source",
+      "referenceBlock": "sdl_lib/Sources/Translational Velocity Noise Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "sources",
+      "maskType": "Translational\nVelocity Noise\nSource",
+      "maskDescription": "The block produces zero-mean normally (Gaussian) distributed translational velocity based on the power spectral density input and a random noise source. The seed can be regenerated for each simulation run, fixed at the time of block creation, or fixed to a user-provided value. The input port, P, is the single-sided noise power spectral density in (m/s)^2/Hz.",
+      "pathCategory": "Sources",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Longitudinal Vehicle",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Longitudinal Vehicle",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Longitudinal Vehicle",
+      "maskDescription": "Represents an abstract vehicle confined to longitudinal motion. You can parameterize the block using commonly available vehicle specification information to perform efficient, high-level system analysis. The block includes non-slipping tires and simple brakes.<br/> <br/> Connection Axle is the mechanical rotational conserving port associated with the rotational dynamics at the wheel hub.\n\nConnection Brake is the physical input port for the longitudinal braking force.\n\nConnection Grade is the physical input port for the road incline.\n\nConnection Wind is the physical input port for the wind speed where positive values represent a headwind, and negative values represent a tailwind.\n\nConnection VehSpd is the physical output port for the longitudinal vehicle speed.\n\nConnection G is the physical output port for the acceleration G-force. <br/> <br/> To visualize vehicle properties, click the <b>Vehicle properties</b> button in the <b>Utilities</b>.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Road Profile",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Road Profile",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Road Profile",
+      "maskDescription": "Represents a road profile with varying elevation and friction properties. Use the block with the Vehicle Body and Tire blocks. As the vehicle travels, the axle parameters and the position of the CG determine the position of the front and rear axles. The block uses the axle positions to compute vehicle angle and tire friction coefficients.\n\nH is a mechanical translational conserving port that connects to the H port of the Vehicle Body block. The physical signal output, beta, gives the angle of the vehicle. MF and MR are conditional physical signal vectors that represent the friction coefficients of the front and rear axles. MF and MR are four-element vectors for the Magic Formula friction model and two-element vectors for the friction coefficients friction model.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Three-Axle Vehicle Body",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Three-Axle Vehicle Body",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Three-Axle Vehicle\nBody",
+      "maskDescription": "Represents a three-axle vehicle body with suspensions. The block accounts for body mass, aerodynamic drag, road incline, and weight distribution between axles due to acceleration and road profile. The vehicle can have a constant or variable drag coefficient. The vehicle can have the same or a different number of wheels on each axle. Optionally specify the initial pitch angle, initial pitch angle rate, initial CG height, and initial CG vertical velocity by disabling the Initialize at pitch and heave equilibrium parameter.\n\nConnection H is the mechanical translational conserving port associated with the horizontal motion of the vehicle body. The resulting traction motion developed by tires should be connected to this port. Connections V, NF, NM and NR are physical signal output ports for vehicle longitudinal velocity and front, middle, and rear normal wheel forces, respectively. Wheel forces are considered positive if acting downwards.\n\nConnection W is the physical signal input port that corresponds to headwind speed. If variable drag coefficient is modeled, the physical signal input port CD is the drag coefficient. Connection β is the physical signal input port corresponding to road inclination angle.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Tire (Friction Parameterized)",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Friction Parameterized)",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Tire (Friction\nParameterized)",
+      "maskDescription": "Represents a model of a tire parameterized with static and kinetic friction coefficients. When the static friction limit is exceeded, the tire loses traction and begins to slip. The kinetic friction coefficient determines the ability of the tire to transmit torque when slipping. The kinetic friction coefficient is fixed or a function of the current slip. The tire regains traction when the magnitude of the relative velocity between the tire and ground is less than the traction velocity tolerance parameter.\n\nConnection A is the mechanical rotational conserving port for the wheel axle. Connection H is the mechanical translational conserving port for the wheel hub through which the thrust developed by the tire is applied to the vehicle. Connection N is a physical signal input port that applies the normal force acting on the tire. The force is considered positive if it acts downwards. Connection S is a physical signal output port that reports the tire slip. Optionally expose physical signal port M by setting Friction model to Physical signal friction coefficients. Physical signal port M accepts a two element vector corresponding to the static and kinetic friction coefficients.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Tire (Magic Formula)",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Magic Formula)",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Tire (Magic Formula)",
+      "maskDescription": "Represents the longitudinal behavior of a highway tire characterized by the tire Magic Formula. Optionally, the effects of tire inertia, compliance, and rolling resistance can be included. The effects of scaling coefficients can optionally be included when Parameterize by is Load-dependent Magic Formula coefficients or Effective rolling radius model is Load and velocity-dependent Magic Formula.<br/> <br/> Connection A is the mechanical rotational conserving port for the wheel axle. Connection H is the mechanical translational conserving port for the wheel hub through which the thrust developed by the tire is applied to the vehicle. Connection N is a physical signal input port that applies the normal force acting on the tire. The force is considered positive if it acts downwards. Connection S is a physical signal output port that reports the tire slip. Optionally expose physical signal port M by setting Parameterize by to Physical signal Magic Formula coefficients. Physical signal port M accepts a four element vector corresponding to the B, C, D, and E Magic Formula coefficients.<br/> <br/> To plot longitudinal force as a function of wheel slip, click the <b>Friction force versus slip</b> button in the <b>Plots</b> section.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Tire (Simple)",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire (Simple)",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Tire (Simple)",
+      "maskDescription": "Represents a simple, no-slip model of a tire parameterized by its radius. Tire inertia and longitudinal stiffness and damping can be included.\n\nConnection A is the mechanical rotational conserving port for the wheel axle. Connection H is the mechanical translational conserving port for the wheel hub.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rolling Resistance",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire Subcomponents/Rolling Resistance",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Rolling Resistance",
+      "maskDescription": "Models a resistance force exerted on the wheel hub due to rolling resistance in the road-wheel contact. The model can use a constant resistance coefficient or a pressure and velocity dependent model based on either the SAE J2452 standard or the Magic Formula.\n\nConnection H is a mechanical translational conserving port associated with the hub on which the tire is installed. Connection N is a physical signal input port that applies the normal force acting on the tire. The force is considered positive if it acts downwards. The resistance force is zero if the normal force is negative. When the Magic Formula model is used, Connection T is a physical signal input port that applies the friction force of the road on the tire. The friction force is considered positive if it acts forwards.",
+      "pathCategory": "Tires & Vehicles/Tire Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Tire-Road Interaction (Magic Formula)",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Tire Subcomponents/Tire-Road Interaction (Magic Formula)",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Tire-Road\nInteraction (Magic\nFormula)",
+      "maskDescription": "Represents the interaction between the tire tread and road pavement using the tire Magic Formula.<br/> <br/> Connections T and H are mechanical translational conserving ports for the tire tread and the wheel hub through which the thrust developed by the tire is applied to the vehicle, respectively. Connection N is a physical signal input port that applies the normal force acting on the tire. The force is considered positive if it acts downwards. Connection S is a physical signal output port that reports the tire slip. Optionally expose physical signal port M by setting Parameterize by to Physical signal Magic Formula coefficients. Physical signal port M accepts a four element vector corresponding to the B, C, D, and E Magic Formula coefficients.<br/> <br/> To plot longitudinal force as a function of wheel slip, click the <b>Friction force versus slip</b> button in the <b>Plots</b> section.",
+      "pathCategory": "Tires & Vehicles/Tire Subcomponents",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Vehicle Body",
+      "referenceBlock": "sdl_lib/Tires & Vehicles/Vehicle Body",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "tires-and-vehicles",
+      "maskType": "Vehicle Body",
+      "maskDescription": "Represents a two-axle vehicle body in longitudinal motion. The block accounts for body mass, aerodynamic drag, road incline, and weight distribution between axles due to acceleration and road profile. The vehicle can have a constant or variable drag coefficient. The vehicle can have the same or a different number of wheels on each axle. Optionally include pitch and suspension dynamics or additional variable mass and inertia. The vehicle does not move vertically relative to the ground.\n\nConnection H is the mechanical translational conserving port associated with the horizontal motion of the vehicle body. The resulting traction motion developed by tires should be connected to this port. Connections V, NF, and NR are physical signal output ports for vehicle velocity and front and rear normal wheel forces, respectively. Wheel forces are considered positive if acting downwards.\n\nConnection W is the physical signal input port that corresponds to headwind speed. If variable drag coefficient is modeled, the physical signal input port CD is the drag coefficient. Connection beta is the physical signal input port corresponding to road inclination angle.\n\nConnections CG and M are physical signal input ports that are enabled when modeling variable mass. CG accepts a two-element vector representing the x and y distance offsets from vehicle CG to additional load mass CG. M represents the additional mass. If both variable mass and pitch dynamics are included, the physical signal port J accepts the inertia of the additional mass about its own CG.",
+      "pathCategory": "Tires & Vehicles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "10-Speed",
+      "referenceBlock": "sdl_lib/Transmissions/10-Speed",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "10-Speed",
+      "maskDescription": "This transmission is composed of four planetary gearsets controlled by six disk clutches. The clutches are configured to implement ten forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 10 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "4-Speed CR-CR",
+      "referenceBlock": "sdl_lib/Transmissions/4-Speed CR-CR",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "4-Speed CR-CR",
+      "maskDescription": "This transmission is composed of a two planetary gearsets controlled by five friction clutches. The clutches are configured to implement four forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 4 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "4-Speed Ravigneaux",
+      "referenceBlock": "sdl_lib/Transmissions/4-Speed Ravigneaux",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "4-Speed Ravigneaux",
+      "maskDescription": "This transmission is composed of a Ravigneaux gearset controlled by five friction clutches. The clutches are configured to implement four forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 4 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "6-Speed Lepelletier",
+      "referenceBlock": "sdl_lib/Transmissions/6-Speed Lepelletier",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "6-Speed Lepelletier",
+      "maskDescription": "This transmission is composed of a Ravigneaux gearset and a planetary gearset controlled by five friction clutches. The clutches are configured to implement six forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 6 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "7-Speed Lepelletier",
+      "referenceBlock": "sdl_lib/Transmissions/7-Speed Lepelletier",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "7-Speed Lepelletier",
+      "maskDescription": "This transmission is composed of a Ravigneaux gearset and a planetary gearset controlled by six friction clutches. The clutches are configured to implement seven forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 7 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "8-Speed",
+      "referenceBlock": "sdl_lib/Transmissions/8-Speed",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "8-Speed",
+      "maskDescription": "This transmission is composed of four planetary gearsets controlled by three cone clutches and two brakes. The clutches and brakes are configured to implement eight forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 8 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "9-Speed",
+      "referenceBlock": "sdl_lib/Transmissions/9-Speed",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "transmissions",
+      "maskType": "9-Speed",
+      "maskDescription": "This transmission is composed of four planetary gearsets controlled by two dog clutches, two cone clutches, and two brakes. The clutches and brakes are configured to implement nine forward ratios, one reverse ratio, and neutral.\n\nThe Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 9 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports.",
+      "pathCategory": "Transmissions",
+      "introducedIn": "2023a"
+    }
+  ]
 }

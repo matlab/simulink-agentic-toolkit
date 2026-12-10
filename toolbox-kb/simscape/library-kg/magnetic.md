@@ -1,8 +1,8 @@
 ---
 type: Simulink Block Category
 title: Magnetic
-description: "Magnetic-domain elements, sources, and sensors (12 blocks)"
-tags: [toolbox-kb, simscape, magnetic]
+description: "Simscape > Magnetic (Magnetic Elements, Magnetic Sensors, Magnetic Sources) (13 blocks)"
+tags: [toolbox-kb, simscape]
 status: draft
 sources:
   - resource: matlab:fl_lib
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simscape
 kb_folder: simscape
 category: magnetic
-block_count: 12
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
+block_count: 13
+generated: { by: satk-toolbox-build/1, at: "2026-12-03T15:55:54Z" }
 ---
 
 # Magnetic
@@ -21,6 +21,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
 
 | Block | ReferenceBlock | Since | Intent |
 |---|---|---|---|
+| Electromagnetic Converter | fl_lib/Magnetic/Magnetic Elements/Electromagnetic Converter | R2023a+ | Provides a generic interface between the electrical and magnetic domains. If the current and voltage through and across the electrical ports are I and V, and the flux and magnetomotive force (mmf) through and across the magnetic ports are PHI and MMF, then MMF = N * I V = - N * dPHI/dt where parameter N is the number of electrical winding turns. These equations represent lossless electromagnetic energy conversion. If the current from the electrical + to - ports is positive, then the resulting mmf is positive acting across the magnetic N to S ports. A positive rate of change of flux flowing from N to S results in a negative induced voltage across the + and - ports. |
 | Fundamental Reluctance | fl_lib/Magnetic/Magnetic Elements/Fundamental Reluctance | R2023a+ | Models a magnetic reluctance, that is a component that resists flux flow. The ratio of the magnetomotive force (mmf) across the component to the resulting flux that flows through the component is constant, and the ratio value is directly defined as the reluctance, R. The terminals of the reluctance are denoted by N and S, respectively. By convention, the mmf across the reluctance is given by mmf(N) - mmf(S), and the sign of the flux is positive when flowing through the device from the N to the S terminal. |
 | Magnetic Reference | fl_lib/Magnetic/Magnetic Elements/Magnetic Reference | R2023a+ | Magnetic reference port. A model must contain at least one magnetic reference port. |
 | Permanent Magnet | fl_lib/Magnetic/Magnetic Elements/Permanent Magnet | R2023b+ | Models a permanent magnet, which is a component that passively generates a magnetic field. When you subject the block to an external magnetic field, the block approximates the flux density B of the resultant magnetic field using one of these linear relationships: B = bR + muR*mu0*H = bR/hC(hC+H) = muR*mu0*(hC+H) where H is the strength of the external magnetic field, bR is the remanent flux density of the magnet, hC is the coercivity of the magnet, muR is the relative magnetic permeability of material, and mu0 is the magnetic permeability constant. N and S denote the north and south terminals of the permanent magnet, respectively. By convention, the mmf across the permanent magnet is given by mmf(N) - mmf(S). The flux is positive when the flux flows through the device from the N to the S terminal. |

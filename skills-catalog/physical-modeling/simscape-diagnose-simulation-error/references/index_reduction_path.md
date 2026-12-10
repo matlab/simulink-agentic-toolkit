@@ -22,7 +22,7 @@ Record `summary1.numConstraints` as the baseline (N1).
 
 Use `model_overview` to find the Solver Configuration block (reference block: `nesl_utility/Solver Configuration`). Then use `model_query_params` to read its current `IndexReductionMethod`.
 
-If it is already `Projection`, stop: tell the user that the failure has a different root cause (see the "N2 == N1" causes in Step 3).
+If it is already `Projection`, go to the "N2 == N1" causes in Step 3.
 
 Otherwise, use `model_edit` (configure operation) to set `IndexReductionMethod` to `Projection`.
 
@@ -42,7 +42,7 @@ Record `summary2.numConstraints` as the new count (N2).
 **Interpretation:**
 
 - **If N2 > N1:** Projection exposed constraints that DerivativeReplacement was not handling: a high-index problem that requires Projection. Go to Step 4.
-- **If N2 == N1:** Switching to Projection did not change the constraint count. The transient initialization error is NOT caused by failed index reduction — the problem lies elsewhere. Use `model_edit` to set `IndexReductionMethod` back to its original value, and tell the user that this skill does not apply. Common alternative causes:
+- **If N2 == N1:** Switching to Projection did not change the constraint count. The transient initialization error is NOT caused by failed index reduction — the problem lies elsewhere. Use `model_edit` to set `IndexReductionMethod` back to its original value, and tell the user that Projection is not the fix. Common alternative causes:
   - **Inter-component non-reducible high-index constraint:** Two components on the same node both define the across-variable from independent state variables. The error message identifies the conflicting components directly; don't write code to trace the wiring. Neither method can detect or reduce this. Fix: insert an algebraic element to break the constraint. If the constrained differential variable is an across variable, insert something in **series** (e.g., a Rotational Damper). If the constrained differential variable is a through variable, insert something in **parallel**. A damper is ideal: one linear equation relating through and across variables.
   - **Failed IC/CIC solve for reasons other than index reduction:** the initialization Newton iteration diverged. Use [`initialization_analyzer`](initialization_analyzer.md) to trace the state trajectory of each Newton iteration (for models with the local solver enabled, use [`variable_viewer`](variable_viewer.md) instead). A single run captures multiple solves (IC at t=0, plus CIC and re-solves after mode changes); call `analysis.solveEvents()` first to list them and pick the `solveIdx` that matches the failure time reported in the error message. Then call `analysis.stateTable(solveIdx)` and `analysis.suggestions(solveIdx)` — do not use the default `solveIdx=1` unless the failure is at t=0.
 

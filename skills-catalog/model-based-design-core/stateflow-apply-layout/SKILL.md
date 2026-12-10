@@ -1,7 +1,7 @@
 ---
 name: stateflow-apply-layout
 description: >
-  Use when a Stateflow diagram needs arranging — after adding states,
+  Use when a Stateflow diagram needs layout — after adding states,
   transitions, or junctions through the Stateflow API has left elements
   overlapping, or when someone opens an existing chart, subchart state,
   box or function, atomic subchart, or atomic box and wants a messy diagram
@@ -10,7 +10,7 @@ description: >
 license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
 metadata:
   author: MathWorks
-  version: "2.4.1"
+  version: "2.5.0"
 ---
 
 # Apply Stateflow Layout
@@ -33,7 +33,7 @@ Apply auto-layout to Stateflow subviewers using `applySFAutolayout`. Use after A
 
 ## When NOT to Use
 
-- Arranging Simulink **blocks** in a block diagram — that is `model_edit`'s `layout_mode`, not this skill
+- Arranging Simulink **blocks** in a block diagram — use `simulink-arrange-model-layout` skill
 - Creating or editing Stateflow objects (states, transitions, junctions) — use `simulink-build-model` skill
 - Querying chart structure without modification
 - Re-arranging a diagram that `model_edit` just laid out for you (see below)
@@ -106,7 +106,7 @@ lsm = layout.LayoutStateManager.instance();
 
 Repeated calls return the same object, so it is safe to fetch it once per script or once per call. There is nothing to release or clean up afterwards.
 
-If this errors with an undefined variable or class, the toolkit is not on the MATLAB path. Tell the user the MATLAB Agentic Toolkit needs to be installed and configured; do not try to work around it.
+If this errors with an undefined variable or class, the toolkit is not on the MATLAB path. Tell the user the Simulink Agentic Toolkit needs to be installed and configured; do not try to work around it.
 
 ### Step 2: Identify target subviewers
 
@@ -159,7 +159,7 @@ Skip these — they are NOT valid subviewers for layout:
 | Truth Table Chart | `isa(obj, 'Stateflow.TruthTableChart')` |
 | State Transition Table Chart | `isa(obj, 'Stateflow.StateTransitionTableChart')` |
 | Link Chart (library link) | `isa(obj, 'Stateflow.LinkChart')` |
-| Requirements Table | `isRequirementsTable(chartHandle)` |
+| Requirements Table | `isRequirementsTable(chartObj)` — the `Stateflow.Chart` object, not its numeric `Id` |
 
 The Requirements Table has class `Stateflow.Chart` — it is indistinguishable by `isa` alone. Always check before passing a Chart SID.
 
@@ -182,7 +182,7 @@ Do not mention the internal helper functions — `isRequirementsTable` or `layou
 
 ### Step 4: Check editability
 
-`applySFAutolayout` does **not** check this for you. A subviewer must be editable before layout can be applied. Check both conditions:
+`applySFAutolayout` does **not** check this for you, not even in the all-subviewers form: one locked chart stops the whole call with `'X' is locked`. A subviewer must be editable before layout can be applied. Check both conditions:
 - `Locked == false` (not explicitly locked by user/developer)
 - `Iced == false` (model is not running or paused)
 
@@ -206,7 +206,7 @@ If a subviewer is not editable, skip it and inform the user.
 ### Step 5: Choose mode
 
 - **Full layout** — recomputes all positions in the subviewer. Use when arranging from scratch or reorganizing.
-- **Incremental layout** — prioritizes positioning the objects you list while minimizing disruption to the existing layout. The engine may make minor adjustments to existing positions for optimization. Use when the user added something and wants the existing arrangement kept largely intact.
+- **Incremental layout** — positions the objects you list while minimizing disruption to the existing layout. When every listed object sits directly in the subviewer and has no graphical children, existing elements stay where they are; otherwise existing positions may change (see Configuration). Use when the user added something and wants the existing arrangement kept intact.
 
 The listed objects are usually the ones just added, and users will usually describe them as "states" — but the list takes **any** Stateflow object: states, transitions, junctions, boxes, and functions, including objects nested inside a subchart State, Box, or Function.
 
@@ -248,7 +248,7 @@ The value is a **cell containing a cell array** of SIDs for the new objects. Thi
 The key and `viewerSID` are independent: `viewerSID` selects which subviewer gets laid out, while the key is always chart-level. Keying by a subchart's SID is unsupported — do not rely on it, even if a given chart appears to lay out anyway.
 
 **incMap logic:**
-- Chart SID present as key → incremental layout for that chart (only listed objects are positioned)
+- Chart SID present as key → incremental layout for the subviewer holding the listed objects (only they are positioned). The chart's other subviewers, such as subcharts with nothing listed, get a full layout in the all-subviewers form; pass the subviewer holding the listed objects as `viewerSID` to leave the rest alone
 - Chart SID absent → full layout for that chart
 - Empty or omitted → full layout for all targeted subviewers
 
@@ -292,7 +292,7 @@ end
 
 If nothing moved, re-check that the model is loaded and that `viewerSID` names a valid subviewer. Report the problem rather than claiming success.
 
-For **incremental** layout, check that the objects you listed are no longer stacked on top of one another. Newly created Stateflow objects all share a single default rectangle, so identical positions among them means they were never placed. Existing elements may shift slightly by design, so unchanged existing positions are not themselves a failure.
+For **incremental** layout, check that the objects you listed are no longer stacked on top of one another. Newly created Stateflow objects all share a single default rectangle, so identical positions among them means they were never placed. Unchanged existing positions are expected, not a failure; when the hierarchical fallback ran (see Configuration), existing elements may move.
 
 ### Step 9: Tell the user the model is unsaved
 
@@ -321,7 +321,7 @@ applySFAutolayout('myModel', lsm, dictionary, viewerSID, config);
 
 Partial config is fine — unspecified fields use defaults.
 
-**`type` is ignored for incremental layout.** Whenever `incMap` has at least one entry, `applySFAutolayout` overwrites `config.type` with `'hierarchical'` before running, because orthogonal incremental layout treats grouped nodes as fixed and errors when an incremental node has children. `orientation` is still honored. Do not tell the user they got an orthogonal incremental layout — they did not.
+**Incremental `type` is chosen per subviewer.** `applySFAutolayout` keeps `config.type` (default `'orthogonal'`, which runs a partial layout that keeps every existing element in place) unless a listed State, Box, Function, Junction, or Annotation of that subviewer has graphical children or is not a direct child of the subviewer. Then it uses `'hierarchical'`, which grows parents to make room but re-places existing elements. Listed transitions never force it. `orientation` is always honored. Tell the user which case applied: a nested addition got a hierarchical layout, whatever `type` you passed.
 
 ## Getting SIDs
 

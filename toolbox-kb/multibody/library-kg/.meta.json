@@ -1,141 +1,630 @@
 {
   "pages": [
     {
-      "id": "interaction",
+      "id": "belts-and-cables",
       "kind": "toolbox",
       "library": "Multibody",
       "kbFolder": "multibody",
-      "category": "interaction",
-      "hash": "e1f439090827c06b5cd7ff378d8102ac750fd575f4f10d22706d470fc0753d1a",
+      "category": "belts-and-cables",
+      "hash": "df014559edd47e45d5c7ab3759b2f5287b44a28f2efc8c444d969d2050f93b69",
       "fm": {
-        "title": "Interaction",
-        "description": "Forces, contacts, and constraint interactions (4 blocks)",
+        "title": "Belts and cables",
+        "description": "Simscape Multibody > Belts and Cables (4 blocks)",
         "tags": [
           "toolbox-kb",
-          "multibody",
-          "force",
-          "torque",
-          "constraint",
-          "contact",
-          "spring"
+          "multibody"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
-          "block": "Constraints",
-          "ref": "sm_lib/Constraints",
+          "block": "Belt-Cable End",
+          "ref": "sm_lib/Belts and Cables/Belt-Cable End",
           "since": "R2023a+",
-          "intent": "Apply kinematic constraints between bodies — use for locking degrees of freedom, enforcing geometric relationships, or creating closed-loop mechanisms"
+          "intent": "Represents the end point of a belt-cable. The reference frame is the end point of the belt-cable. The relative orientation of the reference frame is unrestricted. A belt-cable circuit can have a maximum of two Belt-Cable End blocks. Port R is a frame port identified with the reference frame. Port E is a belt-cable port to connect the belt-cable end to the belt-cable circuit."
         },
         {
-          "block": "Curves and Surfaces",
-          "ref": "sm_lib/Curves and Surfaces",
+          "block": "Belt-Cable Properties",
+          "ref": "sm_lib/Belts and Cables/Belt-Cable Properties",
           "since": "R2023a+",
-          "intent": "Define contact geometry for collision detection — use for modeling rolling, sliding, or impact interactions between curved surfaces in multibody systems"
+          "intent": "Set belt-cable properties and parameters that apply to the entire belt-cable circuit to which the block is connected. Each belt-cable circuit must have exactly one Belt-Cable Properties blocks connected. In the expandable nodes under Properties, specify the graphic properties of the belt-cable. Port P is a belt-cable port that you connect to the target belt-cable circuit by a connection line at any belt-cable node of the circuit."
         },
         {
-          "block": "Forces and Torques",
-          "ref": "sm_lib/Forces and Torques",
+          "block": "Belt-Cable Spool",
+          "ref": "sm_lib/Belts and Cables/Belt-Cable Spool",
           "since": "R2023a+",
-          "intent": "Apply external forces and torques to bodies — use for modeling gravity, springs, dampers, actuators, or any applied load in a multibody system"
+          "intent": "Represents a spool of belt-cable with infinite capacity to spool and unspool. The spool rotates about the reference frame z-axis. The belt-cable must enter the spool in the xy-plane of the spool. During simulation, this alignment must be maintained by the rest of the mechanism. The belt-cable wraps from port A to infinity in the standard counter-clockwise direction. A belt-cable circuit can have a maximum of two Belt-Cable Spool blocks connected. Port R is a frame port identified with the reference frame of the spool. Port A is a belt-cable port to connect the belt-cable spool to the belt-cable circuit."
         },
         {
-          "block": "Simscape Mechanical Interfaces",
-          "ref": "sm_lib/Simscape Mechanical Interfaces",
+          "block": "Pulley",
+          "ref": "sm_lib/Belts and Cables/Pulley",
           "since": "R2023a+",
-          "intent": "Interface Simscape Multibody with Simscape physical networks — use for connecting 3D mechanical models to 1D driveline or other Simscape domain models"
+          "intent": "Represents a pulley of a belt-cable circuit. The pulley rotates about the reference frame z-axis. The belt-cable must enter and leave the pulley in the xy-plane of the pulley. During simulation, this alignment must be maintained by the rest of the mechanism. The belt-cable wraps from port A to port B in the standard counter-clockwise direction. Port R is a frame port identified with the reference frame of the pulley. Ports A and B are belt-cable ports to connect the pulley to the belt-cable circuit."
         }
       ],
       "conflict": []
     },
     {
-      "id": "motion",
+      "id": "body-elements",
       "kind": "toolbox",
       "library": "Multibody",
       "kbFolder": "multibody",
-      "category": "motion",
-      "hash": "f06eb9f3746fb74a07ba56e55673a3d358558f2b8e044b60d0e2dc5bde91faae",
+      "category": "body-elements",
+      "hash": "041fb92974e484f0222dd0116ef6b4083cdd55ae62132a137ac53a0d78c43e17",
       "fm": {
-        "title": "Motion",
-        "description": "Joints, gears, and kinematic connections between bodies (3 blocks)",
+        "title": "Body elements",
+        "description": "Simscape Multibody > Body Elements (Flexible Bodies, Variable Mass) (23 blocks)",
         "tags": [
           "toolbox-kb",
-          "multibody",
-          "joint",
-          "gear",
-          "belt",
-          "coupling",
-          "revolute"
+          "multibody"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
-          "block": "Belts and Cables",
-          "ref": "sm_lib/Belts and Cables",
+          "block": "Brick Solid",
+          "ref": "sm_lib/Body Elements/Brick Solid",
           "since": "R2023a+",
-          "intent": "Model flexible belt and cable connections between pulleys — use for power transmission systems like timing belts, V-belts, or cable-driven mechanisms"
+          "intent": "Represents a brick solid combining a geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
         },
         {
-          "block": "Gears and Couplings",
-          "ref": "sm_lib/Gears and Couplings",
+          "block": "Cylindrical Solid",
+          "ref": "sm_lib/Body Elements/Cylindrical Solid",
           "since": "R2023a+",
-          "intent": "Model gear pairs and mechanical couplings — use for spur gears, bevel gears, worm drives, or other power transmission couplings between shafts"
+          "intent": "Represents a solid combining a cylindrical geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
         },
         {
-          "block": "Joints",
-          "ref": "sm_lib/Joints",
+          "block": "Ellipsoidal Solid",
+          "ref": "sm_lib/Body Elements/Ellipsoidal Solid",
           "since": "R2023a+",
-          "intent": "Connect bodies with degrees of freedom — use for revolute, prismatic, spherical, or other articulated connections in a multibody mechanism"
+          "intent": "Represents an ellipsoidal solid combining a geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
+        },
+        {
+          "block": "Extruded Solid",
+          "ref": "sm_lib/Body Elements/Extruded Solid",
+          "since": "R2023a+",
+          "intent": "Represents an extruded solid combining a geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
+        },
+        {
+          "block": "File Solid",
+          "ref": "sm_lib/Body Elements/File Solid",
+          "since": "R2023a+",
+          "intent": "Represents a solid whose geometry, material and visual properties are read from a file which could be of CATIA, NX, SolidEdge and other formats. See reference page for the full list of formats supported. The File Solid block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. In the expandable nodes under Properties, select the types of inertia, graphic features, and frames that you want and their parameterizations. Port R is a frame port that represents a reference frame associated with the geometry. Each additional created frame generates another frame port."
+        },
+        {
+          "block": "Flexible Angle Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible Angle Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is an extruded L shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "Flexible Channel Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible Channel Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is an extruded channel shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "Flexible Cylindrical Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible Cylindrical Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is a solid or hollow cylindrical shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "Flexible I Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible I Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is an extruded I shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "Flexible Rectangular Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible Rectangular Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is a solid or hollow extruded rectangular shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "Flexible T Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/Flexible T Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is an extruded T shape. The dimensions of the cross section can be specified under Geometry. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "General Flexible Beam",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Beams/General Flexible Beam",
+          "since": "R2023a+",
+          "intent": "Represents a slender body capable of elastic deformation. The deformation includes contributions due to extension, bending, and torsion. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is a general extrusion. The cross section is specified as an xy coordinate matrix relative to the local reference frame in the undeformed state. This cross section is extruded symmetrically along the z-axis to obtain the final 3D geometry. Ports A and B represent the body attached connection frames of the flexible body. These frames are each located at an end of the beam."
+        },
+        {
+          "block": "General Flexible Plate",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Plates and Shells/General Flexible Plate",
+          "since": "R2023a+",
+          "intent": "Represents a thin body capable of elastic deformation. The deformation includes contributions due to extension, bending, torsion, and shear. The stiffness and inertia properties of the body are calculated from geometry and material properties. The geometry of the body is a general extrusion. The midsurface is specified as an xy coordinate matrix relative to the local reference frame in the undeformed state. This midsurface is extruded symmetrically along the z-axis to obtain the final 3D geometry."
+        },
+        {
+          "block": "Reduced Order Flexible Solid",
+          "ref": "sm_lib/Body Elements/Flexible Bodies/Reduced Order Flexible Solid",
+          "since": "R2023a+",
+          "intent": "Represents a deformable solid whose properties derive from a reduced order model dataset. The body is characterized by the stiffness matrix, mass matrix, and list of interface frame origins. Damping may also be specified. Optionally, you can import the solid's geometry and visual properties from a CAD file. The geometry in the CAD file must have a reference frame that is consistent with the interface frame origins."
+        },
+        {
+          "block": "Graphic",
+          "ref": "sm_lib/Body Elements/Graphic",
+          "since": "R2023a+",
+          "intent": "Represents parameterized graphic elements that can be added to a mechanical model. In the expandable nodes under Properties, select the type of graphic marker that you want and enter its visual properties. Port R is a frame port that represents the reference frame used to define the geometric origin and orientation of the marker. There is no inertia associated with this graphic marker."
+        },
+        {
+          "block": "Inertia",
+          "ref": "sm_lib/Body Elements/Inertia",
+          "since": "R2023a+",
+          "intent": "Adds inertia and mass to a mechanical model by specifying total mass, location of the center of mass, moments of inertia, and products of inertia. If the third and fourth are zero, the inertia represents a translated point mass. If the second is also zero, the inertia represents a point mass at the origin. Point Mass inertia represents a mass concentrated at a single point. Custom inertia represents a general mass distribution relative to a reference frame. In the expandable nodes under Properties, select the type of inertia that you want and enter its mass properties. Port R is a frame port that represents the reference frame used to locate the point mass or define the extended mass distribution geometry."
+        },
+        {
+          "block": "Inertia Sensor",
+          "ref": "sm_lib/Body Elements/Inertia Sensor",
+          "since": "R2023a+",
+          "intent": "Measures time-dependent inertial properties such as mass, center of mass, and inertia matrices of a group of body element blocks. The sensor can be configured to sense a body group (a rigidly connected set of body elements) or all the body elements in an entire mechanism. The sensing port (S) is a frame port that must be attached to a frame anywhere on the group of body elements to be sensed. The measurement frame port (M) is a frame port that becomes exposed when you select a custom measurement frame; frame-dependent output signals such as center of mass and inertia matrix are measured in this frame. The sensor can represent the sensed bodies graphically with an equivalent inertia ellipsoid or a principal inertia frame marker."
+        },
+        {
+          "block": "Revolved Solid",
+          "ref": "sm_lib/Body Elements/Revolved Solid",
+          "since": "R2023a+",
+          "intent": "Represents a revolved solid combining a geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
+        },
+        {
+          "block": "Spherical Solid",
+          "ref": "sm_lib/Body Elements/Spherical Solid",
+          "since": "R2023a+",
+          "intent": "Represents a spherical solid combining a geometry, an inertia and mass, a graphics component, and rigidly attached frames into a single unit. A solid is the common building block of rigid bodies. The block obtains the inertia from the geometry and density, from the geometry and mass, or from an inertia tensor that you specify. Port R is a frame port that represents the reference frame associated with the geometry. Each additional created frame generates another frame port."
+        },
+        {
+          "block": "General Variable Mass",
+          "ref": "sm_lib/Body Elements/Variable Mass/General Variable Mass",
+          "since": "R2023a+",
+          "intent": "Adds a variable mass element with unspecified geometry to the attached frame. The mass element can be a point mass or a distributed mass. The mass, inertia matrix, and center of mass can each be constant or variable. A choice of inertia ellipsoid or basic graphic marker identifies the mass element in model visualizations. An inertia ellipsoid is a graphical representation of the moments of inertia about the principal axes of the mass element. Frame port R represents the reference frame of the mass element. Physical signal input ports m, com, and I provide the means to specify the variable mass, center of mass, and inertia matrix, respectively."
+        },
+        {
+          "block": "Variable Brick Solid",
+          "ref": "sm_lib/Body Elements/Variable Mass/Variable Brick Solid",
+          "since": "R2023a+",
+          "intent": "Adds a variable mass element with brick geometry to the attached frame. One of the lengths, density, or mass is specified as the automatically computed variable. The remaining variables are either constant or provided by input via corresponding physical signal input ports. A choice of brick or marker identifies the mass element in model visualizations."
+        },
+        {
+          "block": "Variable Cylindrical Solid",
+          "ref": "sm_lib/Body Elements/Variable Mass/Variable Cylindrical Solid",
+          "since": "R2023a+",
+          "intent": "Adds a variable mass element with cylindrical geometry to the attached frame. One of the radius, length, density, or mass is specified as the automatically computed variable. The remaining variables are either constant or provided by input via corresponding physical signal input ports. A choice of cylinder or marker identifies the mass element in model visualizations."
+        },
+        {
+          "block": "Variable Spherical Solid",
+          "ref": "sm_lib/Body Elements/Variable Mass/Variable Spherical Solid",
+          "since": "R2023a+",
+          "intent": "Adds a variable mass element with spherical geometry to the attached frame. One of the radius, density, or mass is specified as the automatically computed variable. The remaining variables are either constant or provided by input via corresponding physical signal input ports. A choice of sphere or marker identifies the mass element in model visualizations."
         }
       ],
       "conflict": []
     },
     {
-      "id": "structure",
+      "id": "constraints",
       "kind": "toolbox",
       "library": "Multibody",
       "kbFolder": "multibody",
-      "category": "structure",
-      "hash": "42eacdf0bd3570adaa666222a8a9c4386eed7e1455411122481282c524f83307",
+      "category": "constraints",
+      "hash": "c2e84ff311ae6d80f10e6f4579e0de5f96c641791f168cbd7acf49e75f22e94a",
       "fm": {
-        "title": "Structure",
-        "description": "Rigid body definition and spatial reference frames (3 blocks)",
+        "title": "Constraints",
+        "description": "Simscape Multibody > Constraints (4 blocks)",
         "tags": [
           "toolbox-kb",
-          "multibody",
-          "body",
-          "frame",
-          "transform",
-          "inertia",
-          "geometry"
+          "multibody"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
-          "block": "Body Elements",
-          "ref": "sm_lib/Body Elements",
+          "block": "Angle Constraint",
+          "ref": "sm_lib/Constraints/Angle Constraint",
           "since": "R2023a+",
-          "intent": "Define rigid body geometry, inertia, and visual properties — use for creating the physical bodies that make up a multibody mechanism"
+          "intent": "Maintains a specified angle between the z-axes of two frames. In the nodes under Properties, select the type of constraint and angle value (for General type). Ports B and F are frame ports that represent the base and follower frames, respectively. The constraint angle runs from the base z-axis to the follower z-axis."
         },
         {
-          "block": "Frames and Transforms",
-          "ref": "sm_lib/Frames and Transforms",
+          "block": "Distance Constraint",
+          "ref": "sm_lib/Constraints/Distance Constraint",
           "since": "R2023a+",
-          "intent": "Define coordinate frames and spatial transformations — use for positioning, orienting, and relating reference frames within a multibody assembly"
+          "intent": "Maintains the origins of two frames at a specified distance. The relative orientation of the two frames is unrestricted. In the nodes under Properties, select the distance value. Ports B and F are frame ports that represent the base and follower frames, respectively."
         },
         {
-          "block": "Utilities",
-          "ref": "sm_lib/Utilities",
+          "block": "Point on Curve Constraint",
+          "ref": "sm_lib/Constraints/Point on Curve Constraint",
           "since": "R2023a+",
-          "intent": "Utility blocks for multibody modeling — use for mechanism configuration, variable sensing, or solver settings in Simscape Multibody models"
+          "intent": "Constrains the follower frame origin to the curve specified at geometry port B. The follower frame remains free to rotate, subject to the constraints imposed by the remainder of the model. The curve definition is external to this block and comes from the block connected to port B. Port B is a geometry port that represents the curve along which the follower frame origin is to move. Port F is a frame port that represents the follower frame."
+        },
+        {
+          "block": "Point on Surface Constraint",
+          "ref": "sm_lib/Constraints/Point on Surface Constraint",
+          "since": "R2023a+",
+          "intent": "Constrains the follower frame origin to the surface specified at geometry port B. The surface definition is external to this block and comes from the block connected to port B. Port B is a geometry port that represents the surface on which the follower frame origin is to move. Port F is a frame port that represents the follower frame."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "curves-and-surfaces",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "curves-and-surfaces",
+      "hash": "39ea4584cea4fa6530305d713511ad61d4f880309124ffe090237aba745aaf1d",
+      "fm": {
+        "title": "Curves and surfaces",
+        "description": "Simscape Multibody > Curves and Surfaces (8 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Disk",
+          "ref": "sm_lib/Curves and Surfaces/Disk",
+          "since": "R2023a+",
+          "intent": "Represents a disk in the xy-plane of the attached frame with center at the origin. Port R is a frame port identified with the reference frame at the center of the disk. Port G is a geometry port that represents the disk defined by this block."
+        },
+        {
+          "block": "Geometry Bundle",
+          "ref": "sm_lib/Curves and Surfaces/Geometry Bundle",
+          "since": "R2026b+",
+          "intent": "Ports G1, G2, ... are geometry input ports that represent the geometries being bundled together. Port GB is a geometry output port that represents the bundle of geometries."
+        },
+        {
+          "block": "Grid Surface",
+          "ref": "sm_lib/Curves and Surfaces/Grid Surface",
+          "since": "R2023a+",
+          "intent": "Represents a grid surface defined by a rectangular grid in the xy-plane and a Z height associated with each grid point. The grid is in MATLAB’s NDGRID format, that is, the X and Y grid vectors correspond to the rows and columns of the Z matrix respectively. Port R is a frame port identified with a reference frame that positions and orients the surface. Port G is a geometry port that represents the surface defined by this block."
+        },
+        {
+          "block": "Infinite Plane",
+          "ref": "sm_lib/Curves and Surfaces/Infinite Plane",
+          "since": "R2023a+",
+          "intent": "Represents a planar geometry that passes through the origin of the attached frame with normal in the positive z direction. Port R is a frame port identified with a reference frame that positions and orients the plane. Port G is a geometry port that represents the plane defined by this block."
+        },
+        {
+          "block": "Line Segment",
+          "ref": "sm_lib/Curves and Surfaces/Line Segment",
+          "since": "R2023b+",
+          "intent": "Represents a line segment along the x-axis of the attached frame with the midpoint at the origin. Port R is a frame port identified with the reference frame at the midpoint of the line segment. Port G is a geometry port that represents the line segment defined by this block."
+        },
+        {
+          "block": "Point",
+          "ref": "sm_lib/Curves and Surfaces/Point",
+          "since": "R2023a+",
+          "intent": "Represents a point geometry at the origin of the attached frame. Port R is a frame port identified with a reference frame that positions the point. Port G is a geometry port that represents the point defined by this block."
+        },
+        {
+          "block": "Point Cloud",
+          "ref": "sm_lib/Curves and Surfaces/Point Cloud",
+          "since": "R2023a+",
+          "intent": "Represents a point cloud geometry. Each point of the cloud is at a fixed offset with respect to the reference frame of the block. Port R is a frame port that represents the reference frame of the point cloud. Port G is a geometry port that represents the point cloud defined by this block."
+        },
+        {
+          "block": "Spline",
+          "ref": "sm_lib/Curves and Surfaces/Spline",
+          "since": "R2023a+",
+          "intent": "Represents a 2-D or 3-D spline curve passing through the interpolation points specified. The curve, which can be open or closed, is continuous and based on cubic interpolation between adjacent points. The interpolation points must be parameterized in terms of their coordinates, which are resolved in the reference frame. For 2-D splines, point coordinates are assumed to lie in the xy-plane. Specify an N-by-2 matrix to define a 2-D spline and an N-by-3 matrix to define a 3-D spline. Port R is a frame port that represents the reference frame of the spline curve. Port G is a geometry port that represents the spline curve defined by this block."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "forces-and-torques",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "forces-and-torques",
+      "hash": "bdc53b723e43a36ad7b6e7f4f483693b5425c4ce62d5dec097a22dccb0094f89",
+      "fm": {
+        "title": "Forces and torques",
+        "description": "Simscape Multibody > Forces and Torques (9 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Custom Tire Force and Torque",
+          "ref": "sm_lib/Forces and Torques/Custom Tire Force and Torque",
+          "since": "R2024a+",
+          "intent": "Applies an external force and torque at the contact frame based on physical signal inputs. The block follows the ISO sign convention for a passenger car tire which is assumed a disk that lies in the xy-plane of the follower frame. Port B is a geometry port that represents the surface on which the tire makes contact. Port F is a frame port that represents the tire."
+        },
+        {
+          "block": "External Force and Torque",
+          "ref": "sm_lib/Forces and Torques/External Force and Torque",
+          "since": "R2023a+",
+          "intent": "Applies an external force and torque at the attached frame. The force and torque are specified by the physical signal inputs."
+        },
+        {
+          "block": "Gravitational Field",
+          "ref": "sm_lib/Forces and Torques/Gravitational Field",
+          "since": "R2023a+",
+          "intent": "Creates a gravitational field centered about the attached frame. The field is equivalent to that of a point mass placed at the origin of the attached frame (inverse square law). Every rigid component (with mass) that is part of the same mechanism, except the one to which this block is attached, experiences a force at its center of mass due to the gravitational field. Port B is a frame port and the gravitational field is centered at the origin of the frame to which this port is connected."
+        },
+        {
+          "block": "Internal Force",
+          "ref": "sm_lib/Forces and Torques/Internal Force",
+          "since": "R2023a+",
+          "intent": "Applies an internal force between the attached frames. The force is specified by the physical signal input and acts in equal magnitude and opposite directions at the two frames. The direction of the force is along the line connecting the origins of the base and follower frames. Ports B and F represent the base and follower frames, respectively. The physical signal input port fm can be used to input the time varying force magnitude."
+        },
+        {
+          "block": "Inverse Square Law Force",
+          "ref": "sm_lib/Forces and Torques/Inverse Square Law Force",
+          "since": "R2023a+",
+          "intent": "Applies a force that is proportional to the inverse square of the distance between the two frames that the block is connected to and acts along the line connecting the two frame origins. The forces are equal and opposite on the attached frames. The force is attractive between the frames if the force constant is negative and repulsive if the force constant is positive. In the expandable nodes under Properties, enter the force constant. If you choose to measure the force, the block displays the corresponding output physical signal port. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        },
+        {
+          "block": "Magic Formula Tire Force and Torque",
+          "ref": "sm_lib/Forces and Torques/Magic Formula Tire Force and Torque",
+          "since": "R2023a+",
+          "intent": "Applies a force and torque to the follower frame in accordance with the Magic Formula equations. The block follows the ISO sign convention for a passenger car tire which is assumed a disk that lies in the xy-plane of the follower frame. Port B is a geometry port that represents the surface on which the tire makes contact. Port F is a frame port that represents the tire."
+        },
+        {
+          "block": "Planar Contact Force",
+          "ref": "sm_lib/Forces and Torques/Planar Contact Force",
+          "since": "R2023b+",
+          "intent": "Applies normal and frictional planar contact forces between the two geometries to which the block is connected. The applied forces are equal and opposite and lie along a common line of action. In the expandable nodes under Properties, enter the force parameters. If you choose to sense quantities related to the contact forces or provide custom input forces, the block displays the corresponding physical signal ports. Ports B and F are geometry ports that represent the base and follower geometries, respectively."
+        },
+        {
+          "block": "Spatial Contact Force",
+          "ref": "sm_lib/Forces and Torques/Spatial Contact Force",
+          "since": "R2023a+",
+          "intent": "Applies normal and frictional contact forces between the two geometries to which the block is connected. The applied forces are equal and opposite and lie along a common line of action. In the expandable nodes under Properties, enter the force parameters. If you choose to sense quantities related to the contact forces or provide custom input forces, the block displays the corresponding physical signal ports. Ports B and F are geometry ports that represent the base and follower geometries, respectively."
+        },
+        {
+          "block": "Spring and Damper Force",
+          "ref": "sm_lib/Forces and Torques/Spring and Damper Force",
+          "since": "R2023a+",
+          "intent": "Applies a linear damped spring force between the two frames that the block is connected to and acts along the line connecting the two frame origins. The forces are equal and opposite on the attached frames. The spring force is attractive between the frames if the spring distance is greater than the spring's natural length. In the expandable nodes under Properties, enter the force parameters. If you choose to measure the force, the block displays the corresponding output physical signal port. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "frames-and-transforms",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "frames-and-transforms",
+      "hash": "2265cfca152cf836dc38150704013e27d5437c94c42488c5aa2f95ee95b1146a",
+      "fm": {
+        "title": "Frames and transforms",
+        "description": "Simscape Multibody > Frames and Transforms (4 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Reference Frame",
+          "ref": "sm_lib/Frames and Transforms/Reference Frame",
+          "since": "R2023a+",
+          "intent": "Defines a frame to which other frames in a network can be referenced or to which blocks can be attached. Reference frames are not required, but serve as a modeling and design convenience. Port R is a frame port identified with the reference frame. Any frame port directly connected to R is also identified with the reference frame."
+        },
+        {
+          "block": "Rigid Transform",
+          "ref": "sm_lib/Frames and Transforms/Rigid Transform",
+          "since": "R2023a+",
+          "intent": "Defines a fixed 3-D rigid transformation between two frames. Two components independently specify the translational and rotational parts of the transformation. Different translations and rotations can be freely combined. In the expandable nodes under Properties, choose the type and parameters of the two transformation components. Ports B and F are frame ports that represent the base and follower frames, respectively. The transformation represents the follower frame origin and axis orientation in the base frame."
+        },
+        {
+          "block": "Transform Sensor",
+          "ref": "sm_lib/Frames and Transforms/Transform Sensor",
+          "since": "R2023a+",
+          "intent": "Measures time-dependent relationship between two frames. A Transform Sensor passively senses this 3-D time-varying transformation, and its derivatives, between the two frames. In the expandable nodes under Properties, select which rotational and translational relationships, including velocities and accelerations, you want to measure. After you apply these settings, the block displays the corresponding output physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The sensor measures the transformation and its derivatives as follower frame relative to base frame. The transformation components can be measured in one of several frames."
+        },
+        {
+          "block": "World Frame",
+          "ref": "sm_lib/Frames and Transforms/World Frame",
+          "since": "R2023a+",
+          "intent": "Provides access to the world or ground frame, a unique motionless, orthogonal, right-handed coordinate frame predefined in any mechanical model. The world frame is the ground of all frame networks in a mechanical model. A model can have multiple World Frame blocks, but all represent the same frame. Port W is a frame port identified with the world frame. Any frame port directly connected to W is also identified with the world frame."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "gears-and-couplings",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "gears-and-couplings",
+      "hash": "5acafc0525a8dc7785e1ceb65b016523b94aa1d33a9fa58aa882108b18c6e365",
+      "fm": {
+        "title": "Gears and couplings",
+        "description": "Simscape Multibody > Gears and Couplings (Gears) (4 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Bevel Gear Constraint",
+          "ref": "sm_lib/Gears and Couplings/Gears/Bevel Gear Constraint",
+          "since": "R2023a+",
+          "intent": "Represents a bevel gear constraint between two frames. The block constrains the base and follower frames to corotate as meshed gears. The base and follower gears rotate about the base and follower z-axes, respectively. The pitch circle radii of the base and follower gears can be specified to define the geometry of the gears. The block can model right-angled and angular bevel gears. During simulation, the gears must be held in alignment by the rest of the mechanism. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        },
+        {
+          "block": "Common Gear Constraint",
+          "ref": "sm_lib/Gears and Couplings/Gears/Common Gear Constraint",
+          "since": "R2023a+",
+          "intent": "Represents a common gear constraint between two frames. The block constrains the base and follower frames to corotate as meshed gears. The base and follower gears rotate about the base and follower z-axes, respectively. Either the center distance and gear ratio (follower teeth/base teeth) or the pitch circle radii of the base and follower gears can be specified to define the geometry of the gears. During simulation, the gears must be held in alignment by the rest of the mechanism. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        },
+        {
+          "block": "Rack and Pinion Constraint",
+          "ref": "sm_lib/Gears and Couplings/Gears/Rack and Pinion Constraint",
+          "since": "R2023a+",
+          "intent": "Represents a rack and pinion constraint between two frames. The pinion gear rotates about the base z-axis and the rack slides along the follower z-axis. In the zero configuration, the follower z-axis is parallel to the base x-axis. The follower frame origin lies on the negative y-axis of the base frame. The y-axes of the base and follower frames are parallel. During simulation, the rack and pinion must be held in alignment by the rest of the mechanism. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        },
+        {
+          "block": "Worm and Gear Constraint",
+          "ref": "sm_lib/Gears and Couplings/Gears/Worm and Gear Constraint",
+          "since": "R2023a+",
+          "intent": "Represents a perpendicular worm and gear constraint between two frames. The worm rotates about the base z-axis and the gear rotates about the follower z-axis. During simulation, the base and follower frames must be held in alignment by the rest of the mechanism. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "joints",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "joints",
+      "hash": "5fb43bb8030f47cf8f5ed25dd3da8867b1c6fb5fc999a4d42cfb6d551d282897",
+      "fm": {
+        "title": "Joints",
+        "description": "Simscape Multibody > Joints (17 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "6-DOF Joint",
+          "ref": "sm_lib/Joints/6-DOF Joint",
+          "since": "R2023a+",
+          "intent": "Represents a 6-DOF joint between two frames. This joint has three translational and three rotational degrees of freedom represented by three prismatic primitives along a set of mutually orthogonal axes, plus a spherical primitive. This joint allows unconstrained 3-D translation and rotation. The follower origin first translates relative to the base frame. The follower frame then rotates freely, with the follower origin as the pivot. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Bearing Joint",
+          "ref": "sm_lib/Joints/Bearing Joint",
+          "since": "R2023a+",
+          "intent": "Represents a bearing joint between two frames. This joint has one translational and three rotational degrees of freedom represented by one prismatic primitive and three revolute primitives along a set of mutually orthogonal axes. This joint prohibits relative translation in the base xy-plane. The follower origin first translates along the base z-axis, while the base and follower axes remain aligned. The follower axes then rotate around the follower x-axis, y-axis, and z-axis, in that order. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Bushing Joint",
+          "ref": "sm_lib/Joints/Bushing Joint",
+          "since": "R2023a+",
+          "intent": "Represents a bushing joint between two frames. This joint has three translational and three rotational degrees of freedom represented by three prismatic primitives and three revolute primitives. Each set of primitive axes is mutually orthogonal. This joint allows unconstrained, combined 3-D translation and rotation. The follower frame first translates along the follower x-axis, y-axis, and z-axis, in that order, then rotates around each axis in the same order. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Cartesian Joint",
+          "ref": "sm_lib/Joints/Cartesian Joint",
+          "since": "R2023a+",
+          "intent": "Represents a cartesian joint between two frames. This joint has three translational degrees of freedom represented by three prismatic primitives along a set of mutually orthogonal axes. This joint constrains the axes of these frames remain aligned, while allowing unconstrained 3-D translation. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Constant Velocity Joint",
+          "ref": "sm_lib/Joints/Constant Velocity Joint",
+          "since": "R2023a+",
+          "intent": "Represents a constant-velocity joint between two frames. This joint has two degrees of freedom represented by one constant-velocity primitive. The joint constrains the origins of the two frames to be coincident and enforces a kinematic constraint which provides a constant-velocity relationship between the base and follower frames. Specifically, if the base and follower frame z-axes are both fixed with respect to a common reference frame, then the component along the follower frame's z-axis of the follower frame's angular velocity with respect to the common reference frame is equal to the component along the base frame's z-axis of the base frame's angular velocity with respect to the common reference frame. In the expandable nodes under Properties, specify the state and sensing capabilities of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Cylindrical Joint",
+          "ref": "sm_lib/Joints/Cylindrical Joint",
+          "since": "R2023a+",
+          "intent": "Represents a cylindrical joint between two frames. This joint has one translational and one rotational degree of freedom represented by one revolute primitive and one prismatic primitive coincident along the same axis. This joint allows only rotation and prohibits relative translation in the base xy-plane. The follower frame first rotates about the base z-axis and then the follower origin translates along the base z-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Gimbal Joint",
+          "ref": "sm_lib/Joints/Gimbal Joint",
+          "since": "R2023a+",
+          "intent": "Represents a gimbal joint between two frames. This joint has three rotational degrees of freedom represented by three revolute primitives. This joint allows unconstrained 3-D rotation, provided that the three primitive axes remain mutually unaligned. It constrains the origins of the two frames to be coincident. The follower frame rotates around the follower x-axis, y-axis, and z-axis, in that order. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Lead Screw Joint",
+          "ref": "sm_lib/Joints/Lead Screw Joint",
+          "since": "R2023a+",
+          "intent": "Represents a lead screw joint between two frames. This joint has one degree of freedom represented by one lead screw primitive. This joint constrains the z-axes of the base and follower frames to be aligned. The follower frame origin can translate along the base z-axis whilst the follower x-axis and y-axis rotate about the base frame z-axis. The translation and rotation are coupled by a lead screw constraint determined by the direction and lead parameters. In the expandable nodes under Properties, specify the state and sensing capabilities of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Pin Slot Joint",
+          "ref": "sm_lib/Joints/Pin Slot Joint",
+          "since": "R2023a+",
+          "intent": "Represents a pin-slot joint between two frames. This joint has one translational and one rotational degree of freedom represented by one prismatic primitive and one revolute primitive respectively. The follower frame first translates along the base x-axis while the base and follower axes remain aligned. It then rotates about the common z-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Planar Joint",
+          "ref": "sm_lib/Joints/Planar Joint",
+          "since": "R2023a+",
+          "intent": "Represents a planar joint between two frames. This joint has two translational and one rotational degrees of freedom represented by two prismatic primitives and one revolute primitive along a set of three mutually orthogonal axes. This joint constrains the z-axes of the base and follower frames to be aligned and prohibits relative translation along that axis. It allows translation of the follower origin in the base xy-plane and rotation of the follower frame around its z-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Prismatic Joint",
+          "ref": "sm_lib/Joints/Prismatic Joint",
+          "since": "R2023a+",
+          "intent": "Represents a prismatic joint between two frames. This joint has one translational degree of freedom represented by one prismatic primitive. The joint constrains the follower origin to translate along the base z-axis, while the base and follower axes remain aligned. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Rectangular Joint",
+          "ref": "sm_lib/Joints/Rectangular Joint",
+          "since": "R2023a+",
+          "intent": "Represents a rectangular joint between two frames. This joint has two translational degrees of freedom represented by two prismatic primitives along a set of two mutually orthogonal axes. This joint constrains the z-axes of the base and follower frames to be aligned and prohibits relative translation along that axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Revolute Joint",
+          "ref": "sm_lib/Joints/Revolute Joint",
+          "since": "R2023a+",
+          "intent": "Represents a revolute joint acting between two frames. This joint has one rotational degree of freedom represented by one revolute primitive. The joint constrains the origins of the two frames to be coincident and the z-axes of the base and follower frames to be coincident, while the follower x-axis and y-axis can rotate around the z-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Spherical Joint",
+          "ref": "sm_lib/Joints/Spherical Joint",
+          "since": "R2023a+",
+          "intent": "Represents a spherical joint between two frames. This joint is also called a ball and socket joint and has three rotational degrees of freedom represented by one spherical primitive. The joint constrains the origins of the two frames to be coincident. The follower frame rotates freely around this common origin as the pivot. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Telescoping Joint",
+          "ref": "sm_lib/Joints/Telescoping Joint",
+          "since": "R2023a+",
+          "intent": "Represents a telescoping joint between two frames. This joint has three rotational and one translational degrees of freedom represented by one spherical primitive and one prismatic primitive. The follower frame first rotates freely around the base frame origin as the pivot. The follower frame then translates along the follower z-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Universal Joint",
+          "ref": "sm_lib/Joints/Universal Joint",
+          "since": "R2023a+",
+          "intent": "Represents a universal joint between two frames. This joint has two rotational degrees of freedom represented by two revolute primitives along a set of mutually orthogonal axes. This joint constrains the origins of the two frames to be coincident. It prohibits any relative rotation or translation in the plane of the primitives. The follower frame rotates first around the follower x-axis, then around the follower y-axis. In the expandable nodes under Properties, specify the state, actuation method, sensing capabilities, and internal mechanics of the primitives of this joint. After you apply these settings, the block displays the corresponding physical signal ports. Ports B and F are frame ports that represent the base and follower frames, respectively. The joint direction is defined by motion of the follower frame relative to the base frame."
+        },
+        {
+          "block": "Weld Joint",
+          "ref": "sm_lib/Joints/Weld Joint",
+          "since": "R2023a+",
+          "intent": "Represents a weld joint between two frames. This joint has zero degrees of freedom. The follower and base frames are always coincident. Ports B and F are frame ports that represent the base and follower frames, respectively."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "utilities",
+      "kind": "toolbox",
+      "library": "Multibody",
+      "kbFolder": "multibody",
+      "category": "utilities",
+      "hash": "845e54f9449f0528aec687edbab27b5a1d50769a65e0cb7abe678c4ec290a32f",
+      "fm": {
+        "title": "Utilities",
+        "description": "Simscape Multibody > Utilities (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "multibody"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Mechanism Configuration",
+          "ref": "sm_lib/Utilities/Mechanism Configuration",
+          "since": "R2023a+",
+          "intent": "Sets mechanical and simulation parameters that apply to an entire machine, the target machine to which the block is connected. In the Properties section below, you can specify uniform gravity for the entire mechanism and also set the linearization delta. The linearization delta specifies the perturbation value that is used to compute numerical partial derivatives for linearization. Port C is a frame node that you connect to the target machine by a connection line at any frame node of the machine."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:24",
-  "generatedAtDatenum": 740309.9954218982
+  "generatedAt": "2026-12-01T10:33:22",
+  "generatedAtDatenum": 740317.43984611635
 }

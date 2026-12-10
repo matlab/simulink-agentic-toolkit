@@ -1,9 +1,9 @@
 ---
 type: Simulink Block Category
 title: Transmissions
-description: Complete automatic transmission assemblies with planetary gear sets (7 blocks)
-tags: [toolbox-kb, driveline, transmission, speed, planetary, lepelletier, automatic]
-status: stable
+description: Simscape Driveline > Transmissions (7 blocks)
+tags: [toolbox-kb, driveline]
+status: draft
 sources:
   - resource: matlab:sdl_lib
 source: toolbox_kb
@@ -12,7 +12,7 @@ library: Driveline
 kb_folder: driveline
 category: transmissions
 block_count: 7
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:18Z" }
+generated: { by: satk-toolbox-build/1, at: "2026-12-01T15:33:22Z" }
 ---
 
 # Transmissions
@@ -21,10 +21,10 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:18Z" }
 
 | Block | ReferenceBlock | Since | Intent |
 |---|---|---|---|
-| 10-Speed | sdl_lib/Transmissions/10-Speed | R2023a+ | Model a 10-speed automatic planetary transmission — use for modern passenger car or heavy-duty truck powertrain studies with wide gear ratio spread |
-| 4-Speed CR-CR | sdl_lib/Transmissions/4-Speed CR-CR | R2023a+ | Model a 4-speed compound-ravigneaux automatic transmission — use for compact automatic gearbox architectures with coupled planetary gear sets |
-| 4-Speed Ravigneaux | sdl_lib/Transmissions/4-Speed Ravigneaux | R2023a+ | Model a 4-speed Ravigneaux automatic transmission — use for front-wheel-drive applications with a single Ravigneaux gear set providing four ratios |
-| 6-Speed Lepelletier | sdl_lib/Transmissions/6-Speed Lepelletier | R2023a+ | Model a 6-speed Lepelletier automatic transmission — use for modern rear-wheel-drive gearbox designs combining a simple planetary with a Ravigneaux set |
-| 7-Speed Lepelletier | sdl_lib/Transmissions/7-Speed Lepelletier | R2023a+ | Model a 7-speed Lepelletier automatic transmission — use for premium vehicle powertrain studies needing extended ratio coverage with smooth shifts |
-| 8-Speed | sdl_lib/Transmissions/8-Speed | R2023a+ | Model an 8-speed automatic planetary transmission — use for fuel-efficient powertrain designs common in luxury and performance vehicles |
-| 9-Speed | sdl_lib/Transmissions/9-Speed | R2023a+ | Model a 9-speed automatic planetary transmission — use for front-wheel-drive transverse applications requiring wide ratio spread in a compact package |
+| 10-Speed | sdl_lib/Transmissions/10-Speed | R2023a+ | This transmission is composed of four planetary gearsets controlled by six disk clutches. The clutches are configured to implement ten forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 10 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 4-Speed CR-CR | sdl_lib/Transmissions/4-Speed CR-CR | R2023a+ | This transmission is composed of a two planetary gearsets controlled by five friction clutches. The clutches are configured to implement four forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 4 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 4-Speed Ravigneaux | sdl_lib/Transmissions/4-Speed Ravigneaux | R2023a+ | This transmission is composed of a Ravigneaux gearset controlled by five friction clutches. The clutches are configured to implement four forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 4 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 6-Speed Lepelletier | sdl_lib/Transmissions/6-Speed Lepelletier | R2023a+ | This transmission is composed of a Ravigneaux gearset and a planetary gearset controlled by five friction clutches. The clutches are configured to implement six forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 6 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 7-Speed Lepelletier | sdl_lib/Transmissions/7-Speed Lepelletier | R2023a+ | This transmission is composed of a Ravigneaux gearset and a planetary gearset controlled by six friction clutches. The clutches are configured to implement seven forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 7 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 8-Speed | sdl_lib/Transmissions/8-Speed | R2023a+ | This transmission is composed of four planetary gearsets controlled by three cone clutches and two brakes. The clutches and brakes are configured to implement eight forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 8 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |
+| 9-Speed | sdl_lib/Transmissions/9-Speed | R2023a+ | This transmission is composed of four planetary gearsets controlled by two dog clutches, two cone clutches, and two brakes. The clutches and brakes are configured to implement nine forward ratios, one reverse ratio, and neutral. The Gear input accepts a numerical input for the gear: -1 for reverse, 0 for neutral, and 1 to 9 for the forward gears. Connections B (base) and F (follower) are mechanical rotational conserving ports. |

@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "model-based-design-core",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "description": "Foundational Model-Based Design capabilities for the Simulink product family",
       "author": {
         "name": "MathWorks"
@@ -46,7 +46,7 @@
     },
     {
       "name": "code-generation",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "description": "Prepare Simulink models for production code generation, including single-precision conversion, optimizing generated embedded code for runtime, memory, and MISRA compliance, configuring Embedded Coder deployment settings, and customizing A2L calibration files",
       "author": {
         "name": "MathWorks"
@@ -137,7 +137,7 @@
     },
     {
       "name": "physical-modeling",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "description": "Model, simulate, and analyze multidomain physical systems with the Simscape product family",
       "author": {
         "name": "MathWorks"

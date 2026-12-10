@@ -1,8 +1,8 @@
 ---
 type: Simulink Block Category
 title: Physical signals
-description: "Physical-signal math, sources, sensors, and utilities that operate on Simscape PS signals (50 blocks)"
-tags: [toolbox-kb, simscape, physical signals]
+description: "Simscape > Physical Signals (Delays, Discrete, Functions, Linear Operators, Lookup Tables, Nonlinear Operators, Periodic Operators, Sinks, Sources, Utilities) (50 blocks)"
+tags: [toolbox-kb, simscape]
 status: draft
 sources:
   - resource: matlab:fl_lib
@@ -12,7 +12,7 @@ library: Simscape
 kb_folder: simscape
 category: physical-signals
 block_count: 50
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
+generated: { by: satk-toolbox-build/1, at: "2026-12-03T15:55:54Z" }
 ---
 
 # Physical signals
@@ -37,8 +37,8 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
 | PS Integrator | fl_lib/Physical Signals/Linear Operators/PS Integrator | R2023a+ | This block performs continuous-time integration of the input Physical Signal. The output resets to the initial condition when the optional reset signal, R, triggers. The initial condition can either be a fixed parameter or defined by a physical signal, X0. The output limits can either be fixed parameters or defined by physical signals, U and L. |
 | PS State-Space | fl_lib/Physical Signals/Linear Operators/PS State-Space | R2025a+ | This block implements a state-space representation of the linear time-invariant system that these equations define: E*dx/dt = A*x + B*u y = C*x + D*u where x is the dimensionless state vector, u is the input vector, y is the output vector, E is the descriptor matrix, A is the state matrix, B is the input matrix, C is the output matrix, and D is the feedthrough or direct transmission matrix. |
 | PS Transfer Function | fl_lib/Physical Signals/Linear Operators/PS Transfer Function | R2023a+ | This block implements a first-order transfer function. Select between a Lag or Lead-lag transfer function. The output resets to the initial condition when the optional reset signal, R, triggers. The initial condition can either be a fixed parameter or defined by a physical signal, Y0. |
-| PS Lookup Table (1D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (1D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a lookup table. The table grid must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. Use the <b>Table</b> button in the <b>Plots</b> section to visualize the table data based on the selected interpolation and extrapolation methods. |
-| PS Lookup Table (2D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (2D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a two-dimensional lookup table. The two table grid vectors define a Cartesian grid in 2D space. Each of the two table grid vectors must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. Use the <b>Table</b> button in the <b>Plots</b> section to visualize the table data based on the selected interpolation and extrapolation methods. |
+| PS Lookup Table (1D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (1D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a lookup table. The table grid must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. Use the Table button in the Plots section to visualize the table data based on the selected interpolation and extrapolation methods. |
+| PS Lookup Table (2D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (2D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a two-dimensional lookup table. The two table grid vectors define a Cartesian grid in 2D space. Each of the two table grid vectors must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. Use the Table button in the Plots section to visualize the table data based on the selected interpolation and extrapolation methods. |
 | PS Lookup Table (3D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (3D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a three-dimensional lookup table. The three table grid vectors define a Cartesian grid in 3D space. Each of the three table grid vectors must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. |
 | PS Lookup Table (4D) | fl_lib/Physical Signals/Lookup Tables/PS Lookup Table (4D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a four-dimensional lookup table. The four table grid vectors define a Cartesian grid in 4D space. Each of the four table grid vectors must be in strictly ascending or strictly descending order, but the spacing can be nonuniform. |
 | PS Scattered Lookup Table (2D) | fl_lib/Physical Signals/Lookup Tables/PS Scattered Lookup Table (2D) | R2023a+ | This block represents a physical signal converter whose input-output relationship is specified by a two-dimensional scattered lookup table. The data points coordinates 1 and 2 are vectors of unstructured data points in 2D space and the function values represent the data value at each of those points. All vectors must be the same size. |
@@ -55,7 +55,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
 | PS Selector | fl_lib/Physical Signals/Nonlinear Operators/PS Selector | R2023b+ | Select one or more elements from the input vector or two-dimensional matrix. The Indices parameter can be a scalar or vector of integers ranging from 1 to the number of elements in the input. The indices can be in any order, to enable construction of permutations and repeats. |
 | PS Sign | fl_lib/Physical Signals/Nonlinear Operators/PS Sign | R2023a+ | This block returns the sign of its input: y = sign(u) All connections are physical signal ports. |
 | PS Switch | fl_lib/Physical Signals/Nonlinear Operators/PS Switch | R2023a+ | This block represents a switch. If the second input is greater than or equal to the threshold, then the output is connected to the first input. Otherwise, the output is connected to the third input. |
-| PS Three-Element Demux | fl_lib/Physical Signals/Nonlinear Operators/PS Three-Element Demux | R2023a+ | Splits a PS row vector of length three into three scalar physical signals. |
+| PS Three-Element Demux | fl_lib/Physical Signals/Nonlinear Operators/PS Three-Element Demux | R2023b+ | Splits a PS row vector of length three into three scalar physical signals. |
 | PS Vector Norm | fl_lib/Physical Signals/Nonlinear Operators/PS Vector Norm | R2023b+ | Computes the Euclidean norm of the input vector or two-dimensional matrix: y = sqrt(dot(u,u)) For two-dimensional matrix inputs, computes the column-wise vector norm. |
 | PS Constant Offset Estimator | fl_lib/Physical Signals/Periodic Operators/PS Constant Offset Estimator | R2023a+ | This block measures the constant offset value of a periodic signal. This block requires a full period to provide meaningful results. |
 | PS Harmonic Estimator (Amplitude, Phase) | fl_lib/Physical Signals/Periodic Operators/PS Harmonic Estimator (Amplitude, Phase) | R2023a+ | This block measures amplitude and phase of a single frequency component of a periodic signal. This block requires a full period to provide meaningful results. |

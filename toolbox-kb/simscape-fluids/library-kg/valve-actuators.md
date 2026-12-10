@@ -1,9 +1,9 @@
 ---
 type: Simulink Block Category
 title: Valve actuators
-description: Actuation mechanisms that position valve spools or poppets in response to control signals or pilot pressures (6 blocks)
-tags: [toolbox-kb, simscape-fluids, actuator, solenoid, pilot, servo, proportional]
-status: stable
+description: Simscape Fluids > Valve Actuators (2 blocks)
+tags: [toolbox-kb, simscape-fluids]
+status: draft
 sources:
   - resource: matlab:SimscapeFluids_lib
 source: toolbox_kb
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simscape Fluids
 kb_folder: simscape-fluids
 category: valve-actuators
-block_count: 6
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
+block_count: 2
+generated: { by: satk-toolbox-build/1, at: "2026-12-01T15:33:22Z" }
 ---
 
 # Valve actuators
@@ -21,9 +21,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:22Z" }
 
 | Block | ReferenceBlock | Since | Intent |
 |---|---|---|---|
-| Cartridge Valve Actuator (IL) | SimscapeFluids_lib/Isothermal Liquid/Valves & Orifices/Valve Actuators & Forces/Cartridge Valve Actuator (IL) | R2023a+ | Use to model the hydraulic pilot stage that drives a cartridge valve insert open or closed |
-| Double-Acting Servo Valve Actuator (IL) | SimscapeFluids_lib/Isothermal Liquid/Valves & Orifices/Valve Actuators & Forces/Double-Acting Servo Valve Actuator (IL) | R2023a+ | Use to model a double-acting hydraulic pilot stage for high-performance servo valve spool positioning |
-| Pilot Valve Actuator (IL) | SimscapeFluids_lib/Isothermal Liquid/Valves & Orifices/Valve Actuators & Forces/Pilot Valve Actuator (IL) | R2023a+ | Use to model a pilot-operated actuator that positions a main-stage valve spool using pilot pressure signals |
-| Spool Orifice Flow Force (IL) | SimscapeFluids_lib/Isothermal Liquid/Valves & Orifices/Valve Actuators & Forces/Spool Orifice Flow Force (IL) | R2023a+ | Use to compute the flow-induced force on a valve spool for accurate spool dynamics modeling |
-| Multiposition Valve Actuator | SimscapeFluids_lib/Valve Actuators/Multiposition Valve Actuator | R2023a+ | Use to drive a directional valve spool between discrete indexed positions based on a control signal |
-| Proportional Valve Actuator | SimscapeFluids_lib/Valve Actuators/Proportional Valve Actuator | R2023a+ | Use to continuously position a valve spool proportionally to an input command signal for modulated flow control |
+| Multiposition Valve Actuator | SimscapeFluids_lib/Valve Actuators/Multiposition Valve Actuator | R2023a+ | This block is a model of an actuator that drives a 2- or 3-position directional valve. The actuator is activated if the valve control input crosses above 50% of its nominal value, and it is deactivated if the input goes below 50% of its nominal value. When activated, the push-pin reaches its stroke after the switching-on time, and when deactivated, it fully retracts after the switching-off time. If a motion is interrupted, the switching-on or switching-off time for the next motion is reduced in proportion to the amount of the motion remaining. The motion profile does not depend on load. For the 2-position model, the actuator can be selected to move in the positive or negative direction. For the 3-position model, input A moves the actuator in a positive direction, and input B moves it in a negative direction. Switching from positive to negative actuation can only occur when the actuator is in the neutral position. Physical signal input A is used as the control input for the 2-position valve and the positive control input for the 3-position valve. Physical signal input B is used as the negative control input for the 3-position valve. Physical signal output S gives the actuator position. |
+| Proportional Valve Actuator | SimscapeFluids_lib/Valve Actuators/Proportional Valve Actuator | R2023a+ | This block is a simplified model of a valve actuator. The actuator gain converts the control input into valve actuator position. The dynamics are modeled as a first order lag that also limits the actuator position to +/- valve stroke. The valve control input is set by the unitless physical signal input, I. Physical signal output, S, represents the valve actuator position in m. |

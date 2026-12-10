@@ -1,7 +1,5 @@
 # Calling Convention Examples
 
-Worked calls for every targeting and mode combination. Loaded on demand from SKILL.md; the rules behind each call (signature, `incMap` keys, editability) are in SKILL.md's Workflow.
-
 Every example assumes `lsm = layout.LayoutStateManager.instance();` has run.
 
 ## Full layout — all subviewers (simplest)
@@ -30,13 +28,17 @@ newState2SID = Simulink.ID.getSID(newState2);
 incMap = dictionary;
 incMap(chartSID) = {{newState1SID, newState2SID}};
 
-% Apply — newState1 and newState2 are positioned; existing elements may shift slightly
-applySFAutolayout('myModel', lsm, incMap);
+% Apply to the chart's own subviewer only — newState1 and newState2 are positioned; if both sit
+% directly in the chart and have no children, existing elements stay put (otherwise the
+% hierarchical fallback may move them)
+applySFAutolayout('myModel', lsm, incMap, string(chartSID));
 ```
+
+Without `viewerSID`, every other subviewer of the model gets a full layout, including this chart's subcharts, since none of the listed objects is drawn in them. If the new objects sit inside a subchart, key by the chart as above but pass the subchart's SID as `viewerSID`.
 
 ## Mixed mode — several charts in one call
 
-`incMap` is a dictionary rather than a plain object list precisely so one call can treat different charts differently. Charts you key get incremental layout; charts you leave out get a full layout.
+`incMap` is a dictionary rather than a plain object list precisely so one call can treat different charts differently. Charts you key get incremental layout in the subviewer that holds their listed objects; charts you leave out, and subcharts of a keyed chart with nothing listed, get a full layout.
 
 ```matlab
 incMap = dictionary;

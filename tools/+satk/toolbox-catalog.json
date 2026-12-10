@@ -224,7 +224,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/elec/library/m/ee_lib.slx",
       "kbFolder": "electrical",
-      "blockCount": 434,
+      "blockCount": 436,
       "categories": []
     },
     {
@@ -377,7 +377,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/fluids/library/m/SimscapeFluids_lib.slx",
       "kbFolder": "simscape-fluids",
-      "blockCount": 224,
+      "blockCount": 227,
       "categories": []
     },
     {
@@ -386,7 +386,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/simscape/library/m/fl_lib.slx",
       "kbFolder": "simscape",
-      "blockCount": 294,
+      "blockCount": 277,
       "categories": []
     },
     {
@@ -485,7 +485,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/sm/sli/m/sm_lib.slx",
       "kbFolder": "multibody",
-      "blockCount": 10,
+      "blockCount": 74,
       "categories": []
     },
     {
@@ -958,11 +958,11 @@
     },
     {
       "name": "Utilities",
-      "product": "Utilities",
+      "product": "Simscape",
       "description": "",
       "slxRelPath": "toolbox/physmod/simscape/engine/library/m/nesl_utility.slx",
       "kbFolder": "utilities",
-      "blockCount": 25,
+      "blockCount": 11,
       "categories": []
     },
     {
@@ -1025,7 +1025,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/fluids/library/m/SimscapeFluids_lib.slx",
       "kbFolder": "simscape-fluids",
-      "blockCount": 224,
+      "blockCount": 227,
       "categories": []
     },
     {
@@ -1034,7 +1034,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/simscape/library/m/fl_lib.slx",
       "kbFolder": "simscape",
-      "blockCount": 294,
+      "blockCount": 277,
       "categories": []
     },
     {

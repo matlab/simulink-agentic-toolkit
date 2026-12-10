@@ -1,9 +1,9 @@
 ---
 type: Simulink Block Category
 title: Switches and breakers
-description: "Circuit breakers, relays, switches, and fuses for protection and switching (13 blocks)"
-tags: [toolbox-kb, electrical, breaker, switch, relay, fuse, protection]
-status: stable
+description: Simscape Electrical > Switches & Breakers (Relays) (13 blocks)
+tags: [toolbox-kb, electrical]
+status: draft
 sources:
   - resource: matlab:ee_lib
 source: toolbox_kb
@@ -12,7 +12,7 @@ library: Electrical
 kb_folder: electrical
 category: switches-and-breakers
 block_count: 13
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:19Z" }
+generated: { by: satk-toolbox-build/1, at: "2026-12-03T15:55:48Z" }
 ---
 
 # Switches and breakers
@@ -21,16 +21,16 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:19Z" }
 
 | Block | ReferenceBlock | Since | Intent |
 |---|---|---|---|
-| Circuit Breaker | ee_lib/Switches & Breakers/Circuit Breaker | R2023a+ | Model a single-phase circuit breaker with opening and closing dynamics — use for protection studies, fault clearing, or switching transient analysis |
-| Circuit Breaker (Three-Phase) | ee_lib/Switches & Breakers/Circuit Breaker (Three-Phase) | R2023a+ | Model a three-phase circuit breaker — use for power system protection, fault isolation, or recloser studies in transmission and distribution |
-| Circuit Breaker (with arc) | ee_lib/Switches & Breakers/Circuit Breaker (with arc) | R2023a+ | Model a circuit breaker including arc voltage during opening — use for detailed interruption studies where arc energy and TRV matter |
-| DPDT Switch | ee_lib/Switches & Breakers/DPDT Switch | R2023a+ | Model a double-pole double-throw switch — use for polarity reversal, signal routing, or transfer switching between two circuits |
-| DPST Switch | ee_lib/Switches & Breakers/DPST Switch | R2023a+ | Model a double-pole single-throw switch — use for simultaneously switching two conductors such as both lines of a single-phase supply |
-| Fuse | ee_lib/Switches & Breakers/Fuse | R2023a+ | Model a fuse with melting characteristics — use for overcurrent protection studies, coordination analysis, or fault current interruption |
-| SPDT Switch | ee_lib/Switches & Breakers/SPDT Switch | R2023a+ | Model a single-pole double-throw switch — use for source selection, changeover switching, or routing a signal between two paths |
-| SPDT Switch (Three-Phase) | ee_lib/Switches & Breakers/SPDT Switch (Three-Phase) | R2023a+ | Model a three-phase SPDT switch — use for three-phase source transfer, bus switching, or redundant supply changeover |
-| SPMT Switch | ee_lib/Switches & Breakers/SPMT Switch | R2023a+ | Model a single-pole multi-throw switch — use for multi-position selection, tap changing, or routing to one of several destinations |
-| SPST Switch | ee_lib/Switches & Breakers/SPST Switch | R2023a+ | Model a single-pole single-throw switch — use for simple on/off switching, isolation, or connection control |
-| SPST Switch (Three-Phase) | ee_lib/Switches & Breakers/SPST Switch (Three-Phase) | R2023a+ | Model a three-phase SPST switch — use for connecting or disconnecting three-phase loads, generators, or circuit sections |
-| SPDT Relay | ee_lib/Switches & Breakers/Relays/SPDT Relay | R2023a+ | Model a single-pole double-throw electromagnetic relay — use for switching between two circuit paths under electronic control |
-| SPST Relay | ee_lib/Switches & Breakers/Relays/SPST Relay | R2023a+ | Model a single-pole single-throw electromagnetic relay — use for on/off switching of a circuit under electronic control |
+| Circuit Breaker | ee_lib/Switches & Breakers/Circuit Breaker | R2023a+ | The block represents an AC circuit breaker controlled by an external control signal vT. The breaker is closed if voltage vT is less than the threshold. If vT rises above the threshold, then the circuit is broken when the current next crosses zero. |
+| Circuit Breaker (Three-Phase) | ee_lib/Switches & Breakers/Circuit Breaker (Three-Phase) | R2023a+ | The block represents three-phase circuit breaker controlled by an external control signal vT. The breaker is closed if voltage vT is less than the threshold. If vT rises above the threshold value, each phase is disconnected in turn as its current crosses zero. |
+| Circuit Breaker (with arc) | ee_lib/Switches & Breakers/Circuit Breaker (with arc) | R2023a+ | The block represents an AC circuit breaker with Mayr arc representation controlled by an external control signal vT. The breaker is closed if voltage vT is less than the threshold. If vT rises above the threshold, then the circuit is broken with an arc during the current interruption. Choose this circuit breaker if, when the breaker opens, detailed representation of arcing is required. |
+| DPDT Switch | ee_lib/Switches & Breakers/DPDT Switch | R2023a+ | The block represents a Double-Pole Double-Throw (DPDT) switch controlled by an external control signal vT. If vT is greater than the threshold, then the switch is closed, otherwise the switch is open. If a non-zero threshold width is defined, then the switch conductance varies smoothly between off-state and on-state values as vT varies between threshold and threshold plus threshold width. The threshold width must be zero to enable switched linear solver optimizations. |
+| DPST Switch | ee_lib/Switches & Breakers/DPST Switch | R2023a+ | The block represents a Double-Pole Single-Throw (DPST) switch controlled by an external control signal vT. If vT is greater than the threshold, then the switch is closed, otherwise the switch is open. If a non-zero threshold width is defined, then the switch conductance varies smoothly between off-state and on-state values as vT varies between threshold and threshold plus threshold width. The threshold width must be zero to enable switched linear solver optimizations. |
+| Fuse | ee_lib/Switches & Breakers/Fuse | R2023a+ | The block represents a fuse. The fuse blows if the current through it is too high for a sufficiently long time. The Fuse resistance R and Open-circuit conductance G must be greater than zero. |
+| SPDT Relay | ee_lib/Switches & Breakers/Relays/SPDT Relay | R2023a+ | The block represents a Single-Pole Double-Throw (SPDT) relay. |
+| SPST Relay | ee_lib/Switches & Breakers/Relays/SPST Relay | R2023a+ | The block represents a Single-Pole Single-Throw (SPST) relay. |
+| SPDT Switch | ee_lib/Switches & Breakers/SPDT Switch | R2023a+ | The block represents a Single-Pole Double-Throw (SPDT) switch controlled by an external control signal vT. If vT is greater than the threshold, then the switch is closed, otherwise the switch is open. If a non-zero threshold width is defined, then the switch conductance varies smoothly between off-state and on-state values as vT varies between threshold and threshold plus threshold width. The threshold width must be zero to enable switched linear solver optimizations. |
+| SPDT Switch (Three-Phase) | ee_lib/Switches & Breakers/SPDT Switch (Three-Phase) | R2023a+ | The block represents a double-throw three-phase switch controlled by an external control signal vT. The switch common ports ~1 connect to ports ~3 when vT is above the threshold, and connect to ports ~2 when vT is less than or equal the threshold. |
+| SPMT Switch | ee_lib/Switches & Breakers/SPMT Switch | R2023a+ | The block represents a Single-Pole Multiple-Throw (SPMT) switch controlled by an external physical signal vT. The pole connects to the throw with index closest to the vT value. |
+| SPST Switch | ee_lib/Switches & Breakers/SPST Switch | R2023a+ | The block represents a Single-Pole Single-Throw (SPST) switch controlled by an external control signal vT. If vT is greater than the threshold, then the switch is closed, otherwise the switch is open. If a non-zero threshold width is defined, then the switch conductance varies smoothly between off-state and on-state values as vT varies between threshold and threshold plus threshold width. The threshold width must be zero to enable switched linear solver optimizations. |
+| SPST Switch (Three-Phase) | ee_lib/Switches & Breakers/SPST Switch (Three-Phase) | R2023a+ | The block represents a single-throw three-phase switch controlled by an external control signal vT. The switch common ports ~1 connect to ports ~2 when vT is above the threshold, and disconnect when vT is less than or equal to the threshold. |

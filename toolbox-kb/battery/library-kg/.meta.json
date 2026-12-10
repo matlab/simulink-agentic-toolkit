@@ -1,166 +1,27 @@
 {
   "pages": [
     {
-      "id": "cell-balancing",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "cell-balancing",
-      "hash": "76bacbcda091c48c46055603f267d6bec8108942f067d0906070812eb6544f82",
-      "fm": {
-        "title": "Cell balancing",
-        "description": "Cell balancing algorithms for equalizing SOC across series cells (1 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "balancing",
-          "passive",
-          "cell",
-          "equalize",
-          "bleed"
-        ],
-        "status": "stable"
-      },
-      "rows": [
-        {
-          "block": "Passive Cell Balancing",
-          "ref": "batt_sl_lib/Cell Balancing/Passive Cell Balancing",
-          "since": "R2023a+",
-          "intent": "Equalize cell voltages in a series-connected pack by dissipating excess energy through bleed resistors — use to implement BMS balancing logic that reduces cell-to-cell SOC variation during charging"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "cell-models",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "cell-models",
-      "hash": "91d572a8865fcdf983014cade636f60fb87986815cf52109ba5dcf76c029d6b8",
-      "fm": {
-        "title": "Cell models",
-        "description": "Simscape physical battery and supercapacitor cell models (5 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "cell",
-          "equivalent",
-          "circuit",
-          "simscape"
-        ],
-        "status": "stable"
-      },
-      "rows": [
-        {
-          "block": "Battery",
-          "ref": "batt_lib/Cells/Battery",
-          "since": "R2023a+",
-          "intent": "Model a battery cell or module as a Simscape physical component with equivalent circuit dynamics — use for system-level electrical simulation with current, voltage, and thermal ports"
-        },
-        {
-          "block": "Battery (Table-Based)",
-          "ref": "batt_lib/Cells/Battery (Table-Based)",
-          "since": "R2023a+",
-          "intent": "Model a battery cell using table-based parameterization of OCV, resistance, and time constants vs. SOC and temperature — use when cell characterization data is available from HPPC or EIS testing"
-        },
-        {
-          "block": "Battery Equivalent Circuit",
-          "ref": "batt_lib/Cells/Battery Equivalent Circuit",
-          "since": "R2023a+",
-          "intent": "Model a battery using a configurable equivalent circuit (R, RC, or multi-RC) in Simscape — use for detailed electrical dynamics simulation including transient voltage response under pulsed loads"
-        },
-        {
-          "block": "Supercapacitor Equivalent Circuit",
-          "ref": "batt_lib/Cells/Supercapacitor Equivalent Circuit",
-          "since": "R2023a+",
-          "intent": "Model a supercapacitor using an equivalent circuit in Simscape — use for hybrid energy storage systems combining batteries with supercapacitors for peak power buffering"
-        },
-        {
-          "block": "Battery Single Particle",
-          "ref": "batt_lib/Cells/Electrochemical/Battery Single Particle",
-          "since": "R2023a+",
-          "intent": "Model a battery cell using single-particle electrochemical physics — use when equivalent circuits lack fidelity and internal states like lithium concentration gradients are needed for advanced BMS development"
-        }
-      ],
-      "conflict": []
-    },
-    {
       "id": "connectors",
       "kind": "toolbox",
       "library": "Battery",
       "kbFolder": "battery",
       "category": "connectors",
-      "hash": "230cb066d620f47590b5dfb81548f129c576a1289fe256e23f5b97196899e563",
+      "hash": "7b15e774a237cf4a9dee064881395f6d248b67e4400f4bf733d8da0ff3956199",
       "fm": {
         "title": "Connectors",
-        "description": "Multi-cell electrical and thermal array connectors (1 blocks)",
+        "description": "Simscape Battery > Connectors (1 blocks)",
         "tags": [
           "toolbox-kb",
-          "battery",
-          "connector",
-          "array",
-          "nodes",
-          "electrical",
-          "thermal"
+          "battery"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
           "block": "Array of Electrical Nodes Connector",
           "ref": "batt_lib/Connectors/Array of Electrical Nodes Connector",
-          "since": "R2023a+",
-          "intent": "Connect arrays of electrical nodes between battery modules in Simscape — use to wire series or parallel cell configurations without manually connecting each cell port"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "current-management",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "current-management",
-      "hash": "4699b0e24edebe31a89da146c389fbdc9544e1bce7d07f61bc1bfc2a4a0196c8",
-      "fm": {
-        "title": "Current management",
-        "description": "Charging and discharging current control and limiting algorithms (4 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "charging",
-          "discharging",
-          "current",
-          "limit",
-          "cc-cv"
-        ],
-        "status": "stable"
-      },
-      "rows": [
-        {
-          "block": "Battery CC-CV",
-          "ref": "batt_sl_lib/Current Management/Battery CC-CV",
-          "since": "R2023a+",
-          "intent": "Implement constant-current constant-voltage charging protocol — use to generate charge current commands that transition from CC to CV phase at the voltage setpoint for safe Li-ion charging"
-        },
-        {
-          "block": "Battery Charging Current Limit",
-          "ref": "batt_sl_lib/Current Management/Battery Charging Current Limit",
-          "since": "R2023a+",
-          "intent": "Compute the maximum allowable charging current based on cell voltage, temperature, and SOC — use in BMS to protect cells from overcharge by dynamically limiting charger current demand"
-        },
-        {
-          "block": "Battery Discharging Current Limit",
-          "ref": "batt_sl_lib/Current Management/Battery Discharging Current Limit",
-          "since": "R2023a+",
-          "intent": "Compute the maximum allowable discharging current based on cell voltage, temperature, and SOC — use in BMS to prevent over-discharge and protect cells under high-load conditions"
-        },
-        {
-          "block": "CC-CV Charging (Proportional Control)",
-          "ref": "batt_sl_lib/Current Management/CC-CV Charging (Proportional Control)",
-          "since": "R2025a+",
-          "intent": "Implement CC-CV charging with a proportional controller for smooth phase transition — use when a simple feedback controller is preferred over open-loop current reference generation"
+          "since": "R2024a+",
+          "intent": "This component concatenates different arrays of electrical nodes into a single array of electrical nodes port"
         }
       ],
       "conflict": []
@@ -171,39 +32,34 @@
       "library": "Battery",
       "kbFolder": "battery",
       "category": "cyclers",
-      "hash": "dfc208f78ca4457b5bcbb1fb8e3491061107ae3dae105176bac5f1aaa48f8d00",
+      "hash": "2884fbe3a4dc457a93f9fbe573419e81f0ceaa1fce166526612c91f78109464c",
       "fm": {
         "title": "Cyclers",
-        "description": "Battery test equipment models (chargers, dischargers, cyclers) (3 blocks)",
+        "description": "Simscape Battery > Cyclers (3 blocks)",
         "tags": [
           "toolbox-kb",
-          "battery",
-          "charger",
-          "discharger",
-          "cycler",
-          "test",
-          "profile"
+          "battery"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
           "block": "Charger",
           "ref": "batt_lib/Cyclers/Charger",
           "since": "R2023a+",
-          "intent": "Model a battery charger as a controlled current/voltage source in Simscape — use to simulate charging profiles (CC-CV, pulse, multi-stage) applied to physical battery models"
+          "intent": "This block implements an ideal charger. When the input port, t, detects a rising edge, it performs constant current charging at the value of the Constant charging current parameter until the voltage is greater than or equal to the Voltage threshold parameter. It then performs constant voltage charging at the value of the Constant charging voltage parameter until the current is less than or equal to the Current threshold parameter."
         },
         {
           "block": "Cycler",
           "ref": "batt_lib/Cyclers/Cycler",
           "since": "R2023a+",
-          "intent": "Model a battery test cycler that applies charge/discharge profiles in Simscape — use to simulate standard test procedures (capacity tests, HPPC, drive cycles) on physical battery models"
+          "intent": "This block implements an ideal galvanostat, potentiostat, or cycler. When configured as a galvanostat this block represents an ideal current source or sink that is powerful enough to maintain the specified current through it regardless of the voltage across it. The output current is the value at the physical signal port, i. When configured as a potentiostat this block represents an ideal voltage source that is powerful enough to maintain the specified voltage at its output regardless of the current passing through it. The output voltage is the value at the physical signal port, v. When configured as a Cycler, when the value at the control physical signal port, c, is zero, the cycler turns off. When the value at the control physical signal port, c, is one, this block represents a galvanostat. When the value at the control physical signal port, c, is two, this block represents a potentiostat."
         },
         {
           "block": "Discharger",
           "ref": "batt_lib/Cyclers/Discharger",
           "since": "R2023a+",
-          "intent": "Model a battery discharger as a controlled load in Simscape — use to simulate constant-current, constant-power, or profile-based discharge testing on physical battery models"
+          "intent": "This block implements an ideal discharger. When the input port, t, detects a rising edge, it performs constant current discharging at the value of the Constant discharging current parameter until the voltage is less than or equal to the Voltage threshold parameter."
         }
       ],
       "conflict": []
@@ -214,33 +70,28 @@
       "library": "Battery",
       "kbFolder": "battery",
       "category": "fuel-cell",
-      "hash": "4084eb7f06c151d25d530f0a3c6672aeba9df7ce7007ef1232778e72c8ad9668",
+      "hash": "23cf5637b6024f8cf682a339eda6857e44fee04fe283344331ec5763399fb391",
       "fm": {
         "title": "Fuel cell",
-        "description": "Fuel cell stack models for hydrogen powertrain simulation (2 blocks)",
+        "description": "Simscape Battery > Fuel Cell (2 blocks)",
         "tags": [
           "toolbox-kb",
-          "battery",
-          "fuel",
-          "cell",
-          "hydrogen",
-          "stack",
-          "pem"
+          "battery"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
           "block": "Fuel Cell (Table-Based)",
           "ref": "batt_lib/Fuel Cell/Fuel Cell (Table-Based)",
-          "since": "R2023a+",
-          "intent": "Model a fuel cell stack using table-based V-I characteristics in Simscape — use for system-level simulation of hydrogen fuel cell powertrains with electrical and thermal coupling"
+          "since": "R2026b+",
+          "intent": "This block models a fuel cell using a user‑supplied voltage–current (V–I) curve that maps current to single‑cell voltage. The block computes the stack voltage as the product of the number of cells and the interpolated single‑cell voltage from the V–I curve."
         },
         {
           "block": "Fuel Cell Equivalent Circuit",
           "ref": "batt_lib/Fuel Cell/Fuel Cell Equivalent Circuit",
-          "since": "R2023a+",
-          "intent": "Model a fuel cell using an equivalent circuit with activation, ohmic, and concentration losses — use for dynamic fuel cell simulation capturing transient voltage response to load steps"
+          "since": "R2026b+",
+          "intent": "This block models a polymer electrolyte membrane (PEM) fuel cell using electrical circuit elements and a dynamic membrane water content model that determines the cell's ohmic losses."
         }
       ],
       "conflict": []
@@ -251,379 +102,389 @@
       "library": "Battery",
       "kbFolder": "battery",
       "category": "hil",
-      "hash": "00bb20a72812c5f29217d10b139b2ec07311df7a06bcbcd941a907bd714515b5",
+      "hash": "5320f1cd8bbcb4805d40047c68ef9a7b1120727fe8abf3962067c88a9bb0933f",
       "fm": {
         "title": "Hil",
-        "description": "Hardware-in-the-loop interfaces for BMS testing (3 blocks)",
+        "description": "Simscape Battery > HIL (3 blocks)",
         "tags": [
           "toolbox-kb",
-          "battery",
-          "hil",
-          "interface",
-          "emulation",
-          "hardware",
-          "realtime"
+          "battery"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
           "block": "Active Interface",
           "ref": "batt_lib/HIL/Active Interface",
           "since": "R2023a+",
-          "intent": "Provide a hardware-in-the-loop interface for active battery emulation — use to connect a real-time battery model to physical BMS hardware for closed-loop HIL testing"
+          "intent": "This block provides an abstracted active interface between a battery and a cell supervisory circuit. It is designed to work with desktop simulations and hardware-in-the-loop battery emulation hardware."
         },
         {
           "block": "Passive Balancing Interface",
           "ref": "batt_lib/HIL/Passive Balancing Interface",
-          "since": "R2023a+",
-          "intent": "Interface a physical passive balancing circuit with a real-time battery model — use for HIL testing where real balancing FETs interact with simulated cell voltages"
+          "since": "R2024a+",
+          "intent": "This block provides an abstracted vectorized interface for cell balancing between a battery block. This block works with desktop simulations and hardware-in-the-loop battery emulation hardware."
         },
         {
           "block": "Passive Interface",
           "ref": "batt_lib/HIL/Passive Interface",
           "since": "R2023a+",
-          "intent": "Provide a hardware-in-the-loop interface for passive battery emulation — use to output simulated cell voltages to physical BMS sense wires for HIL validation"
+          "intent": "This block provides an abstracted passive interface between a battery and a cell supervisory circuit. It is designed to work with desktop simulations and hardware-in-the-loop battery emulation hardware."
         }
       ],
       "conflict": []
     },
     {
-      "id": "passive-components",
+      "id": "bms",
       "kind": "toolbox",
       "library": "Battery",
       "kbFolder": "battery",
-      "category": "passive-components",
-      "hash": "7415b1e5ca750848919943d082630d4354299af8d7c3bd89069c525e6d9e068c",
+      "category": "bms",
+      "hash": "7e064255a40e4bda21172a91df66a4f02329e47961b379e4d0f5d23242c597f9",
       "fm": {
-        "title": "Passive components",
-        "description": "Passive electrical component models (impedance, state-space) (1 blocks)",
+        "title": "Bms",
+        "description": "Simscape Battery > BMS (Cell Balancing, Current Management, Estimators, Protection, Thermal Management) (34 blocks)",
         "tags": [
           "toolbox-kb",
-          "battery",
-          "impedance",
-          "state-space",
-          "passive",
-          "eis",
-          "frequency"
+          "battery"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
-          "block": "Impedance (State-Space)",
-          "ref": "batt_lib/Passive/Impedance (State-Space)",
+          "block": "Passive Cell Balancing",
+          "ref": "batt_sl_lib/Cell Balancing/Passive Cell Balancing",
           "since": "R2023a+",
-          "intent": "Model a frequency-dependent impedance using state-space representation in Simscape — use to capture complex EIS-measured impedance spectra for high-fidelity battery or fuel cell models"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "protection",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "protection",
-      "hash": "27ca980d3afff11ad17ec8e1d6face71d23951776f0ed47f5c03e34df80d3319",
-      "fm": {
-        "title": "Protection",
-        "description": "Battery protection monitoring for voltage, current, temperature, and contacts (5 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "monitoring",
-          "protection",
-          "fault",
-          "voltage",
-          "overcurrent"
-        ],
-        "status": "stable"
-      },
-      "rows": [
-        {
-          "block": "Battery Cell Contact Monitoring",
-          "ref": "batt_sl_lib/Protection/Battery Cell Contact Monitoring",
-          "since": "R2023a+",
-          "intent": "Detect cell contact failures (open connections) by monitoring voltage and temperature anomalies — use in BMS safety logic to identify loose or corroded cell tabs before thermal events"
+          "intent": "This block implements a passive battery cell balancing algorithm. Input u can either be cell voltages or cell SOC values. Enable input acts as a trigger for the balancing procedure. When enable is true, start balancing and keep balancing active until completed. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
-          "block": "Battery Current Monitoring",
-          "ref": "batt_sl_lib/Protection/Battery Current Monitoring",
+          "block": "Battery CC-CV",
+          "ref": "batt_sl_lib/Current Management/Battery CC-CV",
           "since": "R2023a+",
-          "intent": "Monitor pack current against overcurrent and short-circuit thresholds with time-based qualification — use to trigger contactor opening or current derating when sustained overcurrent is detected"
+          "intent": "This block implements a battery charging algorithm with constant current and constant voltage. For discharging, this block uses the constant current that you provide as input. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set Sample time to zero."
         },
         {
-          "block": "Battery Temperature Monitoring",
-          "ref": "batt_sl_lib/Protection/Battery Temperature Monitoring",
+          "block": "Battery Charging Current Limit",
+          "ref": "batt_sl_lib/Current Management/Battery Charging Current Limit",
           "since": "R2023a+",
-          "intent": "Monitor cell temperatures against over-temperature and under-temperature thresholds — use to trigger thermal protection actions like derating, heating, or emergency shutdown"
+          "intent": "This block calculates the maximum battery charging current."
         },
         {
-          "block": "Battery Voltage Monitoring",
-          "ref": "batt_sl_lib/Protection/Battery Voltage Monitoring",
+          "block": "Battery Discharging Current Limit",
+          "ref": "batt_sl_lib/Current Management/Battery Discharging Current Limit",
           "since": "R2023a+",
-          "intent": "Monitor cell voltages against overvoltage and undervoltage thresholds — use to trigger charging cutoff, load disconnect, or cell balancing when limits are approached"
+          "intent": "This block calculates the maximum battery discharging current."
         },
         {
-          "block": "Fault Qualification",
-          "ref": "batt_sl_lib/Protection/Fault Qualification",
-          "since": "R2023a+",
-          "intent": "Apply debouncing and time-based qualification to raw fault signals — use to prevent nuisance trips from transient sensor noise while ensuring genuine faults are confirmed within response time requirements"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "state-estimation",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "state-estimation",
-      "hash": "593777f02a344c9a9a745ea68362c9b082a8596a34f3ccc8e47b52314cd188c6",
-      "fm": {
-        "title": "State estimation",
-        "description": "State of charge, energy, health, and capacity estimation algorithms (22 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "soc",
-          "soe",
-          "soh",
-          "estimator",
-          "kalman"
-        ],
-        "status": "stable"
-      },
-      "rows": [
+          "block": "CC-CV Charging (Proportional Control)",
+          "ref": "batt_sl_lib/Current Management/CC-CV Charging (Proportional Control)",
+          "since": "R2025a+",
+          "intent": "This block implements a battery charging algorithm with constant current and constant voltage."
+        },
         {
           "block": "Battery Capacity Estimator (Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/Battery Capacity Estimator (Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate total battery capacity online using a Kalman filter — use to track capacity fade over the battery lifetime for accurate SOC scaling and end-of-life prediction"
+          "since": "R2023b+",
+          "intent": "This block implements battery cell capacity estimation using a Kalman filter. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "Battery Capacity Estimator (Least Squares)",
           "ref": "batt_sl_lib/Estimators/Battery Capacity Estimator (Least Squares)",
-          "since": "R2023a+",
-          "intent": "Estimate total battery capacity online using recursive least squares — use when a computationally lighter alternative to Kalman filtering is needed for capacity tracking"
+          "since": "R2024a+",
+          "intent": "This block implements battery cell capacity estimation using least squares algorithms. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
           "block": "Battery Capacity Estimator (Least Squares, Variable Weights)",
           "ref": "batt_sl_lib/Estimators/Battery Capacity Estimator (Least Squares, Variable Weights)",
-          "since": "R2023a+",
-          "intent": "Estimate battery capacity using weighted recursive least squares — use when measurement quality varies and recent data should be weighted more heavily for faster adaptation"
+          "since": "R2024a+",
+          "intent": "This block implements battery cell capacity estimation using least squares algorithms. The values of the weights at the input ports VarianceSoc and VarianceCurrent can be variable. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
           "block": "Battery Power Estimator",
           "ref": "batt_sl_lib/Estimators/Battery Power Estimator",
           "since": "R2024b+",
-          "intent": "Estimate the maximum available charge and discharge power over a prediction horizon — use for power management in hybrid/electric powertrains to enforce safe operating limits on motor torque requests"
+          "intent": "This block calculates the maximum charging and discharging power capabilities of a battery pack across a specified time horizon. The block adheres to the sign convention where the current and power are positive values during the battery charging process."
         },
         {
           "block": "Cell Delta SOC Estimator (Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/Cell Delta SOC Estimator (Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate SOC differences between individual cells using a Kalman filter — use to monitor cell imbalance in a pack and trigger balancing when delta SOC exceeds thresholds"
+          "since": "R2025a+",
+          "intent": "This block implements battery state-of-charge estimation using cell-delta Kalman filter. The delta state of charge is the internal estimator state, current is the control input, and cell voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "Cell Delta SOC Estimator (Kalman Filter, Variable Resistance)",
           "ref": "batt_sl_lib/Estimators/Cell Delta SOC Estimator (Kalman Filter, Variable Resistance)",
-          "since": "R2023a+",
-          "intent": "Estimate cell SOC differences with online resistance adaptation — use when cell aging causes resistance divergence that biases fixed-model delta SOC estimates"
+          "since": "R2025a+",
+          "intent": "This block implements battery state-of-charge estimation using cell-delta Kalman filter. The delta state of charge is the internal estimator state, current is the control input, and cell voltage is the measurement. The value of the cell terminal resistance at the input port CellR0 can be variable. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "Pack Bar SOC Estimator (Adaptive Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/Pack Bar SOC Estimator (Adaptive Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate average pack-level SOC using an adaptive Kalman filter that tunes noise covariances online — use for robust pack SOC display that adapts to changing sensor noise or model uncertainty"
+          "since": "R2025a+",
+          "intent": "This block implements an adaptive Kalman filter which estimates the average state of charge and terminal resistance of a battery pack. The average terminal resistance R0 is added as a state to the estimator. The average state of charge and polarization voltage are the internal estimator states, current is the control input, and average pack voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "Pack Bar SOC Estimator (Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/Pack Bar SOC Estimator (Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate average pack-level SOC using a standard Kalman filter — use as the primary gauge algorithm for displaying remaining energy in a battery pack"
+          "since": "R2025a+",
+          "intent": "This block estimates the average state of charge of a battery pack by using a Kalman filter. The average state of charge and polarization voltage are the internal estimator states, current is the control input, and average pack voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOC Estimator (Adaptive Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Adaptive Kalman Filter)",
           "since": "R2023a+",
-          "intent": "Estimate cell-level state of charge using an adaptive Kalman filter — use when operating conditions change significantly and fixed filter tuning produces drift"
+          "intent": "This block implements an adaptive Kalman filter which estimates battery state-of-charge and terminal resistance. The terminal resistance R0 is added as a state to the estimator. State of charge, polarization voltage, and terminal resistance are the internal estimator states, current is the control input, and cell voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOC Estimator (Adaptive Kalman Filter, Variable Capacity)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Adaptive Kalman Filter, Variable Capacity)",
-          "since": "R2023a+",
-          "intent": "Estimate SOC with adaptive Kalman filtering and online capacity tracking — use for aged batteries where nominal capacity no longer reflects actual usable energy"
+          "since": "R2023b+",
+          "intent": "This block implements an adaptive Kalman filter which estimates battery state-of-charge and terminal resistance. The terminal resistance R0 is added as a state to the estimator. State of charge, polarization voltage, and terminal resistance are the internal estimator states, current is the control input, and cell voltage is the measurement. The value of the cell capacity at the input port CellAH can be variable. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOC Estimator (Coulomb Counting)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Coulomb Counting)",
           "since": "R2023a+",
-          "intent": "Estimate SOC by integrating measured current over time — use as a simple baseline estimator or as a complement to model-based methods for short-term SOC tracking"
+          "intent": "This block implements battery state-of-charge estimation using the Coulomb counting method. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
           "block": "SOC Estimator (Coulomb Counting, Variable Capacity)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Coulomb Counting, Variable Capacity)",
           "since": "R2023a+",
-          "intent": "Estimate SOC via coulomb counting with time-varying capacity — use when capacity fade is significant and a fixed Ah reference would cause cumulative SOC error"
+          "intent": "This block implements battery state-of-charge estimation using the Coulomb counting method. The value of the cell capacity at the input port AH can be variable. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
           "block": "SOC Estimator (Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Kalman Filter)",
           "since": "R2023a+",
-          "intent": "Estimate cell-level state of charge using an extended Kalman filter with an equivalent circuit model — use as the standard model-based SOC estimation algorithm for BMS applications"
+          "intent": "This block implements battery state-of-charge estimation using a Kalman filter. State of charge and polarization voltage are the internal estimator states, current is the control input, and cell voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOC Estimator (Kalman Filter, Variable Capacity)",
           "ref": "batt_sl_lib/Estimators/SOC Estimator (Kalman Filter, Variable Capacity)",
-          "since": "R2023a+",
-          "intent": "Estimate SOC using a Kalman filter with online capacity parameter — use to maintain accurate SOC estimates as the battery ages and total capacity decreases"
+          "since": "R2023b+",
+          "intent": "This block implements battery state-of-charge estimation using a Kalman filter. State of charge and polarization voltage are the internal estimator states, current is the control input, and cell voltage is the measurement. The value of the cell capacity at the input port CellAH can be variable. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOE Estimator (Adaptive Kalman Filter)",
           "ref": "batt_sl_lib/Estimators/SOE Estimator (Adaptive Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate state of energy using an adaptive Kalman filter — use when energy-based range prediction is needed and operating conditions vary widely"
-        },
-        {
-          "block": "SOE Estimator (Energy Counting)",
-          "ref": "batt_sl_lib/Estimators/SOE Estimator (Energy Counting)",
-          "since": "R2023a+",
-          "intent": "Estimate state of energy by integrating power over time — use as a simple energy accounting method for applications where voltage variation is small"
-        },
-        {
-          "block": "SOE Estimator (Kalman Filter)",
-          "ref": "batt_sl_lib/Estimators/SOE Estimator (Kalman Filter)",
-          "since": "R2023a+",
-          "intent": "Estimate state of energy using a Kalman filter — use for model-based remaining energy prediction that accounts for voltage-dependent available energy"
+          "since": "R2023b+",
+          "intent": "This block implements an adaptive Kalman filter which estimates battery state-of-energy and terminal resistance. The terminal resistance R0 is added as a state to the estimator. State of energy, polarization voltage, and terminal resistance are the internal estimator states, power and current are the control inputs, and cell voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOE Estimator (Adaptive Kalman Filter, Variable Energy Capacity)",
           "ref": "batt_sl_lib/Estimators/SOE Estimator (Adaptive Kalman Filter, Variable Energy Capacity)",
-          "since": "R2023a+",
-          "intent": "Estimate SOE with adaptive filtering and online energy capacity tracking — use for aged packs where total energy capacity has degraded from nominal"
+          "since": "R2023b+",
+          "intent": "This block implements an adaptive Kalman filter which estimates battery state-of-energy and terminal resistance. The terminal resistance R0 is added as a state to the estimator. State of energy, polarization voltage, and terminal resistance are the internal estimator states, power and current are the control inputs, and cell voltage is the measurement. The value of the cell energy capacity at the input port EnergyCapacity can be variable. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
+        },
+        {
+          "block": "SOE Estimator (Energy Counting)",
+          "ref": "batt_sl_lib/Estimators/SOE Estimator (Energy Counting)",
+          "since": "R2023b+",
+          "intent": "This block implements battery state-of-energy estimation using the energy counting method. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
           "block": "SOE Estimator (Energy Counting, Variable Energy Capacity)",
           "ref": "batt_sl_lib/Estimators/SOE Estimator (Energy Counting, Variable Energy Capacity)",
-          "since": "R2023a+",
-          "intent": "Estimate SOE via energy integration with time-varying energy capacity — use when simple energy counting is sufficient but capacity fade must be accounted for"
+          "since": "R2023b+",
+          "intent": "This block implements battery state-of-energy estimation using the energy counting method. The value of the cell energy capacity at the input port EnergyCapacity can be variable. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
+        },
+        {
+          "block": "SOE Estimator (Kalman Filter)",
+          "ref": "batt_sl_lib/Estimators/SOE Estimator (Kalman Filter)",
+          "since": "R2023b+",
+          "intent": "This block implements battery state-of-energy estimation using a Kalman filter. State of energy and polarization voltage are the internal estimator states, power and current are the control inputs, and cell voltage is the measurement. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOE Estimator (Kalman Filter, Variable Energy Capacity)",
           "ref": "batt_sl_lib/Estimators/SOE Estimator (Kalman Filter, Variable Energy Capacity)",
-          "since": "R2023a+",
-          "intent": "Estimate SOE using a Kalman filter with online energy capacity tracking — use for accurate remaining range estimation in aged batteries"
+          "since": "R2023b+",
+          "intent": "This block implements battery state-of-energy estimation using a Kalman filter. State of energy and polarization voltage are the internal estimator states, power and current are the control inputs, and cell voltage is the measurement. The value of the cell energy capacity at the input port EnergyCapacity can be variable. For continuous-time simulation, set Filter type to Extended Kalman-Bucy filter or Unscented Kalman-Bucy filter. For discrete-time simulation, set Filter type to Extended Kalman filter or Unscented Kalman filter and set Sample time to a positive value or -1 to inherit the sample time."
         },
         {
           "block": "SOH Estimator",
           "ref": "batt_sl_lib/Estimators/SOH Estimator",
           "since": "R2023a+",
-          "intent": "Estimate state of health based on internal resistance growth — use to track battery degradation over lifetime and predict maintenance or replacement timing"
+          "intent": "This block estimates the state of health of a battery based on the internal resistance increase."
         },
         {
           "block": "SOH Estimator (Capacity-Based)",
           "ref": "batt_sl_lib/Estimators/SOH Estimator (Capacity-Based)",
           "since": "R2023b+",
-          "intent": "Estimate state of health based on capacity fade relative to nominal — use to quantify usable capacity loss for warranty tracking or second-life battery grading"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "thermal-components",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "thermal-components",
-      "hash": "65942e30383e12e17021c6789de7adeb4fa7e0cc852acf9b8c3e3a2f3fa41abb",
-      "fm": {
-        "title": "Thermal components",
-        "description": "Simscape thermal components for pack cooling simulation (5 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "cooling",
-          "rom",
-          "channel",
-          "edge",
-          "thermal"
-        ],
-        "status": "stable"
-      },
-      "rows": [
-        {
-          "block": "Array of Thermal Nodes Connector",
-          "ref": "batt_lib/Thermal/Array of Thermal Nodes Connector",
-          "since": "R2023a+",
-          "intent": "Connect arrays of thermal nodes between battery modules in Simscape — use to wire thermal ports of series/parallel cell configurations for pack-level thermal simulation"
+          "intent": "This block estimates the state of health of a battery based on capacity fade."
         },
         {
-          "block": "Edge Cooling",
-          "ref": "batt_lib/Thermal/Edge Cooling",
-          "since": "R2023a+",
-          "intent": "Model edge cooling of prismatic or pouch cells in Simscape — use to simulate heat extraction through cell edges via cold plates in pack thermal design"
+          "block": "Battery Cell Contact Monitoring",
+          "ref": "batt_sl_lib/Protection/Battery Cell Contact Monitoring",
+          "since": "R2024a+",
+          "intent": "This block implements cell contact monitoring in batteries with parallel assemblies. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
-          "block": "Multi-Cell Thermal ROM",
-          "ref": "batt_lib/Thermal/Multi-Cell Thermal ROM",
+          "block": "Battery Current Monitoring",
+          "ref": "batt_sl_lib/Protection/Battery Current Monitoring",
           "since": "R2023a+",
-          "intent": "Reduced-order thermal model for multiple cells capturing spatial temperature distribution — use for computationally efficient pack thermal simulation that resolves cell-to-cell temperature gradients"
+          "intent": "This block implements battery overcurrent monitoring. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
-          "block": "Parallel Channels",
-          "ref": "batt_lib/Thermal/Parallel Channels",
+          "block": "Battery Temperature Monitoring",
+          "ref": "batt_sl_lib/Protection/Battery Temperature Monitoring",
           "since": "R2023a+",
-          "intent": "Model parallel coolant flow channels for battery thermal management in Simscape — use to simulate flow distribution and thermal performance of manifolded cooling plates"
+          "intent": "This block implements battery temperature monitoring. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
         },
         {
-          "block": "U-shaped Channels",
-          "ref": "batt_lib/Thermal/U-shaped Channels",
+          "block": "Battery Voltage Monitoring",
+          "ref": "batt_sl_lib/Protection/Battery Voltage Monitoring",
           "since": "R2023a+",
-          "intent": "Model U-shaped coolant flow channels in Simscape — use to simulate serpentine or U-turn cooling plate geometries and their effect on temperature uniformity"
-        }
-      ],
-      "conflict": []
-    },
-    {
-      "id": "thermal-management",
-      "kind": "toolbox",
-      "library": "Battery",
-      "kbFolder": "battery",
-      "category": "thermal-management",
-      "hash": "eeeb0b4b1a5dd14574e2c750ee6b21ef57609f75a1152a717aca6eca343e76f3",
-      "fm": {
-        "title": "Thermal management",
-        "description": "Thermal management control algorithms for cooling and heating (2 blocks)",
-        "tags": [
-          "toolbox-kb",
-          "battery",
-          "coolant",
-          "heater",
-          "thermal",
-          "temperature",
-          "control"
-        ],
-        "status": "stable"
-      },
-      "rows": [
+          "intent": "This block implements battery voltage monitoring. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
+        },
+        {
+          "block": "Fault Qualification",
+          "ref": "batt_sl_lib/Protection/Fault Qualification",
+          "since": "R2023a+",
+          "intent": "This block implements a fault qualification algorithm. The Symptom input and Error output are logic signals. To prevent error disqualification set Disqualification time to zero. For discrete-time simulation, set Sample time to a positive value or -1 to inherit the sample time. For continuous-time simulation, set the Sample time to zero."
+        },
         {
           "block": "Battery Coolant Control",
           "ref": "batt_sl_lib/Thermal Management/Battery Coolant Control",
           "since": "R2023a+",
-          "intent": "Control coolant flow rate and pump speed to regulate battery temperature — use to implement thermal management logic that maintains optimal cell temperature during charging and driving"
+          "intent": "This block implements a battery coolant control algorithm."
         },
         {
           "block": "Battery Heater Control",
           "ref": "batt_sl_lib/Thermal Management/Battery Heater Control",
           "since": "R2023a+",
-          "intent": "Control heater activation to bring battery temperature into operating range — use in cold-climate BMS to pre-condition cells before charging or high-power discharge"
+          "intent": "This block implements a battery heater control algorithm."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "cells",
+      "kind": "toolbox",
+      "library": "Battery",
+      "kbFolder": "battery",
+      "category": "cells",
+      "hash": "81efacd239b286053fc1fe67553d657abade821e652c2f20e991d72ff06d2122",
+      "fm": {
+        "title": "Cells",
+        "description": "Simscape Battery > Cells (Electrochemical) (5 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "battery"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Battery",
+          "ref": "batt_lib/Cells/Battery",
+          "since": "R2023a+",
+          "intent": "This block models a battery. If you set the Battery charge capacity parameter to Infinite, the block models the battery as a series internal resistance and a constant voltage source. If you set the Battery charge capacity parameter to Finite, the block models the battery as a series internal resistance plus a charge-dependent voltage source defined by: V = Vnom*SOC/(1-beta*(1-SOC)) where SOC is the state of charge and Vnom is the nominal voltage. Coefficient beta is calculated to satisfy a user-defined data point [AH1,V1]."
+        },
+        {
+          "block": "Battery (Table-Based)",
+          "ref": "batt_lib/Cells/Battery (Table-Based)",
+          "since": "R2023a+",
+          "intent": "This block models the electro-thermal dynamics of a battery by using electrical circuit elements with variable characteristics and a zero-dimensional lumped-mass thermal heat equation. Lookup tables or empirical relationships can be used to model cycling (fade) and calendar aging of the battery. The block tabulates the variable characteristics of the electrical circuit elements as functions of the state of charge of the battery and, optionally, temperature."
+        },
+        {
+          "block": "Battery Equivalent Circuit",
+          "ref": "batt_lib/Cells/Battery Equivalent Circuit",
+          "since": "R2023b+",
+          "intent": "This block models the electro-thermal dynamics of a battery by using electrical circuit elements with variable characteristics and a zero-dimensional lumped-mass thermal heat equation. This block models the faulted dynamics of a battery in shorted, open-circuit, and thermal runaway states. To model cycling (fade) and calendar aging of the battery, you can use lookup tables or empirical relationships. The block tabulates the variable characteristics of the electrical circuit elements as functions of the state of charge of the battery and, optionally, temperature."
+        },
+        {
+          "block": "Battery Single Particle",
+          "ref": "batt_lib/Cells/Electrochemical/Battery Single Particle",
+          "since": "R2024a+",
+          "intent": "This block models the battery using the single-particle approach. The block considers the open-circuit potential and the overpotentials from the mass transport and reaction kinetics. The block determines the mass transport overpotential for the electrode by modeling the concentration of the active material within a representative spherical particle. Similarly, the block obtains the mass transport overpotential for the electrolyte by modeling the concentration of the active material in the electrolyte across the cell's cross section. To account for the overpotential from the reaction kinetics, the block analytically solves the Butler-Volmer equation. Thermally, a lumped thermal mass represents the battery and ohmic losses are taken into account."
+        },
+        {
+          "block": "Supercapacitor Equivalent Circuit",
+          "ref": "batt_lib/Cells/Supercapacitor Equivalent Circuit",
+          "since": "R2026b+",
+          "intent": "This block models the electrical and thermal dynamics of a supercapacitor cell using an equivalent electrical circuit and a thermal energy balance model."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "passive",
+      "kind": "toolbox",
+      "library": "Battery",
+      "kbFolder": "battery",
+      "category": "passive",
+      "hash": "eb1a774a444d8727d258f25109a52987cfdac7eceb2dab457039685db0eaed6d",
+      "fm": {
+        "title": "Passive",
+        "description": "Simscape Battery > Passive (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "battery"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Impedance (State-Space)",
+          "ref": "batt_lib/Passive/Impedance (State-Space)",
+          "since": "R2026b+",
+          "intent": "This block models a dynamic frequency-dependent impedance using a state-space representation. These equations define the state-space representation: dx/dt = A*x + B*u y = C*x + D*u where x is the dimensionless state vector, u is the input vector, y is the output vector, A is the state matrix, B is the input matrix, C is the output matrix, and D is the feedthrough or direct transmission matrix. For custom linear time-invariant impedance responses, configure arbitrary state-space parameters (A, B, C, D)."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "thermal",
+      "kind": "toolbox",
+      "library": "Battery",
+      "kbFolder": "battery",
+      "category": "thermal",
+      "hash": "4e7f639f5926e05a8ec55de04509f47e687796dd7f0876f5a20f0b9093068c69",
+      "fm": {
+        "title": "Thermal",
+        "description": "Simscape Battery > Thermal (5 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "battery"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Array of Thermal Nodes Connector",
+          "ref": "batt_lib/Thermal/Array of Thermal Nodes Connector",
+          "since": "R2024a+",
+          "intent": "This component concatenates different arrays of thermal nodes into a single array of thermal nodes port"
+        },
+        {
+          "block": "Edge Cooling",
+          "ref": "batt_lib/Thermal/Edge Cooling",
+          "since": "R2023a+",
+          "intent": "This block models a battery cooling plate with edge cooling. You can attach a battery (created using Simscape battery pack builder) on the two sides of the plate. You can cool any of the four edges of the cooling plate. The fluid_in and fluid_out ports are thermal fluid ports. The output ports are the plate temperature, Tp, the fluid pressure drop, dP, and the fluid temperature change, dT."
+        },
+        {
+          "block": "Parallel Channels",
+          "ref": "batt_lib/Thermal/Parallel Channels",
+          "since": "R2023a+",
+          "intent": "This block models a battery cooling plate with multiple channels and a pair of distributor channels for inlet and outlet flow. You can attach a battery (created using Simscape battery pack builder) on two sides of the plate. The fluid_in and fluid_out ports are thermal fluid ports. The output ports are the plate temperature, Tp, the fluid pressure drop, dP, and the fluid temperature change, dT."
+        },
+        {
+          "block": "Thermal ROM",
+          "ref": "batt_lib/Thermal/Thermal ROM",
+          "since": "R2026b+",
+          "intent": "This block implements a reduced-order thermal model for battery systems using a state-space representation. The model captures the thermal dynamics of a battery cell and its interaction with external cooling or heating systems. These state-space equations describe the cell thermal dynamics: E·ẋ(t) = A·x(t) + B·u(t) y(t) = C·x(t) + D·u(t) where: x(t) - Thermal state vector (reduced-order temperature states) u(t) - Input vector [cell heat generation; external heat flows] y(t) - Output vector [cell temperature; probe temperatures; external interface temperatures] E - Thermal mass matrix (thermal capacitance) A - Thermal stiffness matrix (thermal conductance) B - Heat flow input matrix (heat distribution) C - Temperature output matrix (temperature mapping) D - Direct feedthrough matrix (internally set to zero) The B matrix is constructed from one or more factors that represent different thermal dynamics: CellHeatFlowInputMatrix - Volume-specific heat generation from the battery cell InterfaceHeatFlowInputMatrix - Heat exchange at thermal boundary conditions The C matrix contains the mapping between the thermal state vector and the output vector, allowing for temperature reporting at different specific locations: CellTemperatureOutputMatrix - Volumetric average temperature of battery cell ProbeTemperatureOutputMatrix - Temperature at specified monitoring points InterfaceTemperatureOutputMatrix - Interface temperatures for thermal boundary conditions Ports: Cell - Thermal connection for cell heat generation Interface - External thermal connections for cooling/heating"
+        },
+        {
+          "block": "U-shaped Channels",
+          "ref": "batt_lib/Thermal/U-shaped Channels",
+          "since": "R2023a+",
+          "intent": "This block models a battery cooling plate with flat channels. You can attach a battery (created using Simscape battery pack builder) on two sides of the plate. The fluid_in and fluid_out ports are thermal fluid ports. The output ports are the plate temperature, Tp, the fluid pressure drop, dP, and the fluid temperature change, dT."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:14",
-  "generatedAtDatenum": 740309.99530903937
+  "generatedAt": "2026-12-01T10:33:21",
+  "generatedAtDatenum": 740317.43983756984
 }

@@ -1,145 +1,6 @@
 {
   "libraryName": "Network Couplers",
-  "generatedAt": "2026-08-19T14:31:02",
   "blockCount": 15,
-  "blocks": [
-    {
-      "name": "Prediction (discrete->continuous)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Prediction (discrete->continuous)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Prediction (discrete->continuous)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Prediction (slow->fast)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Prediction (slow->fast)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Prediction (slow->fast)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Smoothing (continuous->discrete)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Smoothing (continuous->discrete)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Smoothing (continuous->discrete)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Smoothing (fast->slow)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Smoothing (fast->slow)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Smoothing (fast->slow)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Capacitor)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Capacitor)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Capacitor)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Compressible Link)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Compressible Link)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Compressible Link)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Constant Volume Chamber (IL))",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Constant Volume Chamber (IL))",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Constant Volume Chamber (IL))",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Constant Volume Chamber (TL))",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Constant Volume Chamber (TL))",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Constant Volume Chamber (TL))",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Current-Voltage)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Current-Voltage)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Current-Voltage)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Flexible Shaft)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Flexible Shaft)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Flexible Shaft)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Inductor)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Inductor)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Inductor)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Thermal Mass)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Thermal Mass)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Thermal Mass)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Transmission Line)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Transmission Line)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Transmission Line)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Voltage-Current)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Voltage-Current)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Voltage-Current)",
-      "introducedIn": "2023a"
-    },
-    {
-      "name": "Network Coupler (Voltage-Voltage)",
-      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Voltage-Voltage)",
-      "blockType": "SubSystem",
-      "description": "",
-      "category": "",
-      "maskType": "Network Coupler (Voltage-Voltage)",
-      "introducedIn": "2023a"
-    }
-  ],
-  "annotatedAt": "2026-08-20T01:00:10",
   "releasesScanned": [
     "2023a",
     "2023b",
@@ -147,7 +8,175 @@
     "2024b",
     "2025a",
     "2025b",
-    "2026a"
+    "2026a",
+    "2026b"
   ],
-  "earliestRelease": "2023a"
+  "earliestRelease": "2023a",
+  "blocks": [
+    {
+      "name": "Prediction (discrete->continuous)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Prediction (discrete->continuous)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Prediction (discrete->continuous)",
+      "maskDescription": "Use this block prior to connecting a discrete-time network to a continuous time network. The block predicts what the input u is between sampling points by using the last calculated gradient and time elapsed since last sampling event.",
+      "pathCategory": "Network Couplers/Fundamental Components",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Prediction (slow->fast)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Prediction (slow->fast)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Prediction (slow->fast)",
+      "maskDescription": "Use this block prior to connecting a discrete-time network to another discrete-time network that has a faster sampling rate. The block predicts what the input u would have been had it been sampled at the faster sampling rate. The block does this by calculating the derivative of input u.",
+      "pathCategory": "Network Couplers/Fundamental Components",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Smoothing (continuous->discrete)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Smoothing (continuous->discrete)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Smoothing (continuous->discrete)",
+      "maskDescription": "Use this block prior to connecting a continuous-time network to a fixed-step network. The block applies a first-order transfer function to smooth high frequency dynamics that cannot be tracked by the fixed-step network. Typically the smoothing time constant should be at least a factor of 10 times larger than the fixed-step size.",
+      "pathCategory": "Network Couplers/Fundamental Components",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Smoothing (fast->slow)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Fundamental Components/Smoothing (fast->slow)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Smoothing (fast->slow)",
+      "maskDescription": "Use this block prior to connecting a discrete-time network to another discrete-time network with a slower sampling rate. The block averages input u over the specified number of samples and passes the result to output y.",
+      "pathCategory": "Network Couplers/Fundamental Components",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Capacitor)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Capacitor)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Capacitor)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Compressible Link)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Compressible Link)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Compressible Link)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Constant Volume Chamber (IL))",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Constant Volume Chamber (IL))",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Constant Volume Chamber (IL))",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Constant Volume Chamber (TL))",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Constant Volume Chamber (TL))",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Constant Volume Chamber (TL))",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Current-Voltage)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Current-Voltage)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Current-Voltage)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Flexible Shaft)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Flexible Shaft)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Flexible Shaft)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Inductor)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Inductor)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Inductor)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Thermal Mass)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Thermal Mass)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Thermal Mass)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Transmission Line)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Transmission Line)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Transmission Line)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Network Coupler (Voltage-Current)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Voltage-Current)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Voltage-Current)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Network Coupler (Voltage-Voltage)",
+      "referenceBlock": "SimscapeNetworkCouplersLib/Network Coupler (Voltage-Voltage)",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "network-couplers",
+      "maskType": "Network Coupler (Voltage-Voltage)",
+      "maskDescription": "",
+      "pathCategory": "Network Couplers",
+      "introducedIn": "2023a"
+    }
+  ]
 }
