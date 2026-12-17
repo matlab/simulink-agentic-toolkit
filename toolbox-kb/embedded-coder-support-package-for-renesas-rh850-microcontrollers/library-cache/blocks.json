@@ -1,7 +1,7 @@
 {
   "libraryName": "Embedded Coder Support Package for Renesas RH850 Microcontrollers",
   "generatedAt": "2026-09-28T19:16:57",
-  "blockCount": 9,
+  "blockCount": 11,
   "blocks": [
     {
       "name": "MCAL ADC",
@@ -110,6 +110,30 @@
       "pathCategory": "Renesas RH850 U2A Based",
       "metadataQuality": "high",
       "introducedIn": "2026a"
+    },
+    {
+      "name": "MCAL SPI",
+      "referenceBlock": "rh850mcallib/MCAL SPI",
+      "blockType": "mcal.blocks.mcalSPI",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Microcontroller Abstraction Layer (MCAL) Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Hardware Interrupt",
+      "referenceBlock": "rh850u2bxblockslib/Hardware Interrupt",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "HardwareInterrupt",
+      "maskDescription": "Trigger the downstream function-call subsystem from an interrupt service routine.\n\nSelect the interrupt service routine with the 'Interrupt group' and the 'Interrupt name' parameters.\nUse the 'Simulink task priority' parameter to set the priority of the downstream function-call subsystem.\nEnable 'Run interrupt service routine as atomic unit' to block all other interrupts while executing the selected interrupt service routine.",
+      "pathCategory": "Renesas RH850 U2B Based",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

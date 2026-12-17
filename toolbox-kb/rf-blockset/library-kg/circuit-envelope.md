@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Circuit envelope
-description: "Multi-carrier circuit-envelope RF elements, sources, and utilities (51 blocks)"
+description: "Multi-carrier circuit-envelope RF elements, sources, and utilities (52 blocks)"
 tags: [toolbox-kb, rf-blockset, circuit envelope]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: RF Blockset
 kb_folder: rf-blockset
 category: circuit-envelope
-block_count: 51
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
+block_count: 52
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T12:55:49Z" }
 ---
 
 # Circuit envelope
@@ -72,3 +72,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
 | Configuration | simrfV2util1/Configuration | R2023a+ | Define RF Blockset Circuit Envelope system simulation settings. |
 | Inport | simrfV2util1/Inport | R2023a+ | Convert Simulink signal to RF Blockset Circuit Envelope voltage or current. |
 | Outport | simrfV2util1/Outport | R2023a+ | Convert RF Blockset Circuit Envelope voltage or current to Simulink signal. |
+| RF PCB | simrfV2pcbelements/RF PCB | R2025a+ | Model an RF PCB component in an RF Blockset circuit-envelope network. |

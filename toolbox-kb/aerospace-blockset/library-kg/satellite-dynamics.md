@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Satellite dynamics
-description: "Orbit propagation, spacecraft attitude, and CubeSat vehicles (13 blocks)"
+description: "Orbit propagation, spacecraft attitude, and CubeSat vehicles (14 blocks)"
 tags: [toolbox-kb, aerospace-blockset, orbit, satellite, spacecraft, CubeSat, attitude]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Aerospace Blockset
 kb_folder: aerospace-blockset
 category: satellite-dynamics
-block_count: 13
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:13Z" }
+block_count: 14
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:32:52Z" }
 ---
 
 # Satellite dynamics
@@ -34,3 +34,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:13Z" }
 | Orbit Propagator Kepler (unperturbed) | aerolibsatdyn/Orbit Propagator Kepler (unperturbed) | R2023a+ | Propagate a Keplerian orbit analytically without perturbations — use for quick orbit prediction when perturbations are negligible |
 | Orbit Propagator Numerical (high precision) | aerolibsatdyn/Orbit Propagator Numerical (high precision) | R2023a+ | Propagate orbit numerically with drag, solar radiation pressure, third-body, and gravity perturbations — use for mission-fidelity orbit analysis |
 | Spacecraft Dynamics | aerolibsatdyn/Spacecraft Dynamics | R2023a+ | Integrate combined translational and rotational spacecraft equations of motion — a single block for complete 6DOF spacecraft simulation |
+| Central Body Coordinate Transform | aerolibsatdyn/Central Body Coordinate Transform | R2026b+ | Transform coordinates between the ICRF inertial frame and a central body's fixed frame — use for spacecraft position and attitude frame conversions |

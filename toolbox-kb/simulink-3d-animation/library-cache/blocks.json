@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink 3D Animation",
   "generatedAt": "2026-08-19T14:31:11",
-  "blockCount": 20,
+  "blockCount": 45,
   "blocks": [
     {
       "name": "Simulation 3D Actor",
@@ -182,6 +182,231 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2025a"
+    },
+    {
+      "name": "Environment",
+      "referenceBlock": "sl3dlib/Simulation 3D/Environment",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2024a"
+    },
+    {
+      "name": "MATLAB to VR Coordinates",
+      "referenceBlock": "vrlib/Utilities/MATLAB to\nVR Coordinates",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "MATLAB to VR Coordinates",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Normalize Vector",
+      "referenceBlock": "vrlib/Utilities/Normalize Vector",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Normalize Vector",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotation Between 2 Vectors",
+      "referenceBlock": "vrlib/Utilities/Rotation Between\n2 Vectors",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Rotation Between 2 Vectors",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotation Matrix to VR Rotation",
+      "referenceBlock": "vrlib/Utilities/Rotation Matrix\nto VR Rotation",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Rotation Matrix to VR Rotation",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Viewpoint Direction to VR Orientation",
+      "referenceBlock": "vrlib/Utilities/Viewpoint Direction\nto VR Orientation",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Viewpoint Direction to VR Orientation",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Placeholder",
+      "referenceBlock": "vrlib/VR Placeholder",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VR Placeholder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR RigidBodyTree",
+      "referenceBlock": "vrlib/VR RigidBodyTree",
+      "blockType": "M-S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "VR RigidBodyTree",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Rotation to Rotation Matrix",
+      "referenceBlock": "vrlib/Utilities/VR Rotation to\nRotation Matrix",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VR Rotation to Rotation Matrix",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Signal Expander",
+      "referenceBlock": "vrlib/VR Signal Expander",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VR Signal Expander",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Sink",
+      "referenceBlock": "vrlib/VR Sink",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Virtual Reality Sink",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Source",
+      "referenceBlock": "vrlib/VR Source",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Virtual Reality Source",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Text Output",
+      "referenceBlock": "vrlib/VR Text Output",
+      "blockType": "M-S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "VR Text Output",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR to MATLAB Coordinates",
+      "referenceBlock": "vrlib/Utilities/VR to MATLAB\nCoordinates",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VR to MATLAB Coordinates",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR To Video",
+      "referenceBlock": "vrlib/VR To Video",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Virtual Reality Sink",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VR Tracer",
+      "referenceBlock": "vrlib/VR Tracer",
+      "blockType": "M-S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "VR Tracer",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Cross Product",
+      "referenceBlock": "vrlib/Utilities/Cross Product",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Cross Product",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Dolly",
+      "referenceBlock": "sim3dautolib/Simulation 3D Dolly",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Dolly",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Motorcycle",
+      "referenceBlock": "sim3dautolib/Simulation 3D Motorcycle",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Motorcycle",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Probabilistic Radar",
+      "referenceBlock": "sim3dprobsensorlib/Simulation 3D Probabilistic Radar",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Probabilistic Radar",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Terrain Sensor",
+      "referenceBlock": "sim3dgroundtruthsensorlib/Simulation 3D Terrain Sensor",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Terrain Sensor",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Tractor",
+      "referenceBlock": "sim3dautolib/Simulation 3D Tractor",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Tractor",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Trailer",
+      "referenceBlock": "sim3dautolib/Simulation 3D Trailer",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Trailer",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Simulation 3D Vehicle",
+      "referenceBlock": "sim3dautolib/Simulation 3D Vehicle",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Vehicle",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Vehicle Terrain Sensor",
+      "referenceBlock": "sim3dlib/Vehicle Terrain Sensor",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle Terrain Sensor",
+      "introducedIn": "2023a"
     }
   ],
   "annotatedAt": "2026-08-24T14:21:53",

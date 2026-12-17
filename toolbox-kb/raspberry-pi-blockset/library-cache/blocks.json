@@ -1,7 +1,7 @@
 {
   "libraryName": "Raspberry Pi Blockset",
   "generatedAt": "2026-08-19T14:31:06",
-  "blockCount": 8,
+  "blockCount": 82,
   "blocks": [
     {
       "name": "Audio and Video",
@@ -74,6 +74,672 @@
       "category": "",
       "maskType": "Raspberry_Pi_IOT_lib",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "8x8 RGB LED Matrix",
+      "referenceBlock": "sensehatlib/8x8 RGB LED Matrix\n",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "8x8 RGB LED Matrix",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ADS1x15",
+      "referenceBlock": "raspberrypiBasiclib/ADS1x15",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.ADS1x15",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "BME280 Pressure Sensor",
+      "referenceBlock": "raspberrypienvironmentalsensorslib/BME280 Pressure Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.BME280Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "BMM150 Magnetometer",
+      "referenceBlock": "raspberrypiIMUsensorslib/BMM150 Magnetometer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.BMM150Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "BMP280 Pressure Sensor",
+      "referenceBlock": "raspberrypienvironmentalsensorslib/BMP280 Pressure Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.BMP280Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "eSpeak Text to Speech",
+      "referenceBlock": "raspberrypiAVlib/eSpeak Text to Speech",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "eSpeak Text to Speech",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Joystick",
+      "referenceBlock": "sensehatlib/Joystick",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Sense HAT Joystick",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LPS25H Pressure Sensor",
+      "referenceBlock": "sensehatlib/LPS25H Pressure Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "raspi.internal.lps25hBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM9DS1 IMU Sensor",
+      "referenceBlock": "sensehatlib/LSM9DS1 IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LSM9DS1 9-DoF IMU Sensor",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "NNG Receive",
+      "referenceBlock": "raspberrypiCommlib/NNG Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.NanoMsgReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "NNG Send",
+      "referenceBlock": "raspberrypiCommlib/NNG Send",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.NanoMsgSend",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Pan Tilt Hat",
+      "referenceBlock": "raspberrypiBasiclib/Pan Tilt Hat",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.PanTiltHat",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Raspberry Pi Camera Video Capture",
+      "referenceBlock": "raspberrypiAVlib/Raspberry Pi Camera Video Capture",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.LibcameraVideoCapture",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "RTSP Video Stream Receive",
+      "referenceBlock": "raspberrypiAVlib/RTSP Video Stream Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RTSPVideoStreamReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "RTSP Video Stream Transmit",
+      "referenceBlock": "raspberrypiAVlib/RTSP Video Stream Transmit",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.NetworkVideoStreamTransmit",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Serial Read",
+      "referenceBlock": "raspberrypiCommlib/Serial Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Serial Read",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Serial Write",
+      "referenceBlock": "raspberrypiCommlib/Serial Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Serial Write",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "SSD1306 OLED Display",
+      "referenceBlock": "raspberrypiBasiclib/SSD1306 OLED Display",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.SSD13xxDisplay",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Standard Servo Write",
+      "referenceBlock": "raspberrypiBasiclib/Standard Servo Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Servo",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "TMP102 Temperature Sensor",
+      "referenceBlock": "raspberrypienvironmentalsensorslib/TMP102 Temperature Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.TMP102Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "WebSocket Publish",
+      "referenceBlock": "raspberrypiNetworklib/WebSocket Publish",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiwebPublish",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "WebSocket Subscribe",
+      "referenceBlock": "raspberrypiNetworklib/WebSocket Subscribe",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiwebSubscribe",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ADXL34x Accelerometer",
+      "referenceBlock": "raspberrypiIMUsensorslib/ADXL34x Accelerometer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.ADXL34xBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ALSA Audio Capture",
+      "referenceBlock": "raspberrypiAVlib/ALSA Audio Capture",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiALSAAudioCapture",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ALSA Audio Playback",
+      "referenceBlock": "raspberrypiAVlib/ALSA Audio Playback",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiALSAAudioPlayback",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Audio File Read",
+      "referenceBlock": "raspberrypiAVlib/Audio File Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiAudioFileRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "BMI160 IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/BMI160 IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.BMI160Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "CAN FD Receive",
+      "referenceBlock": "raspberrypiCommlib/CAN FD Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.CANFDReceive",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "CAN FD Transmit",
+      "referenceBlock": "raspberrypiCommlib/CAN FD Transmit",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.CANFDTransmit",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "CAN Receive",
+      "referenceBlock": "raspberrypiCommlib/CAN Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.CANReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "CAN Transmit",
+      "referenceBlock": "raspberrypiCommlib/CAN Transmit",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.CANTransmit",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "CCS811 Air Quality Sensor",
+      "referenceBlock": "raspberrypienvironmentalsensorslib/CCS811 Air Quality Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.CCS811Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Encoder",
+      "referenceBlock": "raspberrypiBasiclib/Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RotaryEncoder",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "External Interrupt",
+      "referenceBlock": "raspberrypiBasiclib/External Interrupt",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Raspberry Pi Interrupt block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "GPIO Read",
+      "referenceBlock": "raspberrypiBasiclib/GPIO Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiGPIORead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "GPIO Write",
+      "referenceBlock": "raspberrypiBasiclib/GPIO Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiGPIOWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "HTS221 Humidity Sensor",
+      "referenceBlock": "sensehatlib/HTS221 Humidity Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "raspi.internal.hts221Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "HTTP Client",
+      "referenceBlock": "raspberrypiNetworklib/HTTP Client",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.HTTPClient",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "I2C Controller Read",
+      "referenceBlock": "raspberrypiCommlib/I2C Controller Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.I2CMasterRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "I2C Controller Write",
+      "referenceBlock": "raspberrypiCommlib/I2C Controller Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.I2CMasterWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ICM20948 IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/ICM20948 IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.ICM20948Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LED",
+      "referenceBlock": "raspberrypiBasiclib/LED",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.LEDBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LPS22HB Pressure Sensor",
+      "referenceBlock": "raspberrypienvironmentalsensorslib/LPS22HB Pressure Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LPS22HBBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM303C IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM303C IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM303CBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DS3 IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DS3 IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DS3Block",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DS3H IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DS3H IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DS3HBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DSL IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DSL IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DSLBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DSM IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DSM IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DSMBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DSO IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DSO IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DSOBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LSM6DSR IMU Sensor",
+      "referenceBlock": "raspberrypiIMUsensorslib/LSM6DSR IMU Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.LSM6DSRBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "MQTT Publish",
+      "referenceBlock": "raspberrypiIOTlib/MQTT Publish",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiMQTTPublish",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "MQTT Subscribe",
+      "referenceBlock": "raspberrypiIOTlib/MQTT Subscribe",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiMQTTSubscribe",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Modbus TCP/IP Client Read",
+      "referenceBlock": "raspberrypiNetworklib/Modbus TCP//IP Client Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiModbusTCPMasterRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Modbus TCP/IP Client Write",
+      "referenceBlock": "raspberrypiNetworklib/Modbus TCP//IP Client Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiModbusTCPMasterWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Modbus TCP/IP Server Read",
+      "referenceBlock": "raspberrypiNetworklib/Modbus TCP//IP Server Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiModbusTCPServerRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Modbus TCP/IP Server Write",
+      "referenceBlock": "raspberrypiNetworklib/Modbus TCP//IP Server Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiModbusTCPServerWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "PWM",
+      "referenceBlock": "raspberrypiBasiclib/PWM",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "raspi.internal.PWMBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Protocol Decoder",
+      "referenceBlock": "raspberrypiutilitieslib/Protocol Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "matlabshared.embedded_utilities.blocks.ProtocolDecoderBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Protocol Encoder",
+      "referenceBlock": "raspberrypiutilitieslib/Protocol Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "matlabshared.embedded_utilities.blocks.ProtocolEncoderBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "SDL Video Display",
+      "referenceBlock": "raspberrypiAVlib/SDL Video Display",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "SDL Video Display",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "SPI Controller Transfer",
+      "referenceBlock": "raspberrypiCommlib/SPI Controller Transfer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.SPIMasterTransfer",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "SPI Register Read",
+      "referenceBlock": "raspberrypiCommlib/SPI Register Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.SPIRegisterRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "SPI Register Write",
+      "referenceBlock": "raspberrypiCommlib/SPI Register Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.SPIRegisterWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "TCP/IP Receive",
+      "referenceBlock": "raspberrypiNetworklib/TCP//IP Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiTCPReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "TCP/IP Send",
+      "referenceBlock": "raspberrypiNetworklib/TCP//IP Send",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiTCPSend",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "TalkBack Read",
+      "referenceBlock": "raspberrypiIOTlib/TalkBack Read",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "TalkBack Read",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "TalkBack Write",
+      "referenceBlock": "raspberrypiIOTlib/TalkBack Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "TalkBack Write",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Read",
+      "referenceBlock": "raspberrypiIOTlib/ThingSpeak Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.RaspiThingSpeakRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Write",
+      "referenceBlock": "raspberrypiIOTlib/ThingSpeak Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "rpiutils.linux.blocks.ThingSpeakWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "UDP Receive",
+      "referenceBlock": "raspberrypiNetworklib/UDP Receive",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "UDP Receive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "UDP Send",
+      "referenceBlock": "raspberrypiNetworklib/UDP Send",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "UDP Send",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Ultrasonic Sensor",
+      "referenceBlock": "raspberrypisensorlib/Ultrasonic Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.UltrasonicBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "V4L2 Video Capture",
+      "referenceBlock": "raspberrypiAVlib/V4L2 Video Capture",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "codertarget.raspi.internal.Raspiv4l2Capture",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "VL53L0X Time Of Flight Sensor",
+      "referenceBlock": "raspberrypisensorlib/VL53L0X Time Of Flight Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "sensors.raspberrypi.VL53L0XBlock",
+      "introducedIn": "2026a"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

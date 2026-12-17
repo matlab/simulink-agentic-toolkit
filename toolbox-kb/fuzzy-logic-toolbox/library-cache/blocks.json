@@ -1,7 +1,7 @@
 {
   "libraryName": "Fuzzy Logic Toolbox",
   "generatedAt": "2026-08-19T14:30:59",
-  "blockCount": 5,
+  "blockCount": 20,
   "blocks": [
     {
       "name": "FIS Tree",
@@ -46,6 +46,141 @@
       "description": "",
       "category": "",
       "maskType": "MF Library",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Diff. Sigmoidal MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Diff. Sigmoidal MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "\"Difference of two sigmoids\" membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Gaussian MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Gaussian MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Gaussian membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Gaussian2 MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Gaussian2 MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "\"Combination of two Gaussians\" membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Generalized Bell MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Generalized Bell MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Generalized bell membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Linear S-shaped MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Linear S-shaped MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Linear S-shaped membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Linear Z-shaped MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Linear Z-shaped MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Linear Z-shaped membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Pi-shaped MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Pi-shaped MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Pi-shaped membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Probabilistic OR",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Probabilistic OR",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Probabilistic OR method",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Probabilistic Rule Agg",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Probabilistic Rule Agg",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Probabilistic rule aggregation method",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Prod. Sigmoidal MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Prod. Sigmoidal MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "\"Product of two sigmoids\" membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "S-shaped MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/S-shaped MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "S-shaped membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sigmoidal MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Sigmoidal MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Sigmoidal membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Trapezoidal MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Trapezoidal MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Trapezoidal membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Triangular MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Triangular MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Triangular membership function",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Z-shaped MF",
+      "referenceBlock": "fuzblock/Membership \nFunctions/Z-shaped MF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Z-shaped membership function",
       "introducedIn": "2023a"
     }
   ],

@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Modulation
-description: Analog and digital baseband modulators/demodulators (48 blocks)
+description: Analog and digital baseband modulators/demodulators (54 blocks)
 tags: [toolbox-kb, communications-toolbox, modulation, fm, apsk, ofdm, qam, psk, dbpsk]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Communications Toolbox
 kb_folder: communications-toolbox
 category: modulation
-block_count: 48
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 54
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T13:24:00Z" }
 ---
 
 # Modulation
@@ -69,3 +69,9 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | Rectangular QAM TCM Decoder | commdigbbndtcm2/Rectangular QAM TCM Decoder | R2023a+ | Use the Viterbi algorithm to decode trellis-coded modulation data, modulated using the quadrature amplitude modulation method. The Trellis structure parameter must be a valid MATLAB trellis structure. To check if a structure is a valid trellis structure, use the istrellis function in MATLAB. |
 | M-PSK TCM Encoder | commdigbbndtcm2/M-PSK TCM Encoder | R2023a+ | Convolutionally encode binary data and modulate using the phase shift keying method. The Trellis structure parameter must be a valid MATLAB trellis structure. To check if a structure is a valid trellis structure, use the istrellis function in MATLAB. |
 | Rectangular QAM TCM Encoder | commdigbbndtcm2/Rectangular QAM TCM Encoder | R2023a+ | Convolutionally encode binary data and modulate using the quadrature amplitude modulation method. The Trellis structure parameter must be a valid MATLAB trellis structure. To check if a structure is a valid trellis structure, use the istrellis function in MATLAB. |
+| General QAM Demodulator Baseband | commdigbbndam3/General QAM Demodulator Baseband | R2023a+ | Demodulate the input signal using the quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. When you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation. When you set the 'Output type' parameter to 'Bit', the size of signal constellation must be an integer power of two and the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio Decision types are of the same data type as the input values. |
+| General QAM Modulator Baseband | commdigbbndam3/General QAM Modulator Baseband | R2023a+ | Modulate the input signal using the quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. |
+| M-PAM Demodulator Baseband | commdigbbndam3/M-PAM Demodulator Baseband | R2023a+ | Demodulate the input signal using the pulse amplitude modulation method. This block accepts a scalar or column vector input signal. The output signal can be either bits or integers. When you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol. |
+| M-PAM Modulator Baseband | commdigbbndam3/M-PAM Modulator Baseband | R2023a+ | Modulate the input signal using the pulse amplitude modulation method. This block accepts a scalar or column vector input signal. The input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol. |
+| Rectangular QAM Demodulator Baseband | commdigbbndam3/Rectangular QAM Demodulator Baseband | R2023a+ | Demodulate the input signal using the rectangular quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. When you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation. When you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio decision types are of the same data type as the input values. |
+| Rectangular QAM Modulator Baseband | commdigbbndam3/Rectangular QAM Modulator Baseband | R2023a+ | Modulate the input signal using the rectangular quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. The input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol. |

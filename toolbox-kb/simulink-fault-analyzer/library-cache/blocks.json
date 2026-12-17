@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink Fault Analyzer",
   "generatedAt": "2026-09-27T06:33:31",
-  "blockCount": 5,
+  "blockCount": 6,
   "blocks": [
     {
       "name": "Fault Data Inport",
@@ -47,6 +47,15 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Fault Subsystem",
+      "referenceBlock": "mwfaultblocklib/Fault Subsystem",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023b"
     }
   ]
 }

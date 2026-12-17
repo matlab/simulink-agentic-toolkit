@@ -1,7 +1,7 @@
 {
   "libraryName": "Phased Array System Toolbox",
   "generatedAt": "2026-08-19T14:31:03",
-  "blockCount": 81,
+  "blockCount": 82,
   "blocks": [
     {
       "name": "Frost Beamformer",
@@ -731,6 +731,15 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Covariance Estimator",
+      "referenceBlock": "phaseddetectlib/Covariance Estimator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-24T14:21:53",

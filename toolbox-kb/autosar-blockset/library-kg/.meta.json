@@ -147,10 +147,10 @@
       "library": "AUTOSAR Blockset",
       "kbFolder": "autosar-blockset",
       "category": "interpolation",
-      "hash": "0017893470730c72f49083c397e5990504ed7f932b110e230d1f1a34b148faae",
+      "hash": "4e1cb3c47772ad188c4f24fd2795dd3be8336cecbf54d554839e76ffc474bb36",
       "fm": {
         "title": "Interpolation",
-        "description": "AUTOSAR fixed-point interpolation and lookup routines for calibration data (6 blocks)",
+        "description": "AUTOSAR fixed-point interpolation and lookup routines for calibration data (7 blocks)",
         "tags": [
           "toolbox-kb",
           "autosar-blockset",
@@ -160,7 +160,7 @@
           "map",
           "prelookup"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
@@ -198,6 +198,12 @@
           "ref": "autosarlibiflifx/Single Point Interpolation",
           "since": "R2023a+",
           "intent": "Interpolate a single output value from a calibration axis without prelookup — use for simple 1-D calibration tables where AUTOSAR fixed-point compliance is required"
+        },
+        {
+          "block": "Cuboid Using Prelookup",
+          "ref": "autosarlibiflifx/Cuboid Using Prelookup",
+          "since": "R2026b+",
+          "intent": "Interpolate a 3-D (three-dimensional) table using pre-calculated indices and fraction values obtained from Prelookup blocks for each corresponding dimension. When you select the AUTOSAR 4.x Code Replacement Library (CRL) for the model, the generated code for this block is replaced by the AUTOSAR library routine indicated by block property \"Targeted Routine\"."
         }
       ],
       "conflict": []
@@ -308,6 +314,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:13",
-  "generatedAtDatenum": 740309.99528994213
+  "generatedAt": "2026-12-14T01:03:01",
+  "generatedAtDatenum": 740330.04376488423
 }

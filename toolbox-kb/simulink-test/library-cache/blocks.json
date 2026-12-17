@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink Test",
   "generatedAt": "2026-09-27T06:33:30",
-  "blockCount": 11,
+  "blockCount": 13,
   "blocks": [
     {
       "name": "Observer",
@@ -97,6 +97,24 @@
       "name": " Terminator ",
       "referenceBlock": "sltestlib/Test Sequence/ Terminator ",
       "blockType": "Terminator",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Test Assessment",
+      "referenceBlock": "sltestlib/Test Assessment",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Test Sequence",
+      "referenceBlock": "sltestlib/Test Sequence",
+      "blockType": "SubSystem",
       "description": "",
       "category": "",
       "maskType": "",

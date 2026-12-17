@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink Control Design",
   "generatedAt": "2026-08-19T14:31:13",
-  "blockCount": 39,
+  "blockCount": 40,
   "blocks": [
     {
       "name": "Active Disturbance Rejection Control",
@@ -353,6 +353,15 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Control Lyapunov Function",
+      "referenceBlock": "slctrl_constraint/Control Lyapunov Function",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Control Lyapunov Function",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-24T14:21:54",

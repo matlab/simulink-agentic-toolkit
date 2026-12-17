@@ -55,10 +55,10 @@
       "library": "Offroad Autonomy Library",
       "kbFolder": "offroad-autonomy-library",
       "category": "simulation-3d",
-      "hash": "04efba50470b3a46872958cc1864f3933c04bf01192a593a7dc1661a7c0468bb",
+      "hash": "63022e4c98879fe2f3ed321ebfb973537b8909c6085f2762e4bdd11cb207ed1b",
       "fm": {
         "title": "Simulation 3d",
-        "description": "3D visualization and virtual sensor simulation for offroad scenarios (5 blocks)",
+        "description": "3D visualization and virtual sensor simulation for offroad scenarios (9 blocks)",
         "tags": [
           "toolbox-kb",
           "offroad-autonomy-library",
@@ -100,11 +100,78 @@
           "ref": "offroadsim3dlib/Simulation 3D Scene Configuration",
           "since": "R2024b+",
           "intent": "Configure the 3D simulation environment and scene — use for selecting terrain, weather, and lighting conditions for offroad simulation"
+        },
+        {
+          "block": "Simulation 3D Four-Wheel Ground Following",
+          "ref": "offgroundfollowlib/Simulation 3D Four-Wheel Ground Following",
+          "since": "R2026b+",
+          "intent": "Compute an actor's 3-D pose so it follows the ground in the 3-D environment — use for terrain-following 3-D simulation actors"
+        },
+        {
+          "block": "Simulation 3D Agricultural Tractor",
+          "ref": "offroadsim3dlib/Simulation 3D Agricultural Tractor",
+          "since": "R2026b+",
+          "intent": "Place an agricultural tractor with ground following in the 3-D simulation environment — use for visualizing farm vehicle scenarios"
+        },
+        {
+          "block": "Simulation 3D Haul Truck",
+          "ref": "offroadsim3dlib/Simulation 3D Haul Truck",
+          "since": "R2026b+",
+          "intent": "Simulate a haul truck in the 3-D visualization environment from X, Y, and yaw inputs — use for mining or construction vehicle scenarios"
+        },
+        {
+          "block": "Simulation 3D Offroad Vehicle",
+          "ref": "offroadsim3dlib/Simulation 3D Offroad Vehicle",
+          "since": "R2026b+",
+          "intent": "Simulate an off-road vehicle in the 3-D environment from a rigid body tree model — use for visualizing custom off-road vehicles"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "vehicle-utilities",
+      "kind": "toolbox",
+      "library": "Offroad Autonomy Library",
+      "kbFolder": "offroad-autonomy-library",
+      "category": "vehicle-utilities",
+      "hash": "727b36726089cc2bfee0d88e41a32da4124bcb5dadcec07c2a3894f780ab07bd",
+      "fm": {
+        "title": "Vehicle utilities",
+        "description": "Vehicle dynamics utilities for offroad models (3 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "offroad-autonomy-library",
+          "chassis",
+          "wheel",
+          "ground",
+          "terrain",
+          "vehicle"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Four-Wheel Ground Following",
+          "ref": "offgroundfollowlib/Four-Wheel Ground Following",
+          "since": "R2026b+",
+          "intent": "Compute a four-wheel chassis 3-D pose that follows the ground — use for keeping off-road vehicles on uneven terrain"
+        },
+        {
+          "block": "Chassis To Tree-Frame Motion",
+          "ref": "offroadvehutillib/Chassis To Tree-Frame Motion",
+          "since": "R2026b+",
+          "intent": "Transform chassis-frame velocity into rigid body tree frame motion — use for driving a rigid body tree vehicle model from chassis motion"
+        },
+        {
+          "block": "Vehicle Wheel Joint Configuration",
+          "ref": "offroadvehutillib/Vehicle Wheel Joint Configuration",
+          "since": "R2026b+",
+          "intent": "Compute wheel joint configuration for a front-steered vehicle assuming pure rolling — use for wheel spin and steering visualization"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:25",
-  "generatedAtDatenum": 740309.99542902783
+  "generatedAt": "2026-12-14T01:19:45",
+  "generatedAtDatenum": 740330.0553853357
 }

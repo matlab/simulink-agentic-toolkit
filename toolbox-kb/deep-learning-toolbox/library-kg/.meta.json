@@ -449,10 +449,10 @@
       "library": "Deep Learning Toolbox",
       "kbFolder": "deep-learning-toolbox",
       "category": "convolution-layers",
-      "hash": "518db7398d42eecc7db877aeb39ee09d7bd0d1c6e7b8803a296309f04c2dc1eb",
+      "hash": "78d4ae6194822d75834ac8f767f8b43d6ac045e08b08b5628c5a3b637339bb9c",
       "fm": {
         "title": "Convolution layers",
-        "description": "Convolutional and fully connected layers for feature extraction (4 blocks)",
+        "description": "Convolutional and fully connected layers for feature extraction (5 blocks)",
         "tags": [
           "toolbox-kb",
           "deep-learning-toolbox",
@@ -488,6 +488,12 @@
           "ref": "dlconvfclib/Fully Connected Layer",
           "since": "R2024b+",
           "intent": "Apply a learned linear transformation (matrix multiply plus bias) — use as a dense layer for classification heads or regression outputs after feature extraction"
+        },
+        {
+          "block": "Grouped Convolution 2D Layer",
+          "ref": "dlconvfclib/Grouped Convolution 2D Layer",
+          "since": "R2026b+",
+          "intent": "Apply a 2-D grouped convolution layer — use for channel-wise or depthwise convolution in deep learning networks simulated in Simulink"
         }
       ],
       "conflict": []
@@ -596,10 +602,10 @@
       "library": "Deep Learning Toolbox",
       "kbFolder": "deep-learning-toolbox",
       "category": "input-normalization",
-      "hash": "f54d5d230ad821ef96515a2a0f72a9eb3335f96229f44847dac6c194f0f5f7bf",
+      "hash": "eaed0b1e8c167fbec2aedc6e628474f459073bd6d8eda1726e02998b8f4b1378",
       "fm": {
         "title": "Input normalization",
-        "description": "Input data normalization and inverse denormalization for inference (14 blocks)",
+        "description": "Input data normalization and inverse denormalization for inference (16 blocks)",
         "tags": [
           "toolbox-kb",
           "deep-learning-toolbox",
@@ -695,6 +701,18 @@
           "ref": "dlinputlayernormlib/Zscore 3D",
           "since": "R2024b+",
           "intent": "Apply z-score normalization to 3-D input data using training statistics — use to standardize volumetric data before network inference"
+        },
+        {
+          "block": "Inverse Rescale-Symmetric",
+          "ref": "dlinputlayernormlib/Inverse Rescale-Symmetric",
+          "since": "R2026b+",
+          "intent": "Undo rescale-symmetric normalization — use to map network outputs normalized to [-1, 1] back to original units"
+        },
+        {
+          "block": "Inverse Rescale-Zero-One",
+          "ref": "dlinputlayernormlib/Inverse Rescale-Zero-One",
+          "since": "R2026b+",
+          "intent": "Undo rescale-zero-one normalization — use to map network outputs normalized to [0, 1] back to original units"
         }
       ],
       "conflict": []
@@ -900,10 +918,10 @@
       "library": "Deep Learning Toolbox",
       "kbFolder": "deep-learning-toolbox",
       "category": "utility-layers",
-      "hash": "7882332bfe377ffa33094d1dc5875e2488f18d580db6ad49b4e418a6a66cdb0d",
+      "hash": "6ccd33d7440e1ca3f193489df6341dedd495d50efeda3a85e1867793024dce45",
       "fm": {
         "title": "Utility layers",
-        "description": "Dropout, reshape, permute, and other structural utility layers (4 blocks)",
+        "description": "Dropout, reshape, permute, and other structural utility layers (6 blocks)",
         "tags": [
           "toolbox-kb",
           "deep-learning-toolbox",
@@ -939,11 +957,23 @@
           "ref": "dlutilitylib/Spatial Dropout Layer",
           "since": "R2026a+",
           "intent": "Drop entire feature channels rather than individual elements during training — use for spatial regularization in convolutional networks where adjacent activations are correlated"
+        },
+        {
+          "block": "Permute Layer",
+          "ref": "dlutilitylib/Permute Layer",
+          "since": "R2026b+",
+          "intent": "Reorder the dimensions of layer data — use for rearranging tensor layout between deep learning layers"
+        },
+        {
+          "block": "Reshape Layer",
+          "ref": "dlutilitylib/Reshape Layer",
+          "since": "R2026b+",
+          "intent": "Change the shape of layer data without changing its values — use for reshaping tensors between deep learning layers"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:18",
-  "generatedAtDatenum": 740309.99535436346
+  "generatedAt": "2026-12-14T01:03:02",
+  "generatedAtDatenum": 740330.04378436343
 }

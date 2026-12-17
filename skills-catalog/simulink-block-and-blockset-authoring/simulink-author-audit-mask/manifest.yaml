@@ -1,0 +1,35 @@
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: product-specific
+version: "0.1.0"
+human-description: Create, modify, audit, and debug Simulink block masks.
+matlab-release: ">=R2023a"
+toolkit: simulink-agentic-toolkit
+required-products:
+  - Simulink
+optional-products:
+  - Simulink Coder
+required-tools:
+  - evaluate_matlab_code
+  - model_overview
+  - model_read
+  - model_edit
+  - model_query_params
+  - model_scan
+required-skills: []
+reference-files:
+  - references/audit-rules.md
+  - references/constraints.md
+  - references/custom-table.md
+  - references/dialog-and-properties.md
+  - references/mask-basics.md
+  - references/mask-flavours.md
+  - references/parameter-callbacks-mask-init.md
+  - references/parameters.md
+  - references/self-modifiable-and-variants.md
+  - references/system-masks.md
+  - references/tunability-and-variant-controls.md
+helper-files:
+  - scripts/retrieveMask.m
+
+# Copyright 2026 The MathWorks, Inc.

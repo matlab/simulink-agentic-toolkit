@@ -6,7 +6,7 @@ The toolkit provides:
 
 - **MCP tools** for reading, editing, querying, testing, and checking Simulink models
 - **Agent skills** encoding Model-Based Design best practices for model building, simulation, plant specification, testing, requirements, project management, and architecture modeling
-- Support for **Claude Code, GitHub Copilot in Visual Studio Code, GitHub Copilot CLI, and OpenAI Codex**
+- Support for **Claude Code, GitHub Copilot in Visual Studio Code, GitHub Copilot CLI, OpenAI Codex, and OpenCode**
 
 > To use AI agents with MATLAB, install the [MATLAB Agentic Toolkit](https://github.com/matlab/matlab-agentic-toolkit). The Agentic Toolkit Installer can install both toolkits in one step.
 
@@ -18,7 +18,8 @@ The toolkit provides:
 │ AI Agent  │◄─MCP─►│MCP Server │◄─────►│ MATLAB / │
 │ (Claude,  │       │ (MATLAB   │       │ Simulink │
 │  Codex,   │       │ MCP)      │       └──────────┘
-│  Copilot) │       └───────────┘
+│  OpenCode,│       └───────────┘
+│  Copilot) │
 └───────────┘
       ▲
       │ reads
@@ -40,6 +41,7 @@ Your agent reads **skills** for domain knowledge, then calls **MCP tools** to in
   - [GitHub Copilot in Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview)
   - [GitHub Copilot CLI](https://github.com/features/copilot/cli)
   - [OpenAI Codex](https://openai.com/codex/)
+  - [OpenCode](https://opencode.ai/)
 
   If you use an agent that the installer does not support, follow the instructions in [Manual Coding Agent Setup](Manual-Coding-Agent-Setup.md).
 - **Simulink Test** *(optional)* — required only for the `model_test` tool
@@ -67,7 +69,7 @@ To check your installation, run this in MATLAB:
 satk_doctor
 ```
 
-`satk_doctor` checks the toolkit's MATLAB tools, the MATLAB path, and MATLAB session sharing. To check installed versions, configured agents, and the MCP server, run `agentic-toolkit-installer status` in a terminal. Confirm that your agent lists the Simulink Agentic Toolkit skills. For example, in Claude Code, use the `/skills` command.
+`satk_doctor` reports the installed toolkit version and MCP server binary, and checks the toolkit's MATLAB tools, the MATLAB path, and MATLAB session sharing. To check installed skills and configured agents, run `agentic-toolkit-installer status` in a terminal. Confirm that your agent lists the Simulink Agentic Toolkit skills. For example, in Claude Code, use the `/skills` command.
 
 Then, open a Simulink model. You can use your own model or open an example model.
 

@@ -80,10 +80,10 @@
       "library": "HDL Coder",
       "kbFolder": "hdl-coder",
       "category": "discrete",
-      "hash": "e6ad8a4719b1a815afdf329f2711e773e05c2f5e7d307d650960db5525afc548",
+      "hash": "a4f96a329f3ab1853182f24787859877c32fd8caa655e5499c965bbb95088738",
       "fm": {
         "title": "Discrete",
-        "description": "Discrete-time dynamics, delays, and filters (24 blocks)",
+        "description": "Discrete-time dynamics, delays, and filters (37 blocks)",
         "tags": [
           "toolbox-kb",
           "hdl-coder",
@@ -240,6 +240,84 @@
           "ref": "hdlsllib/Sources/Repeating\nSequence\nStair",
           "since": "R2023a+",
           "intent": "Discrete time sequence is output, then repeated."
+        },
+        {
+          "block": "AXI Manager Read",
+          "ref": "HostIOTargetLib/AXI Manager Read",
+          "since": "R2026b+",
+          "intent": "Read data from memory location on an FPGA board to Simulink. AXI manager IP core must be integrated into your FPGA design and deployed to an FPGA board. The board must be connected to this machine via the interface specified in the 'Interface' tab. The global interface parameters must be configured by clicking the 'Configure global parameters' button in the 'Interface' tab before running simulation. The block output emits a [1xN] vector with N determined by 'Output vector size' and datatype specified by 'Output data type'."
+        },
+        {
+          "block": "AXI Manager Write",
+          "ref": "HostIOTargetLib/AXI Manager Write",
+          "since": "R2026b+",
+          "intent": "Write data to memory location on an FPGA board from Simulink. AXI manager IP core must be integrated into your FPGA design and deployed to an FPGA board. The board must be connected to this machine via the interface specified in the 'Interface' tab. The global interface parameters must be configured by clicking the 'Configure global parameters' button in the 'Interface' tab before running simulation. The block input accepts [Nx1] or [1xN] vector."
+        },
+        {
+          "block": "AXI4 Master Sink",
+          "ref": "hwlogictestlib/AXI4 Master Sink",
+          "since": "R2026b+",
+          "intent": "Receive data for random memory access using AXI4-Master interface. The block accepts data along with a control bus and outputs a control bus."
+        },
+        {
+          "block": "AXI4 Master Source",
+          "ref": "hwlogictestlib/AXI4 Master Source",
+          "since": "R2026b+",
+          "intent": "Generate data for random memory access using AXI4-Master interface. The block accepts a control bus and outputs data along with a control bus."
+        },
+        {
+          "block": "AXI4 Random Access Memory",
+          "ref": "socmemlib/AXI4 Random Access Memory",
+          "since": "R2026b+",
+          "intent": "Model random access memory transfers as read and write bursts. Data, CtrlIn and CtrlOut ports read and write data. In the Performance Report Apps, metrics can be visualized after running a simulation."
+        },
+        {
+          "block": "AXI4 Video Frame Buffer",
+          "ref": "socmemlib/AXI4 Video Frame Buffer",
+          "since": "R2026b+",
+          "intent": "Model video frame buffer memory transfers as read and write bursts. Data, CtrlIn and CtrlOut ports read and write data. Burst length, Bandwidth, FIFO depth and other parameters can be changed in the Advanced section. In the Performance Report Apps, metrics can be visualized after running a simulation."
+        },
+        {
+          "block": "AXI4-Stream to Software",
+          "ref": "socmemlib/AXI4-Stream to Software",
+          "since": "R2026b+",
+          "intent": "Model memory transfers from AX4-stream to software as write bursts. wrData, wrCtrlIn and wrCtrlOut ports write data from stream. rdData, rdEvent and rdDone ports read data from software using Stream Read block. Burst length, Bandwidth, FIFO depth and other parameters can be changed in the Advanced section. In the Performance Report Apps, metrics can be visualized after running a simulation."
+        },
+        {
+          "block": "IP Core Register Read",
+          "ref": "socmemlib/IP Core Register Read",
+          "since": "R2026b+",
+          "intent": "Read data from a memory-mapped register of a hardware logic IP core. The block interfaces with a Register Write block and outputs the read data. Set the Output data type and Output vector size parameters to match the equivalents in the register being read."
+        },
+        {
+          "block": "Interrupt Channel",
+          "ref": "socmemlib/Interrupt Channel",
+          "since": "R2026b+",
+          "intent": "Model interrupts from FPGA to processor. Each pair of input and output ports with the same name represent an interrupt. On the FPGA side (HW) each input interfaces with a boolean signal from the FPGA, or an event from an Event Source or Memory Channel blocks. On the processor side (SW) each output connects to a Task Manager event input port. Add or remove interrupts by using the New and Delete buttons, respectively. To change the priority of interrupts, arrange their order using the Move Up and Move Down buttons. Change the Name and Trigger Type of an interrupt by editing the value in the table. Set the interrupt Trigger Type to Rising Edge if the interrupt is coming from FPGA logic. Set the interrupt Trigger Type to SoC event if the interrupt is coming from Event Source block or Memory Channel block."
+        },
+        {
+          "block": "Memory Traffic Generator",
+          "ref": "socmemlib/Memory Traffic Generator",
+          "since": "R2026b+",
+          "intent": "Generate read or write requests to memory as a dummy master. This block can be used to model the impact that another master has on your application without explicitly designing that master. The block outputs memory request signals which should be connected to the burstReq and burstDone ports of a Memory Controller block. These signal lines do not transmit data. The Burst length parameter is derived from the Burst size and Controller Data Width specified in the Hardware Implementation Pane. In generated code, this block outputs uniformly distributed traffic request signals. In simulation, when 'Allow simulation-only parameters' is selected, this block provides more control than the generated code. Set the Random time between bursts parameter to specify the min and max values between bursts."
+        },
+        {
+          "block": "Register Channel",
+          "ref": "socmemlib/Register Channel",
+          "since": "R2026b+",
+          "intent": "Model the transfer of register values between processor and FPGA. Each pair of input and output ports with the same name represent a register. On the FPGA side (HW) each port interfaces directly with the FPGA logic. On the processor side (SW) each port interfaces directly with a Register Read block if the register direction is configured to read, or with a Register Write block if the register direction is configured to write. Alternatively IO Data Source or IO Data Sink blocks can be used instead of Register Read or Register Write blocks when there is no processor in the system. Add or remove registers by using the New and Delete buttons, respectively. Arrange the order of the registers using Move Up and Move Down buttons. Change the Name, Direction, Data Type, Dimension and Initial Value of a register by editing the value in the table. Set register Direction to Read when the processor reads from the register, or to Write when the processor writes to the register. Set register Data Type and Dimension to match the values in the Register Read or Register Write blocks."
+        },
+        {
+          "block": "Software to AXI4-Stream",
+          "ref": "socmemlib/Software to AXI4-Stream",
+          "since": "R2026b+",
+          "intent": "Model memory transfers from software to AX4-stream as read bursts. wrData, wrEvent and wrDone ports write data from software using Stream Write block. rdData, rdCtrlIn and rdCtrlOut ports read data from stream. Burst length, Bandwidth, FIFO depth and other parameters can be changed in the Advanced section. In the Performance Report Apps, metrics can be visualized after running a simulation."
+        },
+        {
+          "block": "ADC Interface",
+          "ref": "peripheralslib/ADC Interface",
+          "since": "R2026b+",
+          "intent": "Simulates the analog-to-digital conversion (ADC) The block samples the analog input based on a start event or sample time and outputs a representative digital value in counts. Also, it generate events which can be used for scheduling an algorithm. Acquisition time and Conversion time parameter values sets the delays in the conversion."
         }
       ],
       "conflict": []
@@ -358,10 +436,10 @@
       "library": "HDL Coder",
       "kbFolder": "hdl-coder",
       "category": "logic-bit",
-      "hash": "779ad24a28673f6055de98820761b3f8e945195c28107e6255585dd7539a93af",
+      "hash": "58e844f1158739bce235bdb81b6a2c377c9fa45d2f95d721b15a255596149d95",
       "fm": {
         "title": "Logic bit",
-        "description": "Logical, relational, and bit-level operations (31 blocks)",
+        "description": "Logical, relational, and bit-level operations (41 blocks)",
         "tags": [
           "toolbox-kb",
           "hdl-coder",
@@ -560,6 +638,66 @@
           "ref": "hdlsllib/Sources/Counter\nLimited",
           "since": "R2023a+",
           "intent": "This block is a counter that wraps back to zero after it has output the specified upper limit. The counter is always initialized to zero. The output is normally an unsigned integer of 8, 16, or 32 bits. The smallest number of bits needed to represent the upper limit is used."
+        },
+        {
+          "block": "SoC Bus Creator",
+          "ref": "hwlogicconnlib/SoC Bus Creator",
+          "since": "R2026b+",
+          "intent": "Combine a set of signals into an AXI interface compatible bus. The block accepts control signals and outputs a bus. Set the Control protocol parameter to the desired protocol interface type."
+        },
+        {
+          "block": "SoC Bus Selector",
+          "ref": "hwlogicconnlib/SoC Bus Selector",
+          "since": "R2026b+",
+          "intent": "Convert a set of control signals from an AXI interface compatible bus. The block accepts a bus and outputs control signals. Set the Control protocol parameter to the desired protocol interface type."
+        },
+        {
+          "block": "Stream Connector",
+          "ref": "hwlogicconnlib/Stream Connector",
+          "since": "R2026b+",
+          "intent": "Connect two hardware logic IP cores using an AXI4-Stream interface. The block accepts data, valid and last signals from the upstream data interface and outputs a ready signal. The block outputs data, valid and last signals to the downstream interface and accepts a ready signal."
+        },
+        {
+          "block": "Stream FIFO",
+          "ref": "hwlogicconnlib/Stream FIFO",
+          "since": "R2026b+",
+          "intent": "Implement a first-in, first-one (FIFO) to control the backpressure between upstream and downstream hardware logic data interfaces. The block accepts data and valid signals from the upstream interface, and outputs a ready signal to that interface. The block outputs data and valid signals to the downstream data interface and accepts a ready signal from that interface. Set the Almost full threshold parameter to output a ready signal value of FALSE when FIFO capacity reaches the specified threshold."
+        },
+        {
+          "block": "Video Stream Connector",
+          "ref": "hwlogicconnlib/Video Stream Connector",
+          "since": "R2026b+",
+          "intent": "Connect two hardware logic IP cores using an AXI4-Stream video interface. The block accepts data and control signals from the upstream video interface and outputs a control signal to that interface. The block outputs data and control signals to the downstream video interface and accepts a control signal from that interface."
+        },
+        {
+          "block": "Video Stream FIFO",
+          "ref": "hwlogicconnlib/Video Stream FIFO",
+          "since": "R2026b+",
+          "intent": "Implement a first-in, first-out (FIFO) to control the backpressure between upstream and downstream hardware logic video interfaces. The block accepts pixel and control signals from the upstream interface, and outputs a ready signal to that interface. The block outputs pixel and control signals to the downstream video interface and accepts a ready signal from that interface. Set the Almost full threshold parameter to output a ready signal value of FALSE when FIFO capacity reaches the specified threshold."
+        },
+        {
+          "block": "Stream Data Sink",
+          "ref": "hwlogictestlib/Stream Data Sink",
+          "since": "R2026b+",
+          "intent": "Receive a continuous stream of data from AXI4-Stream data interface blocks. The block accepts stream data along with a control bus and outputs a control bus."
+        },
+        {
+          "block": "Stream Data Source",
+          "ref": "hwlogictestlib/Stream Data Source",
+          "since": "R2026b+",
+          "intent": "Generate a continuous stream of data for AXI4-Stream data interface blocks. The block accepts a control bus and outputs stream data along with a control bus."
+        },
+        {
+          "block": "Video Test Sink",
+          "ref": "hwlogictestlib/Video Test Sink",
+          "since": "R2026b+",
+          "intent": "Receive a continuous stream of video data from AXI4-Stream video interface blocks. The block accepts video stream data along with a control bus and outputs a control bus. A Computer Vision Toolbox license is required to use 'View Input' option."
+        },
+        {
+          "block": "Video Test Source",
+          "ref": "hwlogictestlib/Video Test Source",
+          "since": "R2026b+",
+          "intent": "Generate a continuous stream of video data for AXI4-Stream video interface blocks. The block accepts a control bus and outputs video stream data along with a control bus. A Computer Vision Toolbox license is required to use 'Video file' as 'Video Source'."
         }
       ],
       "conflict": []
@@ -643,10 +781,10 @@
       "library": "HDL Coder",
       "kbFolder": "hdl-coder",
       "category": "math",
-      "hash": "888e4b2604f7b8e153d30e234d73d059951b8693c48640baa1d538951a3cb2ac",
+      "hash": "3de9ea81c108382eeb6d1b5391ddbed252a6bfbfdb9c9e6a43f1eade5148c1d7",
       "fm": {
         "title": "Math",
-        "description": "Arithmetic, trigonometric, and matrix math operations (90 blocks)",
+        "description": "Arithmetic, trigonometric, and matrix math operations (93 blocks)",
         "tags": [
           "toolbox-kb",
           "hdl-coder",
@@ -1200,6 +1338,24 @@
           "ref": "hdlsllib/Signal\nRouting/Vector\nConcatenate",
           "since": "R2023a+",
           "intent": "Concatenate inputs into a single vector — use to combine signals along one dimension."
+        },
+        {
+          "block": "rSqrt",
+          "ref": "HDLMathLib/rSqrt",
+          "since": "R2023a+",
+          "intent": "rSqrt block with control ports and simulates with latency"
+        },
+        {
+          "block": "SqrtLUT",
+          "ref": "HDLMathLib/SqrtLUT",
+          "since": "R2026a+",
+          "intent": "Compute the square root using a lookup table — use for HDL-friendly square-root operations."
+        },
+        {
+          "block": "Cos+jSin",
+          "ref": "HDLMathLib/Cos+jSin",
+          "since": "R2023a+",
+          "intent": "Computes Cos+jSin using CORDIC approximation method with control ports and simulates with latency"
         }
       ],
       "conflict": []
@@ -1301,10 +1457,10 @@
       "library": "HDL Coder",
       "kbFolder": "hdl-coder",
       "category": "ports-subsystems",
-      "hash": "111e371697b6f21265e3f331b9d1d84dcc1a6ed91c69399aefcc39c9452cf3b3",
+      "hash": "2aa69aa91fe99177da194e5f4ada197a6cbb3ffcb907c34c67ade1d5356216ab",
       "fm": {
         "title": "Ports subsystems",
-        "description": "Ports, subsystems, and control-flow blocks (27 blocks)",
+        "description": "Ports, subsystems, and control-flow blocks (29 blocks)",
         "tags": [
           "toolbox-kb",
           "hdl-coder",
@@ -1481,6 +1637,18 @@
           "ref": "hdlsllib/Sources/In Bus Element",
           "since": "R2023a+",
           "intent": "Subsystem input port that selects a bus element — use for bus-based subsystem interfaces."
+        },
+        {
+          "block": "Task Trigger",
+          "ref": "proctasklib/Task Trigger",
+          "since": "R2026b+",
+          "intent": "Triggers execution of a task in your application. The task is represented in the Task Manager block. Connect the block output to the event port of the respective task in the Task Manager block."
+        },
+        {
+          "block": "Testbench Task",
+          "ref": "prociodatalib/Testbench Task",
+          "since": "R2026b+",
+          "intent": "Represents the effects of a task that is not part of your application. This block can be used to model the impact of a task that will compete for the processor time with your application. The block should be matched to a task in the Task Manager. The code is not generated for the testbench task."
         }
       ],
       "conflict": []
@@ -1631,10 +1799,10 @@
       "library": "HDL Coder",
       "kbFolder": "hdl-coder",
       "category": "signal-routing",
-      "hash": "c4c9b807071fe84277c4ebc9d390e66230c12793cd6131cf8d7a554b038fe399",
+      "hash": "c2813068799a95feb69ceba92c1d10b4ab2fd3a24e82e776f983b2c6fcdfafce",
       "fm": {
         "title": "Signal routing",
-        "description": "Buses, mux/demux, switches, and tagged routing (20 blocks)",
+        "description": "Buses, mux/demux, switches, and tagged routing (33 blocks)",
         "tags": [
           "toolbox-kb",
           "hdl-coder",
@@ -1769,6 +1937,84 @@
           "ref": "hdlsllib/Signal\nRouting/Bus Element Out",
           "since": "R2023a+",
           "intent": "Outport that contributes a signal to a bus at a subsystem boundary — use for cleaner bus-based interfaces."
+        },
+        {
+          "block": "Audio Capture Interface",
+          "ref": "peripheralslib/Audio Capture Interface",
+          "since": "R2026b+",
+          "intent": "The block outputs a message containing audio data. To access the data, connect the data output to Audio Capture device driver block and place the block in your application algorithm. Set the Input parameter to 'From dialog' and set the Value parameter to specify the audio data. Set the Input to 'From input port' to receive audio data from the input port. Set the Input to 'From timeseries object' to input audio data and time values using timeseries object created in MATLAB."
+        },
+        {
+          "block": "Audio Playback Interface",
+          "ref": "peripheralslib/Audio Playback Interface",
+          "since": "R2026b+",
+          "intent": "The block accepts audio data from Audio Playback device driver block. The block outputs or terminates the received data."
+        },
+        {
+          "block": "PWM Interface",
+          "ref": "peripheralslib/PWM Interface",
+          "since": "R2026b+",
+          "intent": "Simulates the pulse width modulation (PWM) The block outputs either a switching pulse width modulated waveform or pass the duty cycle value to the output. Also, it generates an \"Event\" which can be used for synchronizing PWM with ADC or as PWM interrupts to trigger a control algorithm."
+        },
+        {
+          "block": "Video Capture Interface",
+          "ref": "peripheralslib/Video Capture Interface",
+          "since": "R2026b+",
+          "intent": "The block outputs a message containing video data. To access the data, connect the data output to Video Capture device driver block and place the block in your application algorithm. Set the Input parameter to 'From dialog' and set the Value parameter to specify the video data. Set the Input to 'From input port' to receive video data from the input port. Set the Input to 'From timeseries object' to input video data and time values using timeseries object created in MATLAB."
+        },
+        {
+          "block": "Video Display Interface",
+          "ref": "peripheralslib/Video Display Interface",
+          "since": "R2026b+",
+          "intent": "The block accepts video data from Video Display device driver block. The block outputs or terminates the received data."
+        },
+        {
+          "block": "Interprocess Data Channel",
+          "ref": "procinterlib/Interprocess Data Channel",
+          "since": "R2026b+",
+          "intent": "Model data channel between two processes. Interprocess Data Write block writes the data to the channel from one process. Interprocess Data Read block reads the data from the channel from another process. Set Show event port to output a task trigger event when data is written to the channel."
+        },
+        {
+          "block": "Interprocess Data Read",
+          "ref": "procinterlib/Interprocess Data Read",
+          "since": "R2026b+",
+          "intent": "Read data from process running in another core. The block outputs the data as a one-dimensional array of the specified data type and length. Set the Data type parameter to match the data type of the incoming data."
+        },
+        {
+          "block": "Hardware Interrupt",
+          "ref": "proctasklib/Hardware Interrupt",
+          "since": "R2026b+",
+          "intent": "Trigger the downstream function-call subsystem from an interrupt service routine. The block output triggers the downstream connected function-call subsystems when the selected interrupt occurs. Use the 'Task priority' parameter to set the priority of the downstream function-call subsystem. Use the 'Processor core' parameter to set the core on which to run the task."
+        },
+        {
+          "block": "Proxy Task",
+          "ref": "proctasklib/Proxy Task",
+          "since": "R2026b+",
+          "intent": "Represents the effects of a task in your application. This block can be used to model the impact of a task on your application without explicitly implementing such a task. The block should be matched to a task in the Task Manager. The code generated for the Proxy Task is included in the code that is generated from your model. Set the period to match the period of the corresponding task in the Task Manager."
+        },
+        {
+          "block": "Task Trigger Merge",
+          "ref": "proctasklib/Task Trigger Merge",
+          "since": "R2026b+",
+          "intent": "Create a task trigger for each set of task triggers arriving at the block input ports from the Task Trigger blocks. Select the number of task triggers to merge together. Connect the input ports to the Task Trigger block outputs and the output to a Task Manager task event port."
+        },
+        {
+          "block": "Event Source",
+          "ref": "prociodatalib/Event Source",
+          "since": "R2026b+",
+          "intent": "Output event. The block outputs a message indicating an event. The event can be used to trigger a Task Manager event-driven task. Set the Input parameter to 'From dialog' and set the Sample time parameter to generate events periodically. Set the Input to 'From input port' to receive event trigger from the input port. Set the Input to 'From timeseries object' to generate events using timeseries object created in MATLAB."
+        },
+        {
+          "block": "IO Data Sink",
+          "ref": "prociodatalib/IO Data Sink",
+          "since": "R2026b+",
+          "intent": "Capture IO data from hardware. The block accepts data from a device driver block like UDP Write, TCP Write, or Register Write. The block outputs, records or terminates the received data. Set the Output parameter to 'To file' to save the data to a file. Set the Dataset name parameter to the desired filename."
+        },
+        {
+          "block": "IO Data Source",
+          "ref": "prociodatalib/IO Data Source",
+          "since": "R2026b+",
+          "intent": "Read and output recorded IO data from hardware. The block outputs a message containing IO device data. To access the data, connect the data output to a device driver block like UDP Read, TCP Read, Stream Read or Register Read and place the block in your application algorithm. Set the Input parameter to 'From File' to play back data from a recorded file. Set the Input parameter to 'From dialog' and set the Value parameter to specify the input data. Set the Input to 'From input port' to receive data and signals from the input ports. Set the Input to 'From timeseries object' to input data and time values using timeseries object created in MATLAB. Set the Device type parameter to 'Stream' and set the Number of buffers parameter to specify the queue length."
         }
       ],
       "conflict": []
@@ -1977,8 +2223,86 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "soc-system-simulation-peripherals",
+      "kind": "toolbox",
+      "library": "HDL Coder",
+      "kbFolder": "hdl-coder",
+      "category": "soc-system-simulation-peripherals",
+      "hash": "63d7cd6237b82e1bf37e342f5a5ce2877ad861e5c6c84926f74932d5cf883463",
+      "fm": {
+        "title": "Soc system simulation peripherals",
+        "description": "Blocks for Soc system simulation peripherals (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "hdl-coder"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Digital IO Interface",
+          "ref": "peripheralslib/Digital IO Interface",
+          "since": "R2026b+",
+          "intent": "Model digital I/O peripheral pins on the SoC development board"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "soc-system-simulation-processor-interconnect",
+      "kind": "toolbox",
+      "library": "HDL Coder",
+      "kbFolder": "hdl-coder",
+      "category": "soc-system-simulation-processor-interconnect",
+      "hash": "3c444c8aaf72bcd64888ad4faacf4685c73209a14f374f31148eed930c6af85f",
+      "fm": {
+        "title": "Soc system simulation processor interconnect",
+        "description": "Blocks for Soc system simulation processor interconnect (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "hdl-coder"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Interprocess Data Write",
+          "ref": "procinterlib/Interprocess Data Write",
+          "since": "R2026b+",
+          "intent": "Write data to process running in another core."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "soc-system-simulation-processor-task-execution",
+      "kind": "toolbox",
+      "library": "HDL Coder",
+      "kbFolder": "hdl-coder",
+      "category": "soc-system-simulation-processor-task-execution",
+      "hash": "3ce57ac0cec7abd7d81504228c174790562843ddbf1b2b9f2232a8d4887b0076",
+      "fm": {
+        "title": "Soc system simulation processor task execution",
+        "description": "Blocks for Soc system simulation processor task execution (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "hdl-coder"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Task Manager",
+          "ref": "proctasklib/Task Manager",
+          "since": "R2026b+",
+          "intent": "Schedule and manage multiple processor tasks with priorities and timing"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:23",
-  "generatedAtDatenum": 740309.99540901615
+  "generatedAt": "2026-12-14T18:54:10",
+  "generatedAtDatenum": 740330.78762030089
 }

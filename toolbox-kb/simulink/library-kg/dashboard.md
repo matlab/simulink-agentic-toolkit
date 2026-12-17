@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Dashboard
-description: Interactive dashboard controls and displays (41 blocks)
+description: Interactive dashboard controls and displays (42 blocks)
 tags: [toolbox-kb, simulink, dashboard, gauge, knob, switch, button, slider]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: dashboard
-block_count: 41
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 42
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Dashboard
@@ -62,3 +62,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Vertical Gauge | simulink_hmi_customizable_blocks/Vertical Gauge | R2023a+ | Customizable dashboard vertical bar gauge — use for tailored level readouts. |
 | Vertical Slider | simulink_hmi_customizable_blocks/Vertical Slider | R2023a+ | Customizable dashboard vertical slider control — use to tune a parameter interactively. |
 | Display | simulink/Sinks/Display | R2023a+ | Dashboard display that shows the numeric value of a connected signal — use for live readouts. |
+| MultiStateImage | simulink_hmi_customizable_blocks/MultiStateImage | R2026b+ | Dashboard image that switches among images based on a signal value — use for multi-state visual status. |

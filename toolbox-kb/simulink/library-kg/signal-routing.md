@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Signal routing
-description: "Buses, switches, data stores, and variants (33 blocks)"
+description: "Buses, switches, data stores, and variants (34 blocks)"
 tags: [toolbox-kb, simulink, bus, mux, goto, from, data store, variant, switch, selector]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: signal-routing
-block_count: 33
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 34
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Signal routing
@@ -54,3 +54,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Variant Start | simulink/Signal Routing/Variant Start | R2024a+ | Mark the start of a variant region in the diagram — use to bound a set of variant choices. |
 | Connection Port | simulink/Signal Routing/Connection Port | R2023a+ | Physical (Simscape) connection port on a subsystem boundary — use to expose a physical connection. |
 | Bus Element Out | simulink/Signal Routing/Bus Element Out | R2023a+ | Outport that contributes a signal to a bus at a subsystem boundary — use for cleaner bus-based interfaces. |
+| From DateTime | simulink/DateTime/From DateTime | R2026b+ | Extract the value of a DateTime signal — use to work with the underlying time value in ordinary signal logic |

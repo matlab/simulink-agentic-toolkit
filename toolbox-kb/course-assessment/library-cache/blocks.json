@@ -1,7 +1,7 @@
 {
   "libraryName": "Course Assessment",
   "generatedAt": "2026-08-19T14:30:49",
-  "blockCount": 2,
+  "blockCount": 6,
   "blocks": [
     {
       "name": "Constant",
@@ -19,6 +19,42 @@
       "description": "",
       "category": "",
       "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "MATLAB Model Check",
+      "referenceBlock": "assessmentBlocks/MATLAB Model Check",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Stateflow Assessment",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "MATLAB Signal Check",
+      "referenceBlock": "assessmentBlocks/MATLAB Signal Check",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Signal Assessment",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Signal Assessment",
+      "referenceBlock": "assessmentBlocks/Signal Assessment",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Signal Assessment",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Stateflow Model Check",
+      "referenceBlock": "assessmentBlocks/Stateflow Model Check",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Stateflow Assessment",
       "introducedIn": "2023a"
     }
   ],

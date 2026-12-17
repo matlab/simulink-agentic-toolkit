@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: I2c interface
-description: I2C bus peripherals for multi-device communication with sensors and EEPROMs (38 blocks)
+description: I2C bus peripherals for multi-device communication with sensors and EEPROMs (42 blocks)
 tags: [toolbox-kb, stm32-microcontroller-blockset, I2C, TWI, address, sensor, bus]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: i2c-interface
-block_count: 38
-generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
+block_count: 42
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:08Z" }
 ---
 
 # I2c interface
@@ -59,3 +59,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
 | I2C Master Write | stm32nucleodiscoboardslib/STM32F7/I2C Master Write | R2026a+ | Write to an I2C peripheral on an mbed-based STM32 board |
 | I2C Master Read | stm32nucleodiscoboardslib/STM32H7/I2C Master Read | R2026a+ | Read from an I2C peripheral on an mbed-based STM32 board |
 | I2C Master Write | stm32nucleodiscoboardslib/STM32H7/I2C Master Write | R2026a+ | Write to an I2C peripheral on an mbed-based STM32 board |
+| I2C Controller Read | stm32h7rsxxblockslib/I2C Controller Read | R2026b+ | Read data from a peripheral device connected to the I2C bus at a specified address |
+| I2C Controller Write | stm32h7rsxxblockslib/I2C Controller Write | R2026b+ | Write data or commands to a peripheral device connected to the I2C bus |
+| I2C Controller Read | stm32n6xxblockslib/I2C Controller Read | R2026b+ | Read data from a peripheral device connected to the I2C bus at a specified address |
+| I2C Controller Write | stm32n6xxblockslib/I2C Controller Write | R2026b+ | Write data or commands to a peripheral device connected to the I2C bus |

@@ -1,7 +1,7 @@
 {
   "libraryName": "Vehicle Dynamics Blockset",
   "generatedAt": "2026-08-17T12:07:54",
-  "blockCount": 59,
+  "blockCount": 86,
   "blocks": [
     {
       "name": "Two-Way Connection",
@@ -532,6 +532,249 @@
       "description": "",
       "category": "",
       "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Anti-Lock Brake System",
+      "referenceBlock": "autolibsharedabs/Anti-Lock Brake System",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Anti-Lock Brake System",
+      "introducedIn": "2025a"
+    },
+    {
+      "name": "Combined Slip Wheel 2DOF",
+      "referenceBlock": "vehdynlibtire/Combined Slip Wheel 2DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Combined Slip Wheel 2DOF",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Combined Slip Wheel CPI",
+      "referenceBlock": "vehdynlibtire/Combined Slip Wheel CPI",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Combined Slip Wheel CPI",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Combined Slip Wheel STI",
+      "referenceBlock": "vehdynlibtire/Combined Slip Wheel STI",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Combined Slip Wheel STI",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Dugoff Wheel 2DOF",
+      "referenceBlock": "vehdynlibtire/Dugoff Wheel 2DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Dugoff 2DOF",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Fiala Wheel 2DOF",
+      "referenceBlock": "vehdynlibtire/Fiala Wheel 2DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Fiala Wheel 2DOF",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Independent Suspension - Air Spring",
+      "referenceBlock": "vehdynlibsuspension/Independent Suspension - Air Spring",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle air suspension",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "Independent Suspension - Double Wishbone",
+      "referenceBlock": "vehdynlibsuspension/Independent Suspension - Double Wishbone",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Independent Suspension - K and C",
+      "referenceBlock": "vehdynlibsuspension/Independent Suspension - K and C",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Independent Suspension - MacPherson",
+      "referenceBlock": "vehdynlibsuspension/Independent Suspension - MacPherson",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Independent Suspension - Mapped",
+      "referenceBlock": "vehdynlibsuspension/Independent Suspension - Mapped",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Kinematic Steering",
+      "referenceBlock": "vehdynlibsteering/Kinematic Steering",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Kinematic Steering",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Mapped Steering",
+      "referenceBlock": "vehdynlibsteering/Mapped Steering",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Mapped Steering",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rotational Brake",
+      "referenceBlock": "autolibsharedcoupling/Rotational Brake",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Rotational Brake",
+      "introducedIn": "2024b"
+    },
+    {
+      "name": "Scale Factors",
+      "referenceBlock": "vehdynlibtire/Scale Factors",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Scale Factors",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Solid Axle Suspension",
+      "referenceBlock": "vehdynlibsuspension/Solid Axle Suspension",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Solid Axle Suspension - Air Spring",
+      "referenceBlock": "vehdynlibsuspension/Solid Axle Suspension - Air Spring",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle air suspension",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "Solid Axle Suspension - Coil Spring",
+      "referenceBlock": "vehdynlibsuspension/Solid Axle Suspension - Coil Spring",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Solid Axle Suspension - Leaf Spring",
+      "referenceBlock": "vehdynlibsuspension/Solid Axle Suspension - Leaf Spring",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Solid Axle Suspension - Mapped",
+      "referenceBlock": "vehdynlibsuspension/Solid Axle Suspension - Mapped",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle suspension",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Steering System",
+      "referenceBlock": "vehdynlibsteering/Steering System",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Steering System",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Trailer Body 3DOF",
+      "referenceBlock": "vehdynlibeom/Trailer Body 3DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Trailer Body 3DOF",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Trailer Body 6DOF",
+      "referenceBlock": "vehdynlibeom/Trailer Body 6DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Trailer Body 6DOF",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Vehicle Body 3DOF Three Axles",
+      "referenceBlock": "vehdynlibeom/Vehicle Body 3DOF Three Axles",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle Body 3DOF Three Axles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Vehicle Body 6DOF",
+      "referenceBlock": "vehdynlibeom/Vehicle Body 6DOF",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle Body 6DOF 2 Axle",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Vehicle Body 6DOF Three Axles",
+      "referenceBlock": "vehdynlibeom/Vehicle Body 6DOF Three Axles",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle Body 6DOF Three Axles",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Three-axis Inertial Measurement Unit",
+      "referenceBlock": "vehdynlibsens/Three-axis Inertial Measurement Unit",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Three-axis Inertial Measurement Unit",
       "introducedIn": "2023a"
     }
   ],

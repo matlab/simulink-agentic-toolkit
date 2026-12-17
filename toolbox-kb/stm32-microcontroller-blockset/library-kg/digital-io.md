@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Digital io
-description: General-purpose digital input and output pin control for GPIO (38 blocks)
+description: General-purpose digital input and output pin control for GPIO (42 blocks)
 tags: [toolbox-kb, stm32-microcontroller-blockset, GPIO, pin, digital, input, output]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: digital-io
-block_count: 38
-generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
+block_count: 42
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:49:49Z" }
 ---
 
 # Digital io
@@ -59,3 +59,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
 | Digital Write | stm32nucleodiscoboardslib/STM32F7/Digital Write | R2026a+ | Set a single digital output pin on an mbed-based STM32 board |
 | Digital Read | stm32nucleodiscoboardslib/STM32H7/Digital Read | R2026a+ | Read a single digital input pin on an mbed-based STM32 board |
 | Digital Write | stm32nucleodiscoboardslib/STM32H7/Digital Write | R2026a+ | Set a single digital output pin on an mbed-based STM32 board |
+| Digital Port Read | stm32h7rsxxblockslib/Digital Port Read | R2026b+ | Read the state of one or more GPIO pins configured as digital inputs on the STM32 |
+| Digital Port Write | stm32h7rsxxblockslib/Digital Port Write | R2026b+ | Set the state of one or more GPIO pins configured as digital outputs on the STM32 |
+| Digital Port Read | stm32n6xxblockslib/Digital Port Read | R2026b+ | Read the state of one or more GPIO pins configured as digital inputs on the STM32 |
+| Digital Port Write | stm32n6xxblockslib/Digital Port Write | R2026b+ | Set the state of one or more GPIO pins configured as digital outputs on the STM32 |

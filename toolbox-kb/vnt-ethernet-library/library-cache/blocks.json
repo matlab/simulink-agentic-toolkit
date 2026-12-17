@@ -1,7 +1,7 @@
 {
   "libraryName": "VNT Ethernet Library",
   "generatedAt": "2026-08-19T14:31:18",
-  "blockCount": 1,
+  "blockCount": 7,
   "blocks": [
     {
       "name": "Automotive Ethernet ECU Interface",
@@ -11,6 +11,60 @@
       "category": "",
       "maskType": "Automotive Ethernet ECU Interface",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Automotive Ethernet AsyncIO Port Interface",
+      "referenceBlock": "ethernetblkslib/Automotive Ethernet AsyncIO Port Interface",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "TLV Pack",
+      "referenceBlock": "ethernetblkslib/TLV Pack",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "TLV Unpack",
+      "referenceBlock": "ethernetblkslib/TLV Unpack",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "lwIP Network Interface",
+      "referenceBlock": "ethernetblkslib/lwIP Network Interface",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "ISignalIPduToSystemSignals",
+      "referenceBlock": "ethernetblkslib/ISignalIPduToSystemSignals",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "SystemSignalsToISignalIPdu",
+      "referenceBlock": "ethernetblkslib/SystemSignalsToISignalIPdu",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-24T14:21:54",

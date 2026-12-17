@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Input normalization
-description: Input data normalization and inverse denormalization for inference (14 blocks)
+description: Input data normalization and inverse denormalization for inference (16 blocks)
 tags: [toolbox-kb, deep-learning-toolbox, rescale, zscore, zerocenter, normalize, inverse]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Deep Learning Toolbox
 kb_folder: deep-learning-toolbox
 category: input-normalization
-block_count: 14
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:18Z" }
+block_count: 16
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:02Z" }
 ---
 
 # Input normalization
@@ -35,3 +35,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:18Z" }
 | Zscore 1D | dlinputlayernormlib/Zscore 1D | R2024b+ | Apply z-score normalization to 1-D input data using training statistics — use to standardize time-series signals to zero mean and unit variance before network inference |
 | Zscore 2D | dlinputlayernormlib/Zscore 2D | R2024b+ | Apply z-score normalization to 2-D input data using training statistics — use to standardize images to zero mean and unit variance before network inference |
 | Zscore 3D | dlinputlayernormlib/Zscore 3D | R2024b+ | Apply z-score normalization to 3-D input data using training statistics — use to standardize volumetric data before network inference |
+| Inverse Rescale-Symmetric | dlinputlayernormlib/Inverse Rescale-Symmetric | R2026b+ | Undo rescale-symmetric normalization — use to map network outputs normalized to [-1, 1] back to original units |
+| Inverse Rescale-Zero-One | dlinputlayernormlib/Inverse Rescale-Zero-One | R2026b+ | Undo rescale-zero-one normalization — use to map network outputs normalized to [0, 1] back to original units |

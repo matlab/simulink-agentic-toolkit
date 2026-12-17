@@ -1,7 +1,7 @@
 {
   "libraryName": "Embedded Coder Support Package for Renesas RA Microcontrollers",
   "generatedAt": "2026-08-19T14:30:55",
-  "blockCount": 6,
+  "blockCount": 10,
   "blocks": [
     {
       "name": "Hardware Interrupt",
@@ -56,6 +56,42 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2026a"
+    },
+    {
+      "name": "Analog To Digital Converter (r_adc)",
+      "referenceBlock": "ra6basedlib/Analog To Digital Converter (r_adc)",
+      "blockType": "renesas.ra.blocks.analogToDigitalConverterRadc",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Port Output Enable(GPT)",
+      "referenceBlock": "ra6basedlib/Port Output Enable(GPT)",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "SPI",
+      "referenceBlock": "ra6basedlib/SPI",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Timer",
+      "referenceBlock": "ra6basedlib/Timer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

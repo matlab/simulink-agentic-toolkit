@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Sensors sources
-description: Acoustic measurement and excitation blocks (5 blocks)
+description: Acoustic measurement and excitation blocks (7 blocks)
 tags: [toolbox-kb, simscape-acoustics, sensor, source, pressure, velocity, controlled]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simscape Acoustics
 kb_folder: simscape-acoustics
 category: sensors-sources
-block_count: 5
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 7
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:49:46Z" }
 ---
 
 # Sensors sources
@@ -26,3 +26,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Controlled Pressure Source | acoustic_lib/Acoustic Sources/Controlled Pressure Source | R2023a+ | Signal-controlled acoustic pressure source — use for driving acoustic networks with time-varying pressure from Simulink |
 | Controlled Volume Velocity Source | acoustic_lib/Acoustic Sources/Controlled Volume Velocity Source | R2023a+ | Signal-controlled volume velocity source — use for injecting time-varying airflow into acoustic networks |
 | Volume Velocity Source | acoustic_lib/Acoustic Sources/Volume Velocity Source | R2023a+ | Constant volume velocity source — use for providing fixed airflow excitation in acoustic circuits |
+| Pressure Sensor | acoustic_lib/Acoustic Sensors/Pressure Sensor | R2026b+ | Ideal acoustic pressure sensor that outputs a physical signal — use for measuring pressure between acoustic nodes |
+| Pressure Source | acoustic_lib/Acoustic Sources/Pressure Source | R2026b+ | Ideal sinusoidal acoustic pressure source — use for driving acoustic networks with a sinusoidal excitation |

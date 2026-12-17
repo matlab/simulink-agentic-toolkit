@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Regression
-description: Predict continuous responses from trained regression models (10 blocks)
+description: Predict continuous responses from trained regression models (11 blocks)
 tags: [toolbox-kb, statistics-and-machine-learning-toolbox, regression, regress, gpr, ensemble, tree]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Statistics and Machine Learning Toolbox
 kb_folder: statistics-and-machine-learning-toolbox
 category: regression
-block_count: 10
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:33Z" }
+block_count: 11
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:08Z" }
 ---
 
 # Regression
@@ -31,3 +31,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:33Z" }
 | RegressionLinear Predict | statsLibrary/Regression/RegressionLinear Predict | R2023a+ | Predict response of linear regression model |
 | RegressionNeuralNetwork Predict | statsLibrary/Regression/RegressionNeuralNetwork Predict | R2023a+ | Predict responses using neural networks |
 | RegressionTree Predict | statsLibrary/Regression/RegressionTree Predict | R2023a+ | Predict responses using regression tree |
+| RegressionXGBoost Predict | statsLibrary/Regression/RegressionXGBoost Predict | R2026b+ | Predict responses using regression XGBoost models |

@@ -205,10 +205,10 @@
       "library": "Powertrain Blockset",
       "kbFolder": "powertrain-blockset",
       "category": "drivetrain",
-      "hash": "818d675bb4f2179fee7bc10a8233a395cb59a7ebcf8009235df3834557da207e",
+      "hash": "ac82b09f4a677d01e1c39342c6778c7e6ac3821a6839c8f2c92643c6d62b7813",
       "fm": {
         "title": "Drivetrain",
-        "description": "Couplings, differentials, transfer cases, and wheels (14 blocks)",
+        "description": "Couplings, differentials, transfer cases, and wheels (15 blocks)",
         "tags": [
           "toolbox-kb",
           "powertrain-blockset",
@@ -307,6 +307,12 @@
           "ref": "autolibwheelslong/Longitudinal Wheel - No Brake",
           "since": "R2023a+",
           "intent": "Model a longitudinal wheel with tire-slip dynamics and no brake — use for driven or rolling wheels without braking."
+        },
+        {
+          "block": "Longitudinal Wheel",
+          "ref": "autolibshared/Longitudinal Wheel",
+          "since": "R2023a+",
+          "intent": "Represents the longitudinal behavior of a tire characterized by the tire Magic Formula or mapped data. Block includes options for the rolling resistance and brakes."
         }
       ],
       "conflict": []
@@ -555,6 +561,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:25",
-  "generatedAtDatenum": 740309.99543695606
+  "generatedAt": "2026-12-14T18:25:49",
+  "generatedAtDatenum": 740330.76793237263
 }

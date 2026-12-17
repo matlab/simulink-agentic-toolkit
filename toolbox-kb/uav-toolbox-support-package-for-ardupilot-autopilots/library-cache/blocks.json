@@ -1,7 +1,7 @@
 {
   "libraryName": "UAV Toolbox Support Package for ArduPilot Autopilots",
   "generatedAt": "2026-09-28T19:22:05",
-  "blockCount": 12,
+  "blockCount": 23,
   "blocks": [
     {
       "name": "Ang Velocity Setpoint",
@@ -146,6 +146,138 @@
       "pathCategory": "Utility Blocks",
       "metadataQuality": "medium",
       "introducedIn": "2025a"
+    },
+    {
+      "name": "Current Course",
+      "referenceBlock": "ardupilotCommonlib/Current Course",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Controller Interface Blocks/Common Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Current Airspeed",
+      "referenceBlock": "ardupilotPlanelib/Current Airspeed",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Controller Interface Blocks/Plane Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Current Incidence & Sideslip",
+      "referenceBlock": "ardupilotPlanelib/Current Incidence & Sideslip",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Controller Interface Blocks/Plane Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Actuator Write",
+      "referenceBlock": "ardupilotPlanelib/Actuator Write",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Actuator Write",
+      "maskDescription": "Set actuator values for Motors and Servos. \n \nThe block accepts single scalar values between -1 to 1 as input and writes those values to the selected Motors/Servos. An input value of 1 indicates maximum output, 0 indicates centered servos or minimum motor thrust, and -1 indicates maximum output in the opposite direction (if supported). \n \nConfigure the Actuators in Mission Planner. For more information, click 'Help'.",
+      "pathCategory": "Controller Interface Blocks/Plane Blocks",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Read",
+      "referenceBlock": "ardupilotPeripheralslib/I2C Controller Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Peripheral Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Write",
+      "referenceBlock": "ardupilotPeripheralslib/I2C Controller Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Peripheral Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Serial Receive",
+      "referenceBlock": "ardupilotPeripheralslib/Serial Receive",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Serial Receive",
+      "maskDescription": "Read data from the Universal Asynchronous Receiver Transmitter(UART) port. \nThe block outputs the values received as an [Nx1] array.",
+      "pathCategory": "Peripheral Blocks",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Serial Transmit",
+      "referenceBlock": "ardupilotPeripheralslib/Serial Transmit",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Serial Transmit",
+      "maskDescription": "Send serial data to the Universal Asynchronous Receiver Transmitter(UART) port. \nThe block expects the values as an [Nx1] or [1xN] array.",
+      "pathCategory": "Peripheral Blocks",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DataFlash Log",
+      "referenceBlock": "ardupilotUtilslib/DataFlash Log",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "ardupilot.internal.block.DataFlashLogger",
+      "maskDescription": "The DataFlash Log block logs the input signals to ArduPilot DataFlash log (.bin) format on the SD card.\n Specify the name of the log message below. Use signal selection to Add or remove the input signals.",
+      "pathCategory": "Utility Blocks",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Read Parameter",
+      "referenceBlock": "ardupilotUtilslib/Read Parameter",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Utility Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Write Parameter",
+      "referenceBlock": "ardupilotUtilslib/Write Parameter",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Utility Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

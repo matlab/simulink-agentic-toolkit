@@ -8,7 +8,7 @@
       "description": "",
       "slxRelPath": "toolbox/coder/autosar/blocks/autosarlib.slx",
       "kbFolder": "autosar-blockset",
-      "blockCount": 22,
+      "blockCount": 23,
       "categories": []
     },
     {
@@ -17,7 +17,7 @@
       "description": "",
       "slxRelPath": "toolbox/aeroblks/aeroblks/aerolibv1.slx",
       "kbFolder": "aerospace-blockset",
-      "blockCount": 222,
+      "blockCount": 226,
       "categories": []
     },
     {
@@ -62,7 +62,7 @@
       "description": "",
       "slxRelPath": "toolbox/c2b/tic2000/blocks/c2000lib.slx",
       "kbFolder": "c2000-microcontroller-blockset",
-      "blockCount": 578,
+      "blockCount": 594,
       "categories": []
     },
     {
@@ -80,7 +80,7 @@
       "description": "",
       "slxRelPath": "toolbox/comm/comm/commlibv2.slx",
       "kbFolder": "communications-toolbox",
-      "blockCount": 172,
+      "blockCount": 182,
       "categories": []
     },
     {
@@ -143,7 +143,7 @@
       "description": "",
       "slxRelPath": "toolbox/learning/author/m/assessmentlib/assessmentBlocks.slx",
       "kbFolder": "course-assessment",
-      "blockCount": 2,
+      "blockCount": 6,
       "categories": []
     },
     {
@@ -206,7 +206,7 @@
       "description": "",
       "slxRelPath": "toolbox/nnet/nnet/nnetlib.slx",
       "kbFolder": "deep-learning-toolbox",
-      "blockCount": 103,
+      "blockCount": 108,
       "categories": []
     },
     {
@@ -233,7 +233,7 @@
       "description": "",
       "slxRelPath": "toolbox/rtw/targets/ecoder/rtweclib.slx",
       "kbFolder": "embedded-coder",
-      "blockCount": 17,
+      "blockCount": 22,
       "categories": []
     },
     {
@@ -341,7 +341,7 @@
       "description": "",
       "slxRelPath": "toolbox/target/supportpackages/renesas/ra/slLibrary/renesasrablockslib.slx",
       "kbFolder": "embedded-coder-support-package-for-renesas-ra-microcontrollers",
-      "blockCount": 6,
+      "blockCount": 10,
       "categories": []
     },
     {
@@ -350,7 +350,7 @@
       "description": "",
       "slxRelPath": "toolbox/target/supportpackages/renesas/rh850/slLibrary/rh850lib.slx",
       "kbFolder": "embedded-coder-support-package-for-renesas-rh850-microcontrollers",
-      "blockCount": 9,
+      "blockCount": 11,
       "categories": []
     },
     {
@@ -368,7 +368,7 @@
       "description": "",
       "slxRelPath": "toolbox/fixedpoint/embeddedlib/embeddedlib/embeddedMatrixLib.slx",
       "kbFolder": "fixed-point-designer-hdl-support",
-      "blockCount": 42,
+      "blockCount": 52,
       "categories": []
     },
     {
@@ -386,7 +386,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/simscape/library/m/fl_lib.slx",
       "kbFolder": "simscape",
-      "blockCount": 277,
+      "blockCount": 295,
       "categories": []
     },
     {
@@ -395,7 +395,7 @@
       "description": "",
       "slxRelPath": "toolbox/fuzzy/fuzzy/fuzblock.slx",
       "kbFolder": "fuzzy-logic-toolbox",
-      "blockCount": 5,
+      "blockCount": 20,
       "categories": []
     },
     {
@@ -404,7 +404,7 @@
       "description": "",
       "slxRelPath": "toolbox/hdlcoder/hdllib/sl_lib/hdlsllib.slx",
       "kbFolder": "hdl-coder",
-      "blockCount": 262,
+      "blockCount": 306,
       "categories": []
     },
     {
@@ -458,7 +458,7 @@
       "description": "",
       "slxRelPath": "toolbox/msblks/msblks/msbMixedSignalBlockset.slx",
       "kbFolder": "mixed-signal-blockset",
-      "blockCount": 45,
+      "blockCount": 52,
       "categories": []
     },
     {
@@ -530,7 +530,7 @@
       "description": "",
       "slxRelPath": "toolbox/robotics/supportpackages/offroadautonomy/offslcore/offroadlib.slx",
       "kbFolder": "offroad-autonomy-library",
-      "blockCount": 9,
+      "blockCount": 16,
       "categories": []
     },
     {
@@ -539,7 +539,7 @@
       "description": "",
       "slxRelPath": "toolbox/phased/phased/phasedlib.slx",
       "kbFolder": "phased-array-system-toolbox",
-      "blockCount": 81,
+      "blockCount": 82,
       "categories": []
     },
     {
@@ -548,7 +548,7 @@
       "description": "",
       "slxRelPath": "toolbox/autoblks/autoblks/autolib.slx",
       "kbFolder": "powertrain-blockset",
-      "blockCount": 63,
+      "blockCount": 64,
       "categories": []
     },
     {
@@ -557,7 +557,7 @@
       "description": "",
       "slxRelPath": "toolbox/simrf/simrf_top/simrf_top/simrfV2libs.slx",
       "kbFolder": "rf-blockset",
-      "blockCount": 89,
+      "blockCount": 101,
       "categories": []
     },
     {
@@ -593,7 +593,7 @@
       "description": "",
       "slxRelPath": "toolbox/rpib/raspiSL/blocks/raspberrypilib.slx",
       "kbFolder": "raspberry-pi-blockset",
-      "blockCount": 8,
+      "blockCount": 82,
       "categories": []
     },
     {
@@ -656,7 +656,7 @@
       "description": "",
       "slxRelPath": "toolbox/stm32b/stm32target/blocks/stm32lib.slx",
       "kbFolder": "stm32-microcontroller-blockset",
-      "blockCount": 414,
+      "blockCount": 448,
       "categories": []
     },
     {
@@ -674,7 +674,7 @@
       "description": "",
       "slxRelPath": "toolbox/fusion/simulink/fusionlib.slx",
       "kbFolder": "sensor-fusion-and-tracking-toolbox",
-      "blockCount": 27,
+      "blockCount": 34,
       "categories": []
     },
     {
@@ -683,7 +683,7 @@
       "description": "",
       "slxRelPath": "toolbox/serdes/serdes/serdesTopLevel.slx",
       "kbFolder": "serdes-toolbox",
-      "blockCount": 7,
+      "blockCount": 20,
       "categories": []
     },
     {
@@ -710,7 +710,7 @@
       "description": "",
       "slxRelPath": "toolbox/simscapeacoustics/acoustic_lib.slx",
       "kbFolder": "simscape-acoustics",
-      "blockCount": 30,
+      "blockCount": 39,
       "categories": []
     },
     {
@@ -719,7 +719,7 @@
       "description": "",
       "slxRelPath": "toolbox/simulink/blocks/library/simulink.slx",
       "kbFolder": "simulink",
-      "blockCount": 573,
+      "blockCount": 582,
       "categories": []
     },
     {
@@ -728,7 +728,7 @@
       "description": "",
       "slxRelPath": "toolbox/sl3d/sl3dext/sim3d/sl3dlib.slx",
       "kbFolder": "simulink-3d-animation",
-      "blockCount": 20,
+      "blockCount": 45,
       "categories": []
     },
     {
@@ -809,7 +809,7 @@
       "description": "",
       "slxRelPath": "toolbox/slcontrol/slctrlutil/slctrlblks.slx",
       "kbFolder": "simulink-control-design",
-      "blockCount": 39,
+      "blockCount": 40,
       "categories": []
     },
     {
@@ -854,7 +854,7 @@
       "description": "",
       "slxRelPath": "toolbox/simulink/blocks/library/simulink_extras.slx",
       "kbFolder": "simulink-extras",
-      "blockCount": 34,
+      "blockCount": 35,
       "categories": []
     },
     {
@@ -917,7 +917,7 @@
       "description": "",
       "slxRelPath": "toolbox/stats/blocks/statsLibrary.slx",
       "kbFolder": "statistics-and-machine-learning-toolbox",
-      "blockCount": 37,
+      "blockCount": 39,
       "categories": []
     },
     {
@@ -944,7 +944,7 @@
       "description": "",
       "slxRelPath": "toolbox/target/supportpackages/ardupilot/core/blocks/ardupilotlib.slx",
       "kbFolder": "uav-toolbox-support-package-for-ardupilot-autopilots",
-      "blockCount": 12,
+      "blockCount": 23,
       "categories": []
     },
     {
@@ -971,7 +971,7 @@
       "description": "",
       "slxRelPath": "toolbox/shared/vnt/ethernet/ethernetblks/ethernetblkslib.slx",
       "kbFolder": "vnt-ethernet-library",
-      "blockCount": 1,
+      "blockCount": 7,
       "categories": []
     },
     {
@@ -980,7 +980,7 @@
       "description": "",
       "slxRelPath": "toolbox/vdynblks/vdynblks/vdynlib.slx",
       "kbFolder": "vehicle-dynamics-blockset",
-      "blockCount": 59,
+      "blockCount": 86,
       "categories": []
     },
     {
@@ -998,7 +998,7 @@
       "description": "",
       "slxRelPath": "toolbox/visionhdl/visionhdl/visionhdllib.slx",
       "kbFolder": "vision-hdl-toolbox",
-      "blockCount": 32,
+      "blockCount": 39,
       "categories": []
     },
     {
@@ -1007,7 +1007,7 @@
       "description": "",
       "slxRelPath": "toolbox/whdl/whdl/whdllib.slx",
       "kbFolder": "wireless-hdl-toolbox",
-      "blockCount": 3,
+      "blockCount": 60,
       "categories": []
     },
     {
@@ -1034,7 +1034,7 @@
       "description": "",
       "slxRelPath": "toolbox/physmod/simscape/library/m/fl_lib.slx",
       "kbFolder": "simscape",
-      "blockCount": 277,
+      "blockCount": 295,
       "categories": []
     },
     {
@@ -1052,7 +1052,7 @@
       "description": "",
       "slxRelPath": "toolbox/mcb/mcbblocks/mcblib.slx",
       "kbFolder": "motor-control-blockset",
-      "blockCount": 80,
+      "blockCount": 106,
       "categories": []
     },
     {
@@ -1061,7 +1061,7 @@
       "description": "",
       "slxRelPath": "toolbox/soc/blocks/soclib.slx",
       "kbFolder": "soc-blockset",
-      "blockCount": 112,
+      "blockCount": 120,
       "categories": []
     },
     {
@@ -1079,7 +1079,7 @@
       "description": "",
       "slxRelPath": "toolbox/control/ctrlmodels/cstblocks.slx",
       "kbFolder": "control-system-toolbox",
-      "blockCount": 24,
+      "blockCount": 25,
       "categories": []
     },
     {
@@ -1106,7 +1106,7 @@
       "description": "",
       "slxRelPath": "toolbox/soc/supportpackages/xilinxsoc/blocks/xilinxsoclib.slx",
       "kbFolder": "soc-blockset-support-package-for-amd-fpga-and-soc-devices",
-      "blockCount": 69,
+      "blockCount": 110,
       "categories": []
     },
     {
@@ -1124,7 +1124,7 @@
       "description": "",
       "slxRelPath": "toolbox/simulinktest/block_libraries/sltestlib.slx",
       "kbFolder": "simulink-test",
-      "blockCount": 11,
+      "blockCount": 13,
       "categories": []
     },
     {
@@ -1133,7 +1133,7 @@
       "description": "",
       "slxRelPath": "toolbox/safety/block_libraries/mwfaultblocklib.slx",
       "kbFolder": "simulink-fault-analyzer",
-      "blockCount": 5,
+      "blockCount": 6,
       "categories": []
     }
   ],

@@ -9,7 +9,7 @@
 ```matlab
 satk_doctor
 ```
-The `satk_doctor` function displays a diagnostic summary and returns the results in YAML format. It checks what only MATLAB can see, such as the MATLAB path and session sharing. To check installed versions, configured agents, and the MCP server, run `agentic-toolkit-installer status` in a terminal from the folder where you downloaded the [Agentic Toolkit Installer](https://github.com/matlab/agentic-toolkit-installer).
+The `satk_doctor` function displays a diagnostic summary and returns the results in YAML format. It reports the installed toolkit version and the location and version of the MCP server binary, and checks the MATLAB path and session sharing. To check installed skills and configured agents, run `agentic-toolkit-installer status` in a terminal from the folder where you downloaded the [Agentic Toolkit Installer](https://github.com/matlab/agentic-toolkit-installer).
 
 It performs these checks:
 
@@ -34,6 +34,7 @@ For each warning or failure, `satk_doctor` provides a suggested corrective actio
 | GitHub Copilot in VS Code | From the VS Code Command Palette, select `MCP: List Servers` | Type `/` in the chat input to see the available skills |
 | GitHub Copilot CLI | In a terminal, run `copilot mcp list` | Run `/skills list` |
 | OpenAI Codex | In a terminal, run `codex mcp list` | Ask the agent to list its skills |
+| OpenCode | In a terminal, run `opencode mcp list` | Ask the agent to list its skills |
 
 The list includes the `matlab` MCP server with tools such as `model_overview`, `model_read`, `model_edit`, `model_query_params`, `model_resolve_params`, and `model_test`. For skills, look for the Model-Based Design skills (for example, `simulink-build-model`, `simulink-test-model`, `simulink-simulate-model`).
 

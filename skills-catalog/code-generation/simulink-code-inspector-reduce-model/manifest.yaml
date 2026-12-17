@@ -1,0 +1,27 @@
+# Copyright 2026 The MathWorks, Inc.
+# manifest.yaml — Tooling metadata for simulink-code-inspector-reduce-model
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: cross-product
+version: "1.0"
+human-description: Reduce a Simulink model to a minimal SLCI failure reproduction.
+matlab-release: ">=R2023a"
+toolkit: simulink-agentic-toolkit
+required-products:
+  - Simulink
+  - Simulink Code Inspector
+  - Embedded Coder
+  - Simulink Coder
+  - MATLAB Coder
+optional-products:
+  - Stateflow
+required-tools:
+  - evaluate_matlab_code
+  - model_edit
+  - model_read
+  - model_query_params
+  - model_resolve_params
+required-skills: []
+reference-files:
+  - references/aggressive-reduction.md
+  - references/step1-identify-root-cause.md

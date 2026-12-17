@@ -6,10 +6,10 @@
       "library": "Embedded Coder Support Package for Renesas RH850 Microcontrollers",
       "kbFolder": "embedded-coder-support-package-for-renesas-rh850-microcontrollers",
       "category": "mcal-io",
-      "hash": "240e616886d123386fe6efbe6023bed1a4ca9c0faba168fc98f1589b381a8412",
+      "hash": "aa3c8801bd2c76699a17ee55bb7d1c8da1ff8b672dc36fc2dc4d93b29ac7e947",
       "fm": {
         "title": "Mcal io",
-        "description": "AUTOSAR Microcontroller Abstraction Layer drivers for analog and digital I/O (7 blocks)",
+        "description": "AUTOSAR Microcontroller Abstraction Layer drivers for analog and digital I/O (8 blocks)",
         "tags": [
           "toolbox-kb",
           "embedded-coder-support-package-for-renesas-rh850-microcontrollers",
@@ -63,6 +63,12 @@
           "ref": "rh850mcallib/MCAL DIO Port Pins Write",
           "since": "R2026a+",
           "intent": "Write all pins of a DIO port via the MCAL driver — use for port-wide digital output."
+        },
+        {
+          "block": "MCAL SPI",
+          "ref": "rh850mcallib/MCAL SPI",
+          "since": "R2026b+",
+          "intent": "Write data to and read data from an SPI device through the MCAL driver — use for SPI communication on Renesas RH850 microcontrollers"
         }
       ],
       "conflict": []
@@ -102,8 +108,34 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "renesas-rh850-u2b-based",
+      "kind": "toolbox",
+      "library": "Embedded Coder Support Package for Renesas RH850 Microcontrollers",
+      "kbFolder": "embedded-coder-support-package-for-renesas-rh850-microcontrollers",
+      "category": "renesas-rh850-u2b-based",
+      "hash": "8bb9b70998763f44647c404a0ca0ce706367421a742fb272e71c642b4ec5b322",
+      "fm": {
+        "title": "Renesas rh850 u2b based",
+        "description": "Blocks for Renesas rh850 u2b based (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "embedded-coder-support-package-for-renesas-rh850-microcontrollers"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Hardware Interrupt",
+          "ref": "rh850u2bxblockslib/Hardware Interrupt",
+          "since": "R2026b+",
+          "intent": "Trigger the downstream function-call subsystem from an interrupt service routine. Select the interrupt service routine with the 'Interrupt group' and the 'Interrupt name' parameters. Use the 'Simulink task priority' parameter to set the priority of the downstream function-call subsystem. Enable 'Run interrupt service routine as atomic unit' to block all other interrupts while executing the selected interrupt service routine."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:21",
-  "generatedAtDatenum": 740309.99538964115
+  "generatedAt": "2026-12-14T01:03:03",
+  "generatedAtDatenum": 740330.04378957173
 }

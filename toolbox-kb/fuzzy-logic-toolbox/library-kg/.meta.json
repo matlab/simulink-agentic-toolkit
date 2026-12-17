@@ -6,10 +6,10 @@
       "library": "Fuzzy Logic Toolbox",
       "kbFolder": "fuzzy-logic-toolbox",
       "category": "fuzzy-logic",
-      "hash": "86cc2a28e59aaf052a6e2542b77a46412eb536f970b76a65b2d3223d7af969de",
+      "hash": "f9d2f79b791cf3b57304ca628ad03fea1e867cbef5d80eda8be23c201149df57",
       "fm": {
         "title": "Fuzzy logic",
-        "description": "Fuzzy inference systems and fuzzy control blocks (5 blocks)",
+        "description": "Fuzzy inference systems and fuzzy control blocks (20 blocks)",
         "tags": [
           "toolbox-kb",
           "fuzzy-logic-toolbox",
@@ -51,11 +51,101 @@
           "ref": "fuzblock/Membership  Functions",
           "since": "R2023a+",
           "intent": "Evaluate membership functions for fuzzy set operations — use for fuzzification, computing degrees of membership, or custom fuzzy logic pipelines"
+        },
+        {
+          "block": "Diff. Sigmoidal MF",
+          "ref": "fuzblock/Membership \nFunctions/Diff. Sigmoidal MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a membership function formed by the difference of two sigmoids with slope and inflection parameters for fuzzification"
+        },
+        {
+          "block": "Gaussian MF",
+          "ref": "fuzblock/Membership \nFunctions/Gaussian MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a Gaussian membership function defined by mean and standard deviation for fuzzification"
+        },
+        {
+          "block": "Gaussian2 MF",
+          "ref": "fuzblock/Membership \nFunctions/Gaussian2 MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a membership function combining two Gaussian curves with separate means and standard deviations for left and right sides"
+        },
+        {
+          "block": "Generalized Bell MF",
+          "ref": "fuzblock/Membership \nFunctions/Generalized Bell MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a generalized bell membership function with width, shape, and center parameters for fuzzification"
+        },
+        {
+          "block": "Linear S-shaped MF",
+          "ref": "fuzblock/Membership \nFunctions/Linear S-shaped MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a linear S-shaped saturation membership function that rises linearly from 0 to 1 between two points"
+        },
+        {
+          "block": "Linear Z-shaped MF",
+          "ref": "fuzblock/Membership \nFunctions/Linear Z-shaped MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a linear Z-shaped saturation membership function that falls linearly between two points"
+        },
+        {
+          "block": "Pi-shaped MF",
+          "ref": "fuzblock/Membership \nFunctions/Pi-shaped MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a Pi-shaped membership function defined by left and right feet and shoulder points"
+        },
+        {
+          "block": "Probabilistic OR",
+          "ref": "fuzblock/Membership \nFunctions/Probabilistic OR",
+          "since": "R2023a+",
+          "intent": "Compute the probabilistic OR, 1-prod(1-x), of a vector input signal for fuzzy logic operations"
+        },
+        {
+          "block": "Probabilistic Rule Agg",
+          "ref": "fuzblock/Membership \nFunctions/Probabilistic Rule Agg",
+          "since": "R2023a+",
+          "intent": "Compute the element-wise probabilistic OR of two row-vector inputs for fuzzy rule aggregation"
+        },
+        {
+          "block": "Prod. Sigmoidal MF",
+          "ref": "fuzblock/Membership \nFunctions/Prod. Sigmoidal MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a membership function formed by the product of two sigmoids with slope and inflection parameters for fuzzification"
+        },
+        {
+          "block": "S-shaped MF",
+          "ref": "fuzblock/Membership \nFunctions/S-shaped MF",
+          "since": "R2023a+",
+          "intent": "Evaluate an S-shaped membership function whose values increase from 0 to 1 between two points"
+        },
+        {
+          "block": "Sigmoidal MF",
+          "ref": "fuzblock/Membership \nFunctions/Sigmoidal MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a sigmoidal membership function with slope and inflection-point parameters for fuzzification"
+        },
+        {
+          "block": "Trapezoidal MF",
+          "ref": "fuzblock/Membership \nFunctions/Trapezoidal MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a trapezoidal membership function defined by base feet and top shoulder points for fuzzification"
+        },
+        {
+          "block": "Triangular MF",
+          "ref": "fuzblock/Membership \nFunctions/Triangular MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a triangular membership function defined by two base points and a peak location for fuzzification"
+        },
+        {
+          "block": "Z-shaped MF",
+          "ref": "fuzblock/Membership \nFunctions/Z-shaped MF",
+          "since": "R2023a+",
+          "intent": "Evaluate a Z-shaped membership function whose values decrease from 1 to 0 between two points"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:22",
-  "generatedAtDatenum": 740309.99540459493
+  "generatedAt": "2026-12-14T18:25:46",
+  "generatedAtDatenum": 740330.767899155
 }

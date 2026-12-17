@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Rf impairments
-description: RF impairment models and their correction (13 blocks)
+description: RF impairment models and their correction (16 blocks)
 tags: [toolbox-kb, communications-toolbox, rf impairments, agc, dpd, nonlinearity, phase noise, thermal noise, imbalance, offset, coarse frequency]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Communications Toolbox
 kb_folder: communications-toolbox
 category: rf-impairments
-block_count: 13
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 16
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T13:24:00Z" }
 ---
 
 # Rf impairments
@@ -34,3 +34,6 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | Free Space Path Loss | commrflib2/Free Space Path Loss | R2023a+ | Reduce the amplitude of the input signal by the amount specified. You specify the loss directly using the 'Decibels' mode or indirectly using the 'Distance and Frequency' mode. The reciprocal of the loss is applied as a gain, e.g., a loss of +20 dB, which reduces the signal by a factor of 10, corresponds to a gain value of 0.1. This block accepts a scalar or column vector input signal. |
 | Multiband Combiner | commrflib2/Multiband Combiner | R2023a+ | Combine baseband signals after shifting them to the desired frequency bands. Input signals are interpolated, if needed, to avoid distortion before shifting them per the frequency offsets parameter values. The interpolation factor is determined automatically or per the ratio of output sample rate to input sample rate. |
 | Sample-Rate Match | commrflib2/Sample-Rate Match | R2023a+ | Upsample the input signals with different sample rates to a common output sample rate. |
+| I/Q Compensator Coefficient to Imbalance | commrfcorlib/I//Q Compensator Coefficient to Imbalance | R2023a+ | Convert I/Q imbalance compensator coefficient into amplitude imbalance (dB) and phase imbalance (deg). |
+| I/Q Imbalance | commrflib2/I//Q Imbalance | R2023a+ | Apply an imbalance to the in-phase and quadrature components of a complex baseband signal. This block accepts a scalar or column vector input signal. |
+| I/Q Imbalance to Compensator Coefficient | commrfcorlib/I//Q Imbalance to Compensator Coefficient | R2023a+ | Convert amplitude imbalance (dB) and phase imbalance (deg) into I/Q imbalance compensator coefficient. |

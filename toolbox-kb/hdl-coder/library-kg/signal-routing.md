@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Signal routing
-description: "Buses, mux/demux, switches, and tagged routing (20 blocks)"
+description: "Buses, mux/demux, switches, and tagged routing (33 blocks)"
 tags: [toolbox-kb, hdl-coder, bus, mux, demux, goto, from, selector, switch, concatenate]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: HDL Coder
 kb_folder: hdl-coder
 category: signal-routing
-block_count: 20
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
+block_count: 33
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:03Z" }
 ---
 
 # Signal routing
@@ -41,3 +41,16 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
 | Selector | hdlsllib/Signal Routing/Selector | R2023a+ | Select a subset of elements from a signal by index — use to extract specific channels or samples. |
 | Switch | hdlsllib/Signal Routing/Switch | R2023a+ | Pass one of two inputs based on a control condition — use for conditional signal selection. |
 | Bus Element Out | hdlsllib/Signal Routing/Bus Element Out | R2023a+ | Outport that contributes a signal to a bus at a subsystem boundary — use for cleaner bus-based interfaces. |
+| Audio Capture Interface | peripheralslib/Audio Capture Interface | R2026b+ | The block outputs a message containing audio data. To access the data, connect the data output to Audio Capture device driver block and place the block in your application algorithm. Set the Input parameter to 'From dialog' and set the Value parameter to specify the audio data. Set the Input to 'From input port' to receive audio data from the input port. Set the Input to 'From timeseries object' to input audio data and time values using timeseries object created in MATLAB. |
+| Audio Playback Interface | peripheralslib/Audio Playback Interface | R2026b+ | The block accepts audio data from Audio Playback device driver block. The block outputs or terminates the received data. |
+| PWM Interface | peripheralslib/PWM Interface | R2026b+ | Simulates the pulse width modulation (PWM) The block outputs either a switching pulse width modulated waveform or pass the duty cycle value to the output. Also, it generates an "Event" which can be used for synchronizing PWM with ADC or as PWM interrupts to trigger a control algorithm. |
+| Video Capture Interface | peripheralslib/Video Capture Interface | R2026b+ | The block outputs a message containing video data. To access the data, connect the data output to Video Capture device driver block and place the block in your application algorithm. Set the Input parameter to 'From dialog' and set the Value parameter to specify the video data. Set the Input to 'From input port' to receive video data from the input port. Set the Input to 'From timeseries object' to input video data and time values using timeseries object created in MATLAB. |
+| Video Display Interface | peripheralslib/Video Display Interface | R2026b+ | The block accepts video data from Video Display device driver block. The block outputs or terminates the received data. |
+| Interprocess Data Channel | procinterlib/Interprocess Data Channel | R2026b+ | Model data channel between two processes. Interprocess Data Write block writes the data to the channel from one process. Interprocess Data Read block reads the data from the channel from another process. Set Show event port to output a task trigger event when data is written to the channel. |
+| Interprocess Data Read | procinterlib/Interprocess Data Read | R2026b+ | Read data from process running in another core. The block outputs the data as a one-dimensional array of the specified data type and length. Set the Data type parameter to match the data type of the incoming data. |
+| Hardware Interrupt | proctasklib/Hardware Interrupt | R2026b+ | Trigger the downstream function-call subsystem from an interrupt service routine. The block output triggers the downstream connected function-call subsystems when the selected interrupt occurs. Use the 'Task priority' parameter to set the priority of the downstream function-call subsystem. Use the 'Processor core' parameter to set the core on which to run the task. |
+| Proxy Task | proctasklib/Proxy Task | R2026b+ | Represents the effects of a task in your application. This block can be used to model the impact of a task on your application without explicitly implementing such a task. The block should be matched to a task in the Task Manager. The code generated for the Proxy Task is included in the code that is generated from your model. Set the period to match the period of the corresponding task in the Task Manager. |
+| Task Trigger Merge | proctasklib/Task Trigger Merge | R2026b+ | Create a task trigger for each set of task triggers arriving at the block input ports from the Task Trigger blocks. Select the number of task triggers to merge together. Connect the input ports to the Task Trigger block outputs and the output to a Task Manager task event port. |
+| Event Source | prociodatalib/Event Source | R2026b+ | Output event. The block outputs a message indicating an event. The event can be used to trigger a Task Manager event-driven task. Set the Input parameter to 'From dialog' and set the Sample time parameter to generate events periodically. Set the Input to 'From input port' to receive event trigger from the input port. Set the Input to 'From timeseries object' to generate events using timeseries object created in MATLAB. |
+| IO Data Sink | prociodatalib/IO Data Sink | R2026b+ | Capture IO data from hardware. The block accepts data from a device driver block like UDP Write, TCP Write, or Register Write. The block outputs, records or terminates the received data. Set the Output parameter to 'To file' to save the data to a file. Set the Dataset name parameter to the desired filename. |
+| IO Data Source | prociodatalib/IO Data Source | R2026b+ | Read and output recorded IO data from hardware. The block outputs a message containing IO device data. To access the data, connect the data output to a device driver block like UDP Read, TCP Read, Stream Read or Register Read and place the block in your application algorithm. Set the Input parameter to 'From File' to play back data from a recorded file. Set the Input parameter to 'From dialog' and set the Value parameter to specify the input data. Set the Input to 'From input port' to receive data and signals from the input ports. Set the Input to 'From timeseries object' to input data and time values using timeseries object created in MATLAB. Set the Device type parameter to 'Stream' and set the Number of buffers parameter to specify the queue length. |

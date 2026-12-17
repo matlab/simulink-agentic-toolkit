@@ -12,7 +12,7 @@ library: Mixed-Signal Blockset
 kb_folder: mixed-signal-blockset
 category: utilities
 block_count: 14
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:24Z" }
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T13:15:01Z" }
 ---
 
 # Utilities
@@ -29,7 +29,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:24Z" }
 | Timing Measurement | msbUtilities/Timing Measurement | R2023a+ | Measure signal timing parameters — use for extracting rise time, fall time, and propagation delay |
 | Clock Generator | msbUtilities/Clock Generator | R2023a+ | Generate a periodic clock signal — use for providing timing reference to mixed-signal circuits |
 | Eye Diagram | msbUtilities/Eye Diagram | R2023a+ | Display signal eye diagram — use for visualizing signal quality and timing margins in serial links |
-| Eye Measurement | msbUtilities/Eye Measurement | R2024a+ | Measure eye diagram parameters — use for extracting eye height, width, and jitter from serial signals |
+| Eye Measurement | msbSharedMeasurement/Eye Measurement | R2024a+ | Measure eye diagram parameters — use for extracting eye height, width, and jitter from serial signals |
 | Jitter Measurement | msbUtilities/Jitter Measurement | R2026a+ | Measure signal jitter components — use for decomposing jitter into deterministic and random components |
 | Logic Decision | msbUtilities/Logic Decision | R2023a+ | Make binary logic decisions on analog signals — use for determining digital values from analog waveforms with thresholds |
 | Lowpass Resampler | msbUtilities/Lowpass Resampler | R2023a+ | Resample discrete signals to continuous time — use for converting sampled data back to continuous waveforms with filtering |

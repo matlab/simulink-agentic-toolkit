@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Digital io
-description: GPIO digital input/output (68 blocks)
+description: GPIO digital input/output (70 blocks)
 tags: [toolbox-kb, c2000-microcontroller-blockset, digital, gpio, input, output]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: digital-io
-block_count: 68
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 70
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:01Z" }
 ---
 
 # Digital io
@@ -89,3 +89,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | Square Root IQN | tiiqmathlib/Square Root IQN | R2023a+ | This block computes the square root and the inverse square root of an IQ number using table lookup and Newton-Raphson approximation. Both the input and the output are signed 32-bit fixed-point numbers. The respective IQNsqrt function is selected based on the Q value. |
 | Trig Fcn IQN | tiiqmathlib/Trig Fcn IQN | R2023a+ | This block computes selected trigonometric functions of an IQ number. Both the input and the output are signed 32-bit fixed-point numbers. The respective trigonometric function is selected based on the Q value. |
 | Hardware Profiler | c2000lib/Scheduling/Hardware Profiler | R2024b+ | Profiles functions using GPIO, ERAD or Timer measurement modes. GPIO: Selected pin is set and cleared before and after the execution of the downstream function-call subsystem. ERAD: The duration between the start and end of execution of the downstream function-call subsystem is measured. Timer: Timer 2 count is read before and after the execution of the downstream function-call subsystem. The difference between these timer reads is computed. |
+| Digital Input | c28E12xlib/Digital Input | R2026b+ | Read the state of a digital (GPIO) input pin — use to sense external logic levels or switches. |
+| Digital Output | c28E12xlib/Digital Output | R2026b+ | Set the state of a digital (GPIO) output pin — use to drive external logic, LEDs, or enables. |

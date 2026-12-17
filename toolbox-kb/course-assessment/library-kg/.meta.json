@@ -6,10 +6,10 @@
       "library": "Course Assessment",
       "kbFolder": "course-assessment",
       "category": "assessment",
-      "hash": "aa333dd545e0f8a6561abbd91fb212a3d1b8f9b7f14fdaa5b1f96e8ccd00c064",
+      "hash": "7fe64e6b14127c5eebd7b789839dea1b6f1630d09e8d1693b3daa8c5d515a8bd",
       "fm": {
         "title": "Assessment",
-        "description": "Blocks for MATLAB Grader and courseware auto-assessment templates (2 blocks)",
+        "description": "Blocks for MATLAB Grader and courseware auto-assessment templates (6 blocks)",
         "tags": [
           "toolbox-kb",
           "course-assessment",
@@ -33,11 +33,35 @@
           "ref": "assessmentBlocks/Terminator",
           "since": "R2023a+",
           "intent": "Terminate an unconnected signal in course assessment models — use to suppress unconnected port warnings in auto-graded student assignment templates"
+        },
+        {
+          "block": "MATLAB Model Check",
+          "ref": "assessmentBlocks/MATLAB Model Check",
+          "since": "R2023a+",
+          "intent": "Check a model with a MATLAB function for a course lesson task and report pass or fail — use in Simulink course assessments that grade model structure"
+        },
+        {
+          "block": "MATLAB Signal Check",
+          "ref": "assessmentBlocks/MATLAB Signal Check",
+          "since": "R2023a+",
+          "intent": "Check an input signal with a MATLAB function for a course lesson task — use in Simulink course assessments that grade signal results"
+        },
+        {
+          "block": "Signal Assessment",
+          "ref": "assessmentBlocks/Signal Assessment",
+          "since": "R2023a+",
+          "intent": "Compare an input signal with the expected result within a tolerance — use in Simulink course assessments that grade signal values"
+        },
+        {
+          "block": "Stateflow Model Check",
+          "ref": "assessmentBlocks/Stateflow Model Check",
+          "since": "R2023a+",
+          "intent": "Check a Stateflow chart's states, transitions, actions, and data for a course lesson task — use in Stateflow course assessments"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:16",
-  "generatedAtDatenum": 740309.995333669
+  "generatedAt": "2026-12-14T01:54:14",
+  "generatedAtDatenum": 740330.07933067135
 }

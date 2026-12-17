@@ -1,7 +1,7 @@
 {
   "libraryName": "Offroad Autonomy Library",
   "generatedAt": "2026-08-19T14:31:03",
-  "blockCount": 9,
+  "blockCount": 16,
   "blocks": [
     {
       "name": "Simulation 3D Physics Backhoe",
@@ -83,6 +83,69 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2025a"
+    },
+    {
+      "name": "Four-Wheel Ground Following",
+      "referenceBlock": "offgroundfollowlib/Four-Wheel Ground Following",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Four-Wheel Ground Following",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Simulation 3D Four-Wheel Ground Following",
+      "referenceBlock": "offgroundfollowlib/Simulation 3D Four-Wheel Ground Following",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Four-Wheel Ground Following",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Simulation 3D Agricultural Tractor",
+      "referenceBlock": "offroadsim3dlib/Simulation 3D Agricultural Tractor",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Agricultural Tractor",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Simulation 3D Haul Truck",
+      "referenceBlock": "offroadsim3dlib/Simulation 3D Haul Truck",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Haul Truck",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Simulation 3D Offroad Vehicle",
+      "referenceBlock": "offroadsim3dlib/Simulation 3D Offroad Vehicle",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Simulation 3D Offroad Vehicle",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Chassis To Tree-Frame Motion",
+      "referenceBlock": "offroadvehutillib/Chassis To Tree-Frame Motion",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Chassis To Tree-Frame Motion",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Vehicle Wheel Joint Configuration",
+      "referenceBlock": "offroadvehutillib/Vehicle Wheel Joint Configuration",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vehicle Wheel Joint Configuration",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

@@ -86,10 +86,10 @@
       "library": "Phased Array System Toolbox",
       "kbFolder": "phased-array-system-toolbox",
       "category": "detection-estimation",
-      "hash": "f59c0629d8892db22532ea2170dc1d5ea40db858d2b4f5fa35e422b39bcaa7a8",
+      "hash": "dcdc812cfccfeaa473278d09aef7cb6c9b834ab5e2bee5c240263758285813ad",
       "fm": {
         "title": "Detection estimation",
-        "description": "Target detection, matched filtering, CFAR, and range-Doppler processing (15 blocks)",
+        "description": "Target detection, matched filtering, CFAR, and range-Doppler processing (16 blocks)",
         "tags": [
           "toolbox-kb",
           "phased-array-system-toolbox",
@@ -192,6 +192,12 @@
           "ref": "phaseddetectlib/Time Varying Gain",
           "since": "R2023a+",
           "intent": "Apply range-dependent gain to compensate for propagation loss in received radar signals"
+        },
+        {
+          "block": "Covariance Estimator",
+          "ref": "phaseddetectlib/Covariance Estimator",
+          "since": "R2026b+",
+          "intent": "Estimate a covariance matrix from input snapshots, with optional robust estimation, streaming updates, and diagonal loading — use as an input to adaptive beamforming or detection"
         }
       ],
       "conflict": []
@@ -719,6 +725,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:25",
-  "generatedAtDatenum": 740309.99543162039
+  "generatedAt": "2026-12-14T01:03:05",
+  "generatedAtDatenum": 740330.04381188657
 }

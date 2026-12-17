@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Sources
-description: "Signal generators, clocks, and constant sources (29 blocks)"
+description: "Signal generators, clocks, and constant sources (30 blocks)"
 tags: [toolbox-kb, simulink, source, constant, sine, pulse, clock, random, step, from file]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: sources
-block_count: 29
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 30
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Sources
@@ -50,3 +50,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Step | simulink/Sources/Step | R2023a+ | Generate a step change at a specified time — use to test step response. |
 | Uniform Random Number | simulink/Sources/Uniform Random Number | R2023a+ | Generate uniformly-distributed random numbers — use as uniform noise or a random stimulus. |
 | Waveform Generator | simulink/Sources/Waveform Generator | R2023a+ | Generate arbitrary waveforms from equations/keywords — use for flexible custom test signals. |
+| DateTime Clock | simulink/DateTime/DateTime Clock | R2026b+ | Output the current simulation calendar date and time as a DateTime signal — use for timestamping or calendar-based logic |

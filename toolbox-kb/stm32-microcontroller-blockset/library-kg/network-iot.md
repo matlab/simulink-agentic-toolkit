@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Network iot
-description: "Ethernet and wireless network communication using TCP, UDP, and MQTT protocols (30 blocks)"
+description: "Ethernet and wireless network communication using TCP, UDP, and MQTT protocols (36 blocks)"
 tags: [toolbox-kb, stm32-microcontroller-blockset, TCP, UDP, MQTT, Ethernet, IoT]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: network-iot
-block_count: 30
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:27Z" }
+block_count: 36
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T13:24:12Z" }
 ---
 
 # Network iot
@@ -51,3 +51,9 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:27Z" }
 | TCP Send | stm32f769ilib/TCP Send | R2026a+ | Send data over a TCP network connection on an mbed-based STM32 board |
 | UDP Receive | stm32f769ilib/UDP Receive | R2026a+ | Receive UDP datagrams on an mbed-based STM32 board |
 | UDP Send | stm32f769ilib/UDP Send | R2026a+ | Send UDP datagrams on an mbed-based STM32 board |
+| WiFi TCP Receive | stm32l475vglib/WiFi TCP Receive | R2026a+ | Receive TCP/IP packets over WiFi from another TCP/IP host in server or client mode, with a status output. |
+| WiFi TCP Send | stm32l475vglib/WiFi TCP Send | R2026a+ | Send TCP/IP packets over WiFi to another TCP/IP host in server or client connection mode. |
+| ThingSpeak Read | stm32l475vglib/ThingSpeak Read | R2026a+ | Read the most recent data from a field of a ThingSpeak channel over the Internet, with optional status output |
+| ThingSpeak Read | stmnucleolib/ThingSpeak Read | R2026a+ | Read the most recent data from a field of a ThingSpeak channel over the Internet, with optional status output |
+| ThingSpeak Write | stm32l475vglib/ThingSpeak Write | R2026a+ | Send numeric scalar signals to ThingSpeak channel fields over the Internet using a Write API Key and optional update interval |
+| ThingSpeak Write | stmnucleolib/ThingSpeak Write | R2026a+ | Send numeric scalar signals to ThingSpeak channel fields over the Internet using a Write API Key and optional update interval |

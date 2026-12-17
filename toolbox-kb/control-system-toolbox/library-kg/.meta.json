@@ -172,10 +172,10 @@
       "library": "Control System Toolbox",
       "kbFolder": "control-system-toolbox",
       "category": "state-estimation",
-      "hash": "b57ca145fda93295cd27c95cf2f61e4529900ef0fd8801ca14f00a7fc78474c8",
+      "hash": "b3cab2923eadb200cb8bec8825fd85e2099d09c747435c3f72ee34466af29bcc",
       "fm": {
         "title": "State estimation",
-        "description": "Kalman-family and particle filters for online state estimation (4 blocks)",
+        "description": "Kalman-family and particle filters for online state estimation (5 blocks)",
         "tags": [
           "toolbox-kb",
           "control-system-toolbox",
@@ -183,7 +183,7 @@
           "kalman",
           "particle filter"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
@@ -209,11 +209,17 @@
           "ref": "cstblocks/State Estimation/Unscented Kalman Filter",
           "since": "R2023a+",
           "intent": "Estimate states of a nonlinear system using sigma-point sampling instead of linearization — use when EKF accuracy degrades from strong nonlinearity."
+        },
+        {
+          "block": "Recursive Least Squares Estimator",
+          "ref": "ctrlSharedLib/Recursive Least Squares Estimator",
+          "since": "R2023a+",
+          "intent": "Solve the linear least squares regression problem."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:35",
-  "generatedAtDatenum": 740309.99555423611
+  "generatedAt": "2026-12-14T18:54:09",
+  "generatedAtDatenum": 740330.78760773153
 }

@@ -151,8 +151,88 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "rtos-tasks-interrupts",
+      "kind": "toolbox",
+      "library": "Embedded Coder",
+      "kbFolder": "embedded-coder",
+      "category": "rtos-tasks-interrupts",
+      "hash": "23f48be9ac32902ac6f50a605bbce509a459f9aca941382dd62c1f66b5beb418",
+      "fm": {
+        "title": "Rtos tasks interrupts",
+        "description": "Example RTOS task and interrupt blocks (VxWorks, DSP/BIOS) that drive function-call subsystems (4 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "embedded-coder",
+          "rtos",
+          "task",
+          "interrupt",
+          "vxworks",
+          "dsp/bios",
+          "isr"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Async Interrupt",
+          "ref": "vxlib1/Async Interrupt",
+          "since": "R2023a+",
+          "intent": "Generate VME-based interrupt service routines that execute downstream function-call subsystems or Task Sync blocks."
+        },
+        {
+          "block": "Task",
+          "ref": "dspbioslib/Task",
+          "since": "R2023a+",
+          "intent": "Spawn a separate DSP/BIOS task, enabled by a semaphore, that runs the code of the downstream function-call subsystem."
+        },
+        {
+          "block": "Task Sync",
+          "ref": "vxlib1/Task Sync",
+          "since": "R2023a+",
+          "intent": "Spawn a separate VxWorks task, enabled by a semaphore, that runs the code of the downstream function-call subsystem or Stateflow chart."
+        },
+        {
+          "block": "Hardware Interrupt",
+          "ref": "dspbioslib/Hardware Interrupt",
+          "since": "R2023a+",
+          "intent": "Create a DSP/BIOS interrupt service routine that executes the downstream function-call subsystem or Task block on hardware interrupt events"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "s-function-target",
+      "kind": "toolbox",
+      "library": "Embedded Coder",
+      "kbFolder": "embedded-coder",
+      "category": "s-function-target",
+      "hash": "418a1178e0e7ba958a778b8c79e473bc2e28276cdfa3da5c9c236d5c10b16280",
+      "fm": {
+        "title": "S function target",
+        "description": "Blocks produced by the S-Function target to represent generated code as an S-function (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "embedded-coder",
+          "s-function",
+          "generated code",
+          "s-function target",
+          "code reuse"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Generated S-Function",
+          "ref": "rtwlib/S-Function Target/Generated S-Function",
+          "since": "R2023a+",
+          "intent": "Represent a model or subsystem as a Simulink Coder generated S-function block."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:19",
-  "generatedAtDatenum": 740309.99536747683
+  "generatedAt": "2026-12-14T18:54:09",
+  "generatedAtDatenum": 740330.78761142364
 }

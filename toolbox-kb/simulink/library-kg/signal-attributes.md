@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Signal attributes
-description: "Data type, rate, unit, and attribute handling (31 blocks)"
+description: "Data type, rate, unit, and attribute handling (32 blocks)"
 tags: [toolbox-kb, simulink, data type, rate transition, unit, signal, probe, cast]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: signal-attributes
-block_count: 31
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 32
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Signal attributes
@@ -52,3 +52,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Width | simulink/Signal Attributes/Width | R2023a+ | Output the width (number of elements) of the input signal — use to read signal size at runtime. |
 | Data Type Propagation Examples | simulink/Signal Attributes/Data Type Propagation Examples | R2023a+ | Opens a model containing data type propagation examples. |
 | Ramp | simulink/Sources/Ramp | R2023a+ | Output a ramp signal starting at the specified time. |
+| DateTime Data Type Converter | simulink/DateTime/DateTime Data Type Converter | R2026b+ | Convert the time points or storage data type of a DateTime signal — use to change DateTime precision or representation |

@@ -43,6 +43,7 @@ body:
         - GitHub Copilot in VS Code
         - GitHub Copilot CLI
         - OpenAI Codex
+        - OpenCode
         - Other
     validations:
       required: false

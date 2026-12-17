@@ -1,0 +1,30 @@
+# manifest.yaml — tooling metadata for simulink-author-test-inputs
+schema-version: 1
+license: https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md
+scope: product-specific
+version: "1.0"
+human-description: Author input signals for a Simulink Test case.
+matlab-release: ">=R2023a"
+toolkit: simulink-agentic-toolkit
+reference-files:
+  - references/script-reference.md
+  - references/examples.md
+  - scripts/attachInputsToTestCase.m
+  - scripts/buildTestSequence.m
+  - scripts/csvToDataset.m
+  - scripts/generateInputs.m
+  - scripts/requirementToSpec.m
+required-products:
+  - Simulink
+  - Simulink Test
+optional-products:
+  - Simulink Coverage
+  - Requirements Toolbox
+required-tools:
+  - evaluate_matlab_code
+  - model_read
+  - model_overview
+required-skills:
+  - simulink-test-model
+
+# Copyright 2026 The MathWorks, Inc.

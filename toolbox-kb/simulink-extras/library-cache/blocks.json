@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink Extras",
   "generatedAt": "2026-08-19T14:31:13",
-  "blockCount": 34,
+  "blockCount": 35,
   "blocks": [
     {
       "name": "Discrete Transfer Fcn (with initial outputs)",
@@ -308,6 +308,15 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Steady State Detection",
+      "referenceBlock": "simulink_extras/Steady State/Steady State Detection",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Steady State Detection",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

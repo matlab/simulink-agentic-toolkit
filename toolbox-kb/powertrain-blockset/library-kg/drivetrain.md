@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Drivetrain
-description: "Couplings, differentials, transfer cases, and wheels (14 blocks)"
+description: "Couplings, differentials, transfer cases, and wheels (15 blocks)"
 tags: [toolbox-kb, powertrain-blockset, drivetrain, gearbox, differential, transfer case, wheel, compliance, inertia, chain]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Powertrain Blockset
 kb_folder: powertrain-blockset
 category: drivetrain
-block_count: 14
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
+block_count: 15
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T12:55:49Z" }
 ---
 
 # Drivetrain
@@ -35,3 +35,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
 | Longitudinal Wheel - Drum Brake | autolibwheelslong/Longitudinal Wheel - Drum Brake | R2023a+ | Model a longitudinal wheel with tire-slip dynamics and a drum brake — use for braking and traction studies with drum braking. |
 | Longitudinal Wheel - Mapped Brake | autolibwheelslong/Longitudinal Wheel - Mapped Brake | R2023a+ | Model a longitudinal wheel with tire-slip dynamics and a table-mapped brake — use when brake torque is characterized by data. |
 | Longitudinal Wheel - No Brake | autolibwheelslong/Longitudinal Wheel - No Brake | R2023a+ | Model a longitudinal wheel with tire-slip dynamics and no brake — use for driven or rolling wheels without braking. |
+| Longitudinal Wheel | autolibshared/Longitudinal Wheel | R2023a+ | Represents the longitudinal behavior of a tire characterized by the tire Magic Formula or mapped data. Block includes options for the rolling resistance and brakes. |

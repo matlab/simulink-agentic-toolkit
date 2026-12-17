@@ -6,10 +6,10 @@
       "library": "UAV Toolbox Support Package for ArduPilot Autopilots",
       "kbFolder": "uav-toolbox-support-package-for-ardupilot-autopilots",
       "category": "controller-interface",
-      "hash": "5a7e09706cfa3a2c713f72b338ab725429d12cc9a009f7fac71913d12677b081",
+      "hash": "9449b783de3f97af6f26b885c2689043217ab3ea952adc6a6d72890983982a06",
       "fm": {
         "title": "Controller interface",
-        "description": "Read vehicle state and issue setpoints when authoring custom ArduPilot controllers (10 blocks)",
+        "description": "Read vehicle state and issue setpoints when authoring custom ArduPilot controllers (14 blocks)",
         "tags": [
           "toolbox-kb",
           "uav-toolbox-support-package-for-ardupilot-autopilots",
@@ -82,6 +82,30 @@
           "ref": "ardupilotControllerInterfacelib/Write Torque & Thrust",
           "since": "R2025b+",
           "intent": "Write the normalized torque and thrust command in the range of [-1, 1] for roll, pitch, and yaw and [0, 1] for throttle to the ArduPilot Mixer. A custom mixer matrix can be defined in this block for custom airframe."
+        },
+        {
+          "block": "Current Course",
+          "ref": "ardupilotCommonlib/Current Course",
+          "since": "R2026b+",
+          "intent": "Read the vehicle's current course (degrees) from the ArduPilot AHRS — use for course feedback in custom ArduPilot controllers"
+        },
+        {
+          "block": "Current Airspeed",
+          "ref": "ardupilotPlanelib/Current Airspeed",
+          "since": "R2026b+",
+          "intent": "Read the true airspeed estimate (m/s) from the ArduPilot AHRS with a validity flag — use for airspeed feedback in custom ArduPilot plane controllers"
+        },
+        {
+          "block": "Current Incidence & Sideslip",
+          "ref": "ardupilotPlanelib/Current Incidence & Sideslip",
+          "since": "R2026b+",
+          "intent": "Read angle of attack and sideslip estimates (degrees) from the ArduPilot AHRS — use for aerodynamic-angle feedback in custom ArduPilot plane controllers"
+        },
+        {
+          "block": "Actuator Write",
+          "ref": "ardupilotPlanelib/Actuator Write",
+          "since": "R2026b+",
+          "intent": "Set actuator values for Motors and Servos. The block accepts single scalar values between -1 to 1 as input and writes those values to the selected Motors/Servos. An input value of 1 indicates maximum output, 0 indicates centered servos or minimum motor thrust, and -1 indicates maximum output in the opposite direction (if supported). Configure the Actuators in Mission Planner. For more information, click 'Help'."
         }
       ],
       "conflict": []
@@ -92,10 +116,10 @@
       "library": "UAV Toolbox Support Package for ArduPilot Autopilots",
       "kbFolder": "uav-toolbox-support-package-for-ardupilot-autopilots",
       "category": "peripherals",
-      "hash": "54896faf4a87e1147e496a8b38b9189c359e7c7db22299c230b0db8a28f72618",
+      "hash": "05f7e3fcaca74dd41a931ca18741c8186d4cdad43058b52df45822396dd41a51",
       "fm": {
         "title": "Peripherals",
-        "description": "Access ArduPilot hardware peripherals (1 blocks)",
+        "description": "Access ArduPilot hardware peripherals (5 blocks)",
         "tags": [
           "toolbox-kb",
           "uav-toolbox-support-package-for-ardupilot-autopilots",
@@ -112,6 +136,30 @@
           "ref": "ardupilotPeripheralslib/RC Receive",
           "since": "R2025b+",
           "intent": "RC Receive block fetches raw channel data, with optional trim and deadzone adjustments from RC transmitter signals for the selected channels."
+        },
+        {
+          "block": "I2C Controller Read",
+          "ref": "ardupilotPeripheralslib/I2C Controller Read",
+          "since": "R2026b+",
+          "intent": "Read data from an I2C peripheral device or its register — use for reading I2C sensors on ArduPilot hardware"
+        },
+        {
+          "block": "I2C Controller Write",
+          "ref": "ardupilotPeripheralslib/I2C Controller Write",
+          "since": "R2026b+",
+          "intent": "Write data to an I2C peripheral device or its register — use for configuring or driving I2C devices on ArduPilot hardware"
+        },
+        {
+          "block": "Serial Receive",
+          "ref": "ardupilotPeripheralslib/Serial Receive",
+          "since": "R2026b+",
+          "intent": "Read data from the Universal Asynchronous Receiver Transmitter(UART) port. The block outputs the values received as an [Nx1] array."
+        },
+        {
+          "block": "Serial Transmit",
+          "ref": "ardupilotPeripheralslib/Serial Transmit",
+          "since": "R2026b+",
+          "intent": "Send serial data to the Universal Asynchronous Receiver Transmitter(UART) port. The block expects the values as an [Nx1] or [1xN] array."
         }
       ],
       "conflict": []
@@ -122,10 +170,10 @@
       "library": "UAV Toolbox Support Package for ArduPilot Autopilots",
       "kbFolder": "uav-toolbox-support-package-for-ardupilot-autopilots",
       "category": "utility",
-      "hash": "22d0c2a82aa0e9ee43da57dd13cc75296222f65b71d52f6ea185e5572825159a",
+      "hash": "f40264076fc458ea76dbbf881229ca061365859b285f0b8f2bbfd692dcf1984e",
       "fm": {
         "title": "Utility",
-        "description": "Timing and helper blocks (1 blocks)",
+        "description": "Timing and helper blocks (4 blocks)",
         "tags": [
           "toolbox-kb",
           "uav-toolbox-support-package-for-ardupilot-autopilots",
@@ -133,7 +181,7 @@
           "timestamp",
           "time"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
@@ -141,11 +189,29 @@
           "ref": "ardupilotUtilslib/Timestamp",
           "since": "R2025a+",
           "intent": "Read the current ArduPilot system timestamp — use to time-stamp data or compute time deltas in deployed control code."
+        },
+        {
+          "block": "DataFlash Log",
+          "ref": "ardupilotUtilslib/DataFlash Log",
+          "since": "R2026b+",
+          "intent": "The DataFlash Log block logs the input signals to ArduPilot DataFlash log (.bin) format on the SD card. Specify the name of the log message below. Use signal selection to Add or remove the input signals."
+        },
+        {
+          "block": "Read Parameter",
+          "ref": "ardupilotUtilslib/Read Parameter",
+          "since": "R2026b+",
+          "intent": "Read the value of a named ArduPilot parameter, with a status output — use to make controller gains or settings tunable through ArduPilot parameters"
+        },
+        {
+          "block": "Write Parameter",
+          "ref": "ardupilotUtilslib/Write Parameter",
+          "since": "R2026b+",
+          "intent": "Write a value to a named ArduPilot parameter, with an optional status output — use to update ArduPilot settings from a Simulink controller"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:33",
-  "generatedAtDatenum": 740309.99552807875
+  "generatedAt": "2026-12-14T01:03:08",
+  "generatedAtDatenum": 740330.043852905
 }

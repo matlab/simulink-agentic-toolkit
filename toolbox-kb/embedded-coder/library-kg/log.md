@@ -1,5 +1,10 @@
 # Update Log
 
+## 2026-12-14
+
+* **Generation**: Embedded Coder: 1 updated, 0 created, 0 removed. _(by satk-toolbox-build/1)_
+* **Generation**: Embedded Coder: 0 updated, 2 created, 0 removed. _(by satk-toolbox-build/1)_
+
 ## 2026-11-23
 
 * **Generation**: Embedded Coder: 0 updated, 2 created, 0 removed. _(by satk-toolbox-build/1)_

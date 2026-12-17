@@ -1,7 +1,7 @@
 {
   "libraryName": "RF Blockset",
   "generatedAt": "2026-09-28T19:18:56",
-  "blockCount": 89,
+  "blockCount": 101,
   "blocks": [
     {
       "name": "Gnd",
@@ -1070,6 +1070,150 @@
       "pathCategory": "Idealized Baseband",
       "metadataQuality": "high",
       "introducedIn": "2025a"
+    },
+    {
+      "name": "Balun",
+      "referenceBlock": "simrfV2elements/Balun",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Balun",
+      "maskDescription": "Model an balanced to unbalanced",
+      "pathCategory": "Circuit Envelope/Elements",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Input Port",
+      "referenceBlock": "rfports1/Input Port",
+      "blockType": "SubSystem",
+      "description": "source block",
+      "category": "",
+      "maskType": "Input Port",
+      "maskDescription": "Connection block from Simulink to RF Blockset physical blocks.\n \nThe RF Blockset physical blocks use a baseband-equivalent modeling technique. This technique models a bandwidth of 1/(Sample time), centered at the specified Center frequency parameter value. This frequency value corresponds to 0 Hz in the baseband-equivalent model. \n \nThe block provides the option to interpret the Simulink signal as either the incident power wave to the RF system or the source voltage of the RF system. The 'Incident power wave' option is the most common RF modeling interpretation, while the 'Source voltage' option is provided for backwards compatibility. If the input Simulink signal is the incident power wave, the output of the RF system is the transmitted power wave. If the input is the source voltage, the output is the load voltage.\n \nThe block controls the modeling of RF Blockset physical blocks between this block and the Output Port block using:\n   - FIR filters to model the frequency-dependent characteristics\n   - Look-up tables to model the nonlinear behaviors\n \nOptional guard bands can be specified as a fraction of the modeling bandwidth. The guards bands are implemented by applying a Tukey window to the frequency response. Modeling delay may be added to improve the response of the FIR filters.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Output Port",
+      "referenceBlock": "rfports1/Output Port",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Output Port",
+      "maskDescription": "Connection block from RF Blockset physical blocks to Simulink.\n\nAfter running a simulation, various parameters of the RF system that is delimited by an Input Port block and this Output Port block can be visualized.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "RF PCB",
+      "referenceBlock": "simrfV2pcbelements/RF PCB",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "PCB Block",
+      "maskDescription": "Model an PCB component.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2025a"
+    },
+    {
+      "name": "Series C",
+      "referenceBlock": "rfseriesshuntrlcs1/Series C",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Series C",
+      "maskDescription": "A series capacitive (C) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Series L",
+      "referenceBlock": "rfseriesshuntrlcs1/Series L",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Series L",
+      "maskDescription": "A series inductive (L) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Series R",
+      "referenceBlock": "rfseriesshuntrlcs1/Series R",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Series R",
+      "maskDescription": "A series resistive (R) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Series RLC",
+      "referenceBlock": "rfseriesshuntrlcs1/Series RLC",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Series RLC",
+      "maskDescription": "A series combination of resistive (R), inductive (L), and capacitive (C) elements.  \n\nThis block can model a combination of any, all, or none of these three elements.  Elements will be included or excluded depending upon the specified parameter values.  \n\nTo exclude the resistive element, set the resistance value to 0 ohms.\nTo exclude the inductive element, set the inductance value to 0 henries.\nTo exclude the capacitive element, set the capacitance value to Inf farads.\n\nIf all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Shunt C",
+      "referenceBlock": "rfseriesshuntrlcs1/Shunt C",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Shunt C",
+      "maskDescription": "A shunt capacitive (C) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Shunt L",
+      "referenceBlock": "rfseriesshuntrlcs1/Shunt L",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Shunt L",
+      "maskDescription": "A shunt inductive (L) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Shunt R",
+      "referenceBlock": "rfseriesshuntrlcs1/Shunt R",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Shunt R",
+      "maskDescription": "A shunt resistive (R) element.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Shunt RLC",
+      "referenceBlock": "rfseriesshuntrlcs1/Shunt RLC",
+      "blockType": "PMComponent",
+      "description": "",
+      "category": "",
+      "maskType": "Shunt RLC",
+      "maskDescription": "A shunt combination of resistive (R), inductive (L), and capacitive (C) elements.  \n\nThis block can model a combination of any, all, or none of these three elements.  Elements will be included or excluded depending upon the specified parameter values.  \n\nTo exclude the resistive element, set the resistance value to Inf ohms.  \nTo exclude the inductive element, set the inductance value to Inf henries.  \nTo exclude the capacitive element, set the capacitance value to 0 farads.  \n\nIf all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
     }
   ],
   "releasesScanned": [

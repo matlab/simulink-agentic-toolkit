@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Sensors
-description: "Pre-integrated sensor drivers for IMU, accelerometer, environmental, and distance (19 blocks)"
+description: "Pre-integrated sensor drivers for IMU, accelerometer, environmental, and distance (20 blocks)"
 tags: [toolbox-kb, stm32-microcontroller-blockset, IMU, accelerometer, gyroscope, magnetometer, sensor]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: sensors
-block_count: 19
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:27Z" }
+block_count: 20
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T12:55:52Z" }
 ---
 
 # Sensors
@@ -40,3 +40,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:27Z" }
 | MPU6050 IMU Sensor | stm32IMUsensorslib/MPU6050 IMU Sensor | R2026a+ | Track six-axis motion combining accelerometer and gyroscope from an InvenSense MPU6050 |
 | MPU9250 IMU Sensor | stm32IMUsensorslib/MPU9250 IMU Sensor | R2026a+ | Track nine-axis motion with accelerometer, gyroscope, and magnetometer from an InvenSense MPU9250 |
 | VL53L0X Time Of Flight Sensor | stm32IMUsensorslib/VL53L0X Time Of Flight Sensor | R2026a+ | Measure distance using a laser time-of-flight sensor for ranging up to two meters |
+| LIS3MDL Magnetometer Sensor | stm32l475vglib/LIS3MDL Magnetometer Sensor | R2026a+ | Measure magnetic field along X, Y, and Z axes and temperature from the LIS3MDL magnetometer, with per-axis data-freshness status. |

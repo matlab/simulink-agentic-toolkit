@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Mcal io
-description: AUTOSAR Microcontroller Abstraction Layer drivers for analog and digital I/O (7 blocks)
+description: AUTOSAR Microcontroller Abstraction Layer drivers for analog and digital I/O (8 blocks)
 tags: [toolbox-kb, embedded-coder-support-package-for-renesas-rh850-microcontrollers, mcal, abstraction layer, dio, adc, autosar]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Embedded Coder Support Package for Renesas RH850 Microcontrollers
 kb_folder: embedded-coder-support-package-for-renesas-rh850-microcontrollers
 category: mcal-io
-block_count: 7
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:21Z" }
+block_count: 8
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:03Z" }
 ---
 
 # Mcal io
@@ -28,3 +28,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:21Z" }
 | MCAL DIO Channel Write | rh850mcallib/MCAL DIO Channel Write | R2026a+ | Write a single digital I/O channel via the MCAL DIO driver — use for hardware-abstracted single-bit digital output. |
 | MCAL DIO Port Pins Read | rh850mcallib/MCAL DIO Port Pins Read | R2026a+ | Read all pins of a DIO port via the MCAL driver — use for port-wide digital input. |
 | MCAL DIO Port Pins Write | rh850mcallib/MCAL DIO Port Pins Write | R2026a+ | Write all pins of a DIO port via the MCAL driver — use for port-wide digital output. |
+| MCAL SPI | rh850mcallib/MCAL SPI | R2026b+ | Write data to and read data from an SPI device through the MCAL driver — use for SPI communication on Renesas RH850 microcontrollers |

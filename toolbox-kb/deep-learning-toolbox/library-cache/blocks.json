@@ -1,7 +1,7 @@
 {
   "libraryName": "Deep Learning Toolbox",
   "generatedAt": "2026-08-19T14:30:51",
-  "blockCount": 103,
+  "blockCount": 108,
   "blocks": [
     {
       "name": "Clipped ReLU Layer",
@@ -929,6 +929,51 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Grouped Convolution 2D Layer",
+      "referenceBlock": "dlconvfclib/Grouped Convolution 2D Layer",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Grouped Convolution 2D Layer",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Inverse Rescale-Symmetric",
+      "referenceBlock": "dlinputlayernormlib/Inverse Rescale-Symmetric",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Inverse Rescale-Symmetric",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Inverse Rescale-Zero-One",
+      "referenceBlock": "dlinputlayernormlib/Inverse Rescale-Zero-One",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Inverse Rescale-Zero-One",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Permute Layer",
+      "referenceBlock": "dlutilitylib/Permute Layer",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Permute Layer",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Reshape Layer",
+      "referenceBlock": "dlutilitylib/Reshape Layer",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Reshape Layer",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

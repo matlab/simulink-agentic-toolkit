@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Analog io
-description: "ADC, DAC, comparator, and sigma-delta analog interfaces (65 blocks)"
+description: "ADC, DAC, comparator, and sigma-delta analog interfaces (66 blocks)"
 tags: [toolbox-kb, c2000-microcontroller-blockset, adc, dac, comparator, analog, sdfm, cmpss]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: analog-io
-block_count: 65
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 66
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:01Z" }
 ---
 
 # Analog io
@@ -86,3 +86,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | CMPSS | c29H85xlib/CMPSS | R2026a+ | Configure the comparator subsystem (CMPSS) with DAC references — use for analog protection and windowed comparison. |
 | DAC | c29H85xlib/DAC | R2026a+ | Output an analog voltage via the on-chip DAC — use to generate reference or analog output signals. |
 | SDFM | c29H85xlib/SDFM | R2026a+ | Configure the Sigma-Delta Filter Module — use to interface isolated sigma-delta modulators for current/voltage sensing. |
+| ADC | c28E12xlib/ADC | R2026b+ | Read analog inputs via the on-chip ADC — use to sample sensor voltages and analog signals. |

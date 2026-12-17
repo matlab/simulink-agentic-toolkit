@@ -1,7 +1,7 @@
 {
   "libraryName": "Mixed-Signal Blockset",
   "generatedAt": "2026-08-19T14:31:01",
-  "blockCount": 45,
+  "blockCount": 52,
   "blocks": [
     {
       "name": "Flash ADC",
@@ -356,7 +356,7 @@
     },
     {
       "name": "Eye Measurement",
-      "referenceBlock": "msbUtilities/Eye Measurement",
+      "referenceBlock": "msbSharedMeasurement/Eye Measurement",
       "blockType": "EyeMeasurement",
       "description": "",
       "category": "",
@@ -406,6 +406,69 @@
       "description": "",
       "category": "",
       "maskType": "VariablePulseDelay",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "CT Integrator",
+      "referenceBlock": "msbAdcFoundation/CT Integrator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Continuous-Time Integrator",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DSM DAC",
+      "referenceBlock": "msbAdcFoundation/DSM DAC",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DAC",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Binary Weighted DAC",
+      "referenceBlock": "msbDacArchitectures/Binary Weighted DAC",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Binary Weighted DAC",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DAC AC Measurement",
+      "referenceBlock": "msbDacMeasurements/DAC AC Measurement",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DACACMeasurement",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DAC DC Measurement",
+      "referenceBlock": "msbDacMeasurements/DAC DC Measurement",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DACDCMeasurement",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DAC Testbench",
+      "referenceBlock": "msbDacMeasurements/DAC Testbench",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DACTestbench",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Segmented DAC",
+      "referenceBlock": "msbDacArchitectures/Segmented DAC",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Segmented DAC",
       "introducedIn": "2023a"
     }
   ],

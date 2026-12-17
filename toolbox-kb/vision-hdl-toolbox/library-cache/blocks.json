@@ -1,7 +1,7 @@
 {
   "libraryName": "Vision HDL Toolbox",
   "generatedAt": "2026-09-28T19:22:20",
-  "blockCount": 32,
+  "blockCount": 39,
   "blocks": [
     {
       "name": "Corner Detector",
@@ -386,6 +386,90 @@
       "pathCategory": "Utilities",
       "metadataQuality": "high",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "YOLO Postprocessing",
+      "referenceBlock": "visionhdldl/YOLO Postprocessing",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "YOLO Postprocessing",
+      "maskDescription": "Calculates bounding boxes and scores using deep learning network output for YOLO3 and YOLOv4 detectors imported from a MAT-file or a MATLAB function.",
+      "pathCategory": "DL Postprocessing",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FIL Frame To Pixels",
+      "referenceBlock": "visionhdlio/FIL Frame To Pixels",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FIL Frame To Pixels",
+      "maskDescription": "Convert full-frame video to pixel stream for FPGA-in-the-loop.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "FIL Pixels To Frame",
+      "referenceBlock": "visionhdlio/FIL Pixels To Frame",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FIL Pixels To Frame",
+      "maskDescription": "Convert pixel stream from FPGA-in-the-loop to full-frame video.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Frame To Pixels",
+      "referenceBlock": "visionhdlio/Frame To Pixels",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Frame To Pixels",
+      "maskDescription": "Converts a full frame image to pixel stream.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "From pixelcontrol",
+      "referenceBlock": "visionhdlio/From pixelcontrol",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "",
+      "metadataQuality": "low",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Pixels To Frame",
+      "referenceBlock": "visionhdlio/Pixels To Frame",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Pixels To Frame",
+      "maskDescription": "Converts pixel stream to frame.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "To pixelcontrol",
+      "referenceBlock": "visionhdlio/To pixelcontrol",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "",
+      "metadataQuality": "low",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

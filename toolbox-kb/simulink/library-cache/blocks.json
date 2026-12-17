@@ -1,7 +1,7 @@
 {
   "libraryName": "Simulink",
   "generatedAt": "2026-09-28T19:19:03",
-  "blockCount": 573,
+  "blockCount": 582,
   "blocks": [
     {
       "name": "Fixed-Point State-Space",
@@ -6878,6 +6878,114 @@
       "pathCategory": "User-Defined Functions",
       "metadataQuality": "high",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "DateTime Clock",
+      "referenceBlock": "simulink/DateTime/DateTime Clock",
+      "blockType": "DateTimeClock",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DateTime Data Type Converter",
+      "referenceBlock": "simulink/DateTime/DateTime Data Type Converter",
+      "blockType": "DateTimeDataTypeConverter",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DateTime Time Standard Converter",
+      "referenceBlock": "simulink/DateTime/DateTime Time Standard Converter",
+      "blockType": "DateTimeTimeStandardConverter",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DateTime to Calendar Time",
+      "referenceBlock": "simulink/DateTime/DateTime to Calendar Time",
+      "blockType": "DateTimeToCalendarTime",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DateTime to Formatted String",
+      "referenceBlock": "simulink/DateTime/DateTime to Formatted String",
+      "blockType": "DateTimeToFormattedString",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "From DateTime",
+      "referenceBlock": "simulink/DateTime/From DateTime",
+      "blockType": "FromDateTime",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "To DateTime",
+      "referenceBlock": "simulink/DateTime/To DateTime",
+      "blockType": "ToDateTime",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "DateTime",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Conditional Hold",
+      "referenceBlock": "simulink/Discrete/Conditional Hold",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Conditional Hold",
+      "maskDescription": "Hold the input signal u based on the hold signal h.\n- When the hold signal is false (0), the value of the output signal is the same as the current input signal.\n- When the hold signal is true (1), the block preserves the previously held output value.",
+      "pathCategory": "Discrete",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "MultiStateImage",
+      "referenceBlock": "simulink_hmi_customizable_blocks/MultiStateImage",
+      "blockType": "CustomWebBlock",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "maskDescription": "",
+      "pathCategory": "Dashboard/Customizable Blocks",
+      "metadataQuality": "medium",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

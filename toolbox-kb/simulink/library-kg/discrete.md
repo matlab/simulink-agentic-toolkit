@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Discrete
-description: "Discrete-time dynamics, delays, and filters (38 blocks)"
+description: "Discrete-time dynamics, delays, and filters (39 blocks)"
 tags: [toolbox-kb, simulink, discrete, delay, integrator, filter, memory, zero-order hold]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: discrete
-block_count: 38
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 39
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Discrete
@@ -59,3 +59,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Discrete Derivative | simulink/Quick Insert/Discrete/Discrete Derivative | R2023a+ | Discrete-time derivative of the input. This block only works with fixed sample rates. Do not use this block in subsystems with a non-periodic trigger. |
 | Repeating Sequence Interpolated | simulink/Sources/Repeating Sequence Interpolated | R2023a+ | Discrete time sequence is output, then repeated. Between data points, the specified lookup method is used to determine the output. |
 | Repeating Sequence Stair | simulink/Sources/Repeating Sequence Stair | R2023a+ | Discrete time sequence is output, then repeated. |
+| Conditional Hold | simulink/Discrete/Conditional Hold | R2026b+ | Hold the input signal u based on the hold signal h. - When the hold signal is false (0), the value of the output signal is the same as the current input signal. - When the hold signal is true (1), the block preserves the previously held output value. |

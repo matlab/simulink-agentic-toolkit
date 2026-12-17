@@ -1921,8 +1921,136 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "pneumatic",
+      "kind": "toolbox",
+      "library": "Simscape",
+      "kbFolder": "simscape",
+      "category": "pneumatic",
+      "hash": "18c1994926b644dd3c5e52c1b5b4650fcc0abc9ab002c394828ecb38663f35a2",
+      "fm": {
+        "title": "Pneumatic",
+        "description": "Simscape > Pneumatic (Pneumatic Elements, Pneumatic Sensors, Pneumatic Sources, Pneumatic Utilities) (18 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "simscape"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "Adiabatic Cup",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Adiabatic Cup",
+          "since": "R2023a+",
+          "intent": "The block models a thermal element with no thermal mass and perfect insulation. Use as an insulation for thermal ports to prevent heat exchange with the environment and to model an adiabatic process."
+        },
+        {
+          "block": "Constant Area Pneumatic Orifice",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Constant Area\nPneumatic Orifice",
+          "since": "R2023a+",
+          "intent": "The block models the flow rate of an ideal gas through a sharp-edged constant-area orifice. It is assumed that output heat flow is equal to input heat flow."
+        },
+        {
+          "block": "Constant Area Pneumatic Orifice (ISO 6358)",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Constant Area\nPneumatic Orifice\n(ISO 6358)",
+          "since": "R2023a+",
+          "intent": "The block models a fixed area pneumatic orifice. The model is based on the Sanville equation and conforms to ISO 6358 standard. The equation requires two parameters to characterize the orifice: the sonic conductance and the critical pressure ratio. The block offers the options to use the Cv coefficient (ANSI/(NFPA) T3--21.3-1990), the equivalent SI coefficient Kv, or effective area. It is assumed that output heat flow is equal to input heat flow."
+        },
+        {
+          "block": "Constant Volume Pneumatic Chamber",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Constant Volume\nPneumatic Chamber",
+          "since": "R2023a+",
+          "intent": "The block models a constant volume pneumatic chamber based on the ideal gas law and assuming constant specific heats. Port A is the pneumatic conserving port associated with the chamber inlet. Port H is a thermal conserving port associated with the thermal mass of gas in the chamber. The heat exchange with the chamber wall and further with the environment can be arranged through this port. The gas and heat flows are considered positive if they flow into the chamber."
+        },
+        {
+          "block": "Controlled Pneumatic Flow Rate Source",
+          "ref": "Pneumatic_lib/Pneumatic Sources/Controlled Pneumatic\nFlow Rate Source",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal compressor that maintains a mass flow rate equal to the numerical value presented at physical signal port F. The compressor adds no additional heat. The flow direction is positive from port A to port B."
+        },
+        {
+          "block": "Controlled Pneumatic Pressure Source",
+          "ref": "Pneumatic_lib/Pneumatic Sources/Controlled Pneumatic\nPressure Source",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal compressor that maintains a pressure difference equal to the numerical value presented at physical signal port P. The compressor adds no additional heat. A positive pressure difference presented at port P results in the pressure at port B being higher than the pressure at port A."
+        },
+        {
+          "block": "Gas Properties",
+          "ref": "Pneumatic_lib/Pneumatic Utilities/Gas Properties",
+          "since": "R2023a+",
+          "intent": "The block controls pneumatic domain properties for the attached pneumatic circuit."
+        },
+        {
+          "block": "Infinite Pneumatic Resistance",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Infinite Pneumatic\nResistance",
+          "since": "R2023a+",
+          "intent": "This component represents an infinite pneumatic resistance. When connecting two pneumatic nodes via this component, no gas or heat flows through it. The block can be used to set the initial pressure and/or temperature difference between two pneumatic nodes without affecting model equations."
+        },
+        {
+          "block": "Pneumatic Absolute Reference",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Pneumatic Absolute\nReference",
+          "since": "R2023a+",
+          "intent": "Pneumatic absolute reference. The conserving port A is at zero absolute pressure and temperature. Use this reference in conjunction with the Pneumatic Pressure & Temperature Sensor to measure absolute pressure and temperature."
+        },
+        {
+          "block": "Pneumatic Atmospheric Reference",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Pneumatic\nAtmospheric\nReference",
+          "since": "R2023a+",
+          "intent": "Pneumatic atmospheric reference. The conserving port A is at atmospheric pressure and temperature. Attach a Gas Properties component to the circuit to customize atmospheric pressure and temperature."
+        },
+        {
+          "block": "Pneumatic Flow Rate Source",
+          "ref": "Pneumatic_lib/Pneumatic Sources/Pneumatic Flow Rate\nSource",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal compressor that maintains a specified mass flow rate regardless of the pressure difference. The compressor adds no additional heat. The flow direction is positive from port A to port B."
+        },
+        {
+          "block": "Pneumatic Mass & Heat Flow Sensor",
+          "ref": "Pneumatic_lib/Pneumatic Sensors/Pneumatic Mass &\nHeat Flow Sensor",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal mass flow and heat flow sensor, that is, a device that converts mass flow rate and heat flow rate between the two pneumatic nodes into physical measurement signals G and Q. The sensor positive direction is from port A to port B."
+        },
+        {
+          "block": "Pneumatic Piston Chamber",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Pneumatic Piston\nChamber",
+          "since": "R2023a+",
+          "intent": "The block models a pneumatic piston chamber based on the ideal gas law and assuming constant specific heats. The model is primarily intended to be used as a building block for pneumatic translational actuators. The piston can develop force in one direction only and the direction is set by the parameter Chamber orientation. The piston generates force in a positive direction if Chamber orientation = 1 and in a negative direction if Chamber orientation = 2. Port A is the gaseous conserving port associated with the chamber inlet. Port H is the thermal conserving port through which heat exchange with the environment takes place. Ports C and R are the mechanical translational ports associated with the reference and piston respectively."
+        },
+        {
+          "block": "Pneumatic Pressure & Temperature Sensor",
+          "ref": "Pneumatic_lib/Pneumatic Sensors/Pneumatic Pressure &\nTemperature Sensor",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal pressure and temperature sensor, that is, a device that converts pressure differential and temperature differential measured between two pneumatic ports into physical measurement signals P and T. The sensor returns a positive pressure if the pressure at port A is greater than the pressure at port B. Similarly, the sensor returns a positive temperature if the temperature at port A is greater than the temperature at port B."
+        },
+        {
+          "block": "Pneumatic Pressure Source",
+          "ref": "Pneumatic_lib/Pneumatic Sources/Pneumatic Pressure\nSource",
+          "since": "R2023a+",
+          "intent": "The block represents an ideal compressor that maintains a specified pressure difference regardless of the flow rate. The compressor adds no additional heat. A positive pressure difference results in the pressure at port B being higher than the pressure at port A."
+        },
+        {
+          "block": "Pneumatic Resistive Tube",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Pneumatic Resistive\nTube",
+          "since": "R2023a+",
+          "intent": "The block models the pressure loss and heat added in a short section of circular pipe due to flow resistance. To account for local resistances such as bends, fittings, inlet and outlet losses, and so on, all the resistances are converted into their equivalent lengths, and then the total length of all the resistances is added to the pipe geometrical length. The added heat due to the friction is typically very small, and is neglected."
+        },
+        {
+          "block": "Rotary Pneumatic Piston Chamber",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Rotary Pneumatic\nPiston Chamber",
+          "since": "R2023a+",
+          "intent": "The block models a pneumatic rotary piston chamber based on the ideal gas law and assuming constant specific heats. The model is primarily intended to be used as a building block for rotary vane actuators. The rotary piston can develop torque in one direction only and the direction is set by the parameter Chamber orientation. The piston generates torque in a positive direction if Chamber orientation = 1 and in a negative direction if Chamber orientation = 2. Port A is the pneumatic conserving port associated with the chamber inlet. Port H is the thermal conserving port associated with the thermal mass of gas in the chamber. The convective heat exchange between the gas and the chamber wall can be arrange through this port. Ports C and R are the mechanical rotational ports associated with the piston clamping structure and output shaft respectively."
+        },
+        {
+          "block": "Variable Area Pneumatic Orifice",
+          "ref": "Pneumatic_lib/Pneumatic Elements/Variable Area\nPneumatic Orifice",
+          "since": "R2023a+",
+          "intent": "The block models the flow rate of an ideal gas through a sharp-edged variable-area orifice. It is assumed that output heat flow is equal to input heat flow. The area of the orifice is set by the value of the input physical signal AR, and is internally limited to be greater than the Minimum area parameter."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-12-03T10:55:54",
-  "generatedAtDatenum": 740319.45549151592
+  "generatedAt": "2026-12-14T18:25:50",
+  "generatedAtDatenum": 740330.76794925926
 }

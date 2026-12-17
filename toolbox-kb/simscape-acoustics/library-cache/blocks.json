@@ -1,7 +1,7 @@
 {
   "libraryName": "Simscape Acoustics",
   "generatedAt": "2026-08-19T14:31:10",
-  "blockCount": 30,
+  "blockCount": 39,
   "blocks": [
     {
       "name": "Variable Acoustic Resistance",
@@ -272,6 +272,87 @@
       "category": "",
       "maskType": "Mechanical to\nAcoustic Converter",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Acoustic Compliance",
+      "referenceBlock": "acoustic_lib/Acoustic Elements/Acoustic Compliance",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Compliance",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Inertance",
+      "referenceBlock": "acoustic_lib/Acoustic Elements/Acoustic Inertance",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Inertance",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Reference",
+      "referenceBlock": "acoustic_lib/Acoustic Elements/Acoustic Reference",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Reference",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Resistance",
+      "referenceBlock": "acoustic_lib/Acoustic Elements/Acoustic Resistance",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Resistance",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Switch",
+      "referenceBlock": "acoustic_lib/Acoustic Elements/Acoustic Switch",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Switch",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Pressure Sensor",
+      "referenceBlock": "acoustic_lib/Acoustic Sensors/Pressure Sensor",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Pressure Sensor",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Pressure Source",
+      "referenceBlock": "acoustic_lib/Acoustic Sources/Pressure Source",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Pressure Source",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Transformer",
+      "referenceBlock": "acoustic_lib/Transformers/Acoustic Transformer",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Transformer",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Acoustic Properties",
+      "referenceBlock": "acoustic_lib/Utilities/Acoustic Properties",
+      "blockType": "SimscapeBlock",
+      "description": "",
+      "category": "",
+      "maskType": "Acoustic Properties",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

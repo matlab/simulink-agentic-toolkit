@@ -6,10 +6,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "analog-io",
-      "hash": "eb8aefdd0a3d27e747636586ef80fb862f8d073feed7b2880c6e33541952e820",
+      "hash": "92d2fd43f1f9c8cdeed4a66e9a8616db8d2d75687525a6cab54f759d5ee924c1",
       "fm": {
         "title": "Analog io",
-        "description": "ADC, DAC, comparator, and sigma-delta analog interfaces (65 blocks)",
+        "description": "ADC, DAC, comparator, and sigma-delta analog interfaces (66 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -412,6 +412,12 @@
           "ref": "c29H85xlib/SDFM",
           "since": "R2026a+",
           "intent": "Configure the Sigma-Delta Filter Module — use to interface isolated sigma-delta modulators for current/voltage sensing."
+        },
+        {
+          "block": "ADC",
+          "ref": "c28E12xlib/ADC",
+          "since": "R2026b+",
+          "intent": "Read analog inputs via the on-chip ADC — use to sample sensor voltages and analog signals."
         }
       ],
       "conflict": []
@@ -1085,10 +1091,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "digital-io",
-      "hash": "6d1f7b15cde62e1be7ac0a3e84a7f8b17f8294343dd78b1fa847fd692b438aec",
+      "hash": "b0e4d4fbb29dd4d4380bff6975d908c14431ab8b29f971c86ff12e06008b544d",
       "fm": {
         "title": "Digital io",
-        "description": "GPIO digital input/output (68 blocks)",
+        "description": "GPIO digital input/output (70 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -1507,6 +1513,18 @@
           "ref": "c2000lib/Scheduling/Hardware Profiler",
           "since": "R2024b+",
           "intent": "Profiles functions using GPIO, ERAD or Timer measurement modes. GPIO: Selected pin is set and cleared before and after the execution of the downstream function-call subsystem. ERAD: The duration between the start and end of execution of the downstream function-call subsystem is measured. Timer: Timer 2 count is read before and after the execution of the downstream function-call subsystem. The difference between these timer reads is computed."
+        },
+        {
+          "block": "Digital Input",
+          "ref": "c28E12xlib/Digital Input",
+          "since": "R2026b+",
+          "intent": "Read the state of a digital (GPIO) input pin — use to sense external logic levels or switches."
+        },
+        {
+          "block": "Digital Output",
+          "ref": "c28E12xlib/Digital Output",
+          "since": "R2026b+",
+          "intent": "Set the state of a digital (GPIO) output pin — use to drive external logic, LEDs, or enables."
         }
       ],
       "conflict": []
@@ -1601,10 +1619,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "library",
-      "hash": "5f453c1e4140a8bcb6f111914983cac6a70c651ca62ea6f9a2065515aaca09d5",
+      "hash": "518b54552232f2d0167bd9c2827b871762a736efa7f0c4dbbc930a84954c391e",
       "fm": {
         "title": "Library",
-        "description": "Library entry points and device families (31 blocks)",
+        "description": "Library entry points and device families (32 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -1801,6 +1819,12 @@
           "ref": "tiiqmathlib/Blockset Name2",
           "since": "R2023a+",
           "intent": "Top-level entry point for the C2000 Microcontroller Blockset library — browse here to find peripheral, scheduling, and communication blocks."
+        },
+        {
+          "block": "Blockset Name2",
+          "ref": "c28E12xlib/Blockset Name2",
+          "since": "R2026b+",
+          "intent": "Top-level entry point for the C2000 Microcontroller Blockset library — browse here to find peripheral, scheduling, and communication blocks."
         }
       ],
       "conflict": []
@@ -1961,10 +1985,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "pwm-capture",
-      "hash": "c77b4d66bb04ba1289d668c8fe01615bfdaf2290c48c0d0c3c53374ef7b876c6",
+      "hash": "2d53d0a132bc064218d2006eb9517a0850fc35bea217e00ca6781c255a9ad3e3",
       "fm": {
         "title": "Pwm capture",
-        "description": "PWM generation and pulse/encoder capture (66 blocks)",
+        "description": "PWM generation and pulse/encoder capture (69 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -2373,6 +2397,24 @@
           "ref": "c29H85xlib/eQEP",
           "since": "R2026a+",
           "intent": "Decode a quadrature encoder (enhanced QEP) — use to measure position and speed from an encoder."
+        },
+        {
+          "block": "MCPWM",
+          "ref": "c28E12xlib/MCPWM",
+          "since": "R2026b+",
+          "intent": "Generate PWM signals on output pins with the MCPWM peripheral of F28E12x C2000 processors — use for motor or power-converter switching on F28E12x targets"
+        },
+        {
+          "block": "eCAP",
+          "ref": "c28E12xlib/eCAP",
+          "since": "R2026b+",
+          "intent": "Capture the timing of input pulse edges (enhanced Capture) — use to measure period, frequency, or duty cycle."
+        },
+        {
+          "block": "eQEP",
+          "ref": "c28E12xlib/eQEP",
+          "since": "R2026b+",
+          "intent": "Decode a quadrature encoder (enhanced QEP) — use to measure position and speed from an encoder."
         }
       ],
       "conflict": []
@@ -2383,10 +2425,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "scheduling",
-      "hash": "c1dbc5f6b24f29f69603461a807ed35b2cd7307e248d29e21f585508c9f8f965",
+      "hash": "dc8bbc9da66a7221bc07dd2d69272e18033162be86aee42268b84d48b4cc1dee",
       "fm": {
         "title": "Scheduling",
-        "description": "Interrupts, tasks, watchdog, and scheduling (52 blocks)",
+        "description": "Interrupts, tasks, watchdog, and scheduling (54 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -2711,6 +2753,18 @@
           "ref": "c2000lib/Scheduling/Task Manager",
           "since": "R2023a+",
           "intent": "Configure and schedule model tasks on the target — use to define task rates and priorities."
+        },
+        {
+          "block": "Software Interrupt Trigger",
+          "ref": "c28E12xlib/Software Interrupt Trigger",
+          "since": "R2026b+",
+          "intent": "Trigger a software interrupt in the generated code — use to schedule a task via an ISR."
+        },
+        {
+          "block": "Watchdog",
+          "ref": "c28E12xlib/Watchdog",
+          "since": "R2026b+",
+          "intent": "Configure and service the watchdog timer — use to reset the MCU if software hangs."
         }
       ],
       "conflict": []
@@ -2788,10 +2842,10 @@
       "library": "C2000 Microcontroller Blockset",
       "kbFolder": "c2000-microcontroller-blockset",
       "category": "serial-comm",
-      "hash": "dd38cf13ef5ce96170f6ee83931730fa6fc3952532ce0966b4d185e386c65d3a",
+      "hash": "df389192261906df954166c296c5554ba665519d22611b8da51ee895d3664e83",
       "fm": {
         "title": "Serial comm",
-        "description": "SPI, I2C, SCI/UART, and host serial communication (164 blocks)",
+        "description": "SPI, I2C, SCI/UART, and host serial communication (171 blocks)",
         "tags": [
           "toolbox-kb",
           "c2000-microcontroller-blockset",
@@ -3787,11 +3841,53 @@
           "ref": "c2000lib/Test Bench Blocks/Serial Send",
           "since": "R2023a+",
           "intent": "Send data over the host serial port — use to stream data to the connected host PC."
+        },
+        {
+          "block": "I2C Receive",
+          "ref": "c28E12xlib/I2C Receive",
+          "since": "R2026b+",
+          "intent": "Read data from a device on the I2C bus — use to acquire data from I2C sensors or peripherals."
+        },
+        {
+          "block": "I2C Transmit",
+          "ref": "c28E12xlib/I2C Transmit",
+          "since": "R2026b+",
+          "intent": "Write data to a device on the I2C bus — use to configure or send data to I2C peripherals."
+        },
+        {
+          "block": "SCI Receive",
+          "ref": "c28E12xlib/SCI Receive",
+          "since": "R2026b+",
+          "intent": "Receive serial data over the SCI (UART) port — use to read data from a host or serial device."
+        },
+        {
+          "block": "SCI Transmit",
+          "ref": "c28E12xlib/SCI Transmit",
+          "since": "R2026b+",
+          "intent": "Send serial data over the SCI (UART) port — use to transmit data to a host or serial device."
+        },
+        {
+          "block": "SPI Controller Transfer",
+          "ref": "c28E12xlib/SPI Controller Transfer",
+          "since": "R2026b+",
+          "intent": "Perform a full-duplex SPI transfer as controller (master) — use to exchange data with an SPI peripheral in one transaction."
+        },
+        {
+          "block": "SPI Receive",
+          "ref": "c28E12xlib/SPI Receive",
+          "since": "R2026b+",
+          "intent": "Read data received over the SPI bus — use to acquire data from SPI peripherals."
+        },
+        {
+          "block": "SPI Transmit",
+          "ref": "c28E12xlib/SPI Transmit",
+          "since": "R2026b+",
+          "intent": "Send data over the SPI bus — use to write to SPI peripherals."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:15",
-  "generatedAtDatenum": 740309.99531620368
+  "generatedAt": "2026-12-14T01:03:02",
+  "generatedAtDatenum": 740330.0437752431
 }

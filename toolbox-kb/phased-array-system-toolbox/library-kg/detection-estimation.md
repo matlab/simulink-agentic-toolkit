@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Detection estimation
-description: "Target detection, matched filtering, CFAR, and range-Doppler processing (15 blocks)"
+description: "Target detection, matched filtering, CFAR, and range-Doppler processing (16 blocks)"
 tags: [toolbox-kb, phased-array-system-toolbox, detection, CFAR, matched-filter, range, Doppler, SNR]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Phased Array System Toolbox
 kb_folder: phased-array-system-toolbox
 category: detection-estimation
-block_count: 15
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
+block_count: 16
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:05Z" }
 ---
 
 # Detection estimation
@@ -36,3 +36,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
 | Range Response | phaseddetectlib/Range Response | R2023a+ | Compute range response from time-domain pulse data via matched filtering or dechirp |
 | Stretch Processor | phaseddetectlib/Stretch Processor | R2023a+ | Process dechirped wideband signals to extract range information via spectral analysis |
 | Time Varying Gain | phaseddetectlib/Time Varying Gain | R2023a+ | Apply range-dependent gain to compensate for propagation loss in received radar signals |
+| Covariance Estimator | phaseddetectlib/Covariance Estimator | R2026b+ | Estimate a covariance matrix from input snapshots, with optional robust estimation, streaming updates, and diagonal loading — use as an input to adaptive beamforming or detection |

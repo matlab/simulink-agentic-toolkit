@@ -1,7 +1,7 @@
 {
   "libraryName": "AUTOSAR Blockset",
   "generatedAt": "2026-09-28T19:10:21",
-  "blockCount": 22,
+  "blockCount": 23,
   "blocks": [
     {
       "name": "Event Receive",
@@ -266,6 +266,18 @@
       "pathCategory": "Classic Platform/Signal Routing",
       "metadataQuality": "medium",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Cuboid Using Prelookup",
+      "referenceBlock": "autosarlibiflifx/Cuboid Using Prelookup",
+      "blockType": "Interpolation_n-D",
+      "description": "",
+      "category": "",
+      "maskType": "Cuboid Using Prelookup",
+      "maskDescription": "Interpolate a 3-D (three-dimensional) table using pre-calculated indices and fraction values obtained from Prelookup blocks for each corresponding dimension.\n\nWhen you select the AUTOSAR 4.x Code Replacement Library (CRL) for the model, the generated code for this block is replaced by the AUTOSAR library routine indicated by block property \"Targeted Routine\".",
+      "pathCategory": "Classic Platform/Library Routines/Interpolation",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

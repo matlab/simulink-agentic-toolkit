@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Idealized baseband
-description: "System-level idealized baseband RF blocks with gain, noise, and nonlinearity (10 blocks)"
+description: "System-level idealized baseband RF blocks with gain, noise, and nonlinearity (11 blocks)"
 tags: [toolbox-kb, rf-blockset, idealized baseband]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: RF Blockset
 kb_folder: rf-blockset
 category: idealized-baseband
-block_count: 10
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
+block_count: 11
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:05Z" }
 ---
 
 # Idealized baseband
@@ -31,3 +31,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
 | Power Amplifier | rfmathmodels2/Power Amplifier | R2023a+ | Idealized baseband power amplifier with nonlinearity and memory effects — use to model PA distortion (AM/AM, AM/PM) at system level. |
 | Sparameters | rfmathmodels2/Sparameters | R2023a+ | Model a component from its S-parameter data in idealized baseband — use to insert measured or simulated frequency-domain behavior into an RF chain. |
 | RF Budget | rfmathmodels2/RF Budget | R2025a+ | Compute RF budget results for A chain of 2-port elements. |
+| Balun | simrfV2elements/Balun | R2026b+ | Model a balanced-to-unbalanced conversion circuit — use for connecting differential and single-ended RF circuit sections |

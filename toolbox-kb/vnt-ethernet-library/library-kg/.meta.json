@@ -6,10 +6,10 @@
       "library": "VNT Ethernet Library",
       "kbFolder": "vnt-ethernet-library",
       "category": "automotive-ethernet",
-      "hash": "d84301788898b25c54e73b1cf1b6a0eb1326884837c4fbdad0cde7714a26adff",
+      "hash": "ff8c2802614ff64d9dc5292d52d1739804cd17c4ca473c6a37832340c9734c82",
       "fm": {
         "title": "Automotive ethernet",
-        "description": "Automotive Ethernet communication and AUTOSAR signal packing (1 blocks)",
+        "description": "Automotive Ethernet communication and AUTOSAR signal packing (7 blocks)",
         "tags": [
           "toolbox-kb",
           "vnt-ethernet-library",
@@ -27,11 +27,47 @@
           "ref": "ethernetblkslib/Automotive Ethernet ECU Interface",
           "since": "R2023a+",
           "intent": "Interface a Simulink model as an automotive Ethernet ECU — use for simulating SOME/IP or DoIP communication endpoints in vehicle network models"
+        },
+        {
+          "block": "Automotive Ethernet AsyncIO Port Interface",
+          "ref": "ethernetblkslib/Automotive Ethernet AsyncIO Port Interface",
+          "since": "R2026b+",
+          "intent": "Transmit and receive Automotive Ethernet frames over a selected Ethernet port — use for connecting a Simulink model to Automotive Ethernet interface hardware"
+        },
+        {
+          "block": "TLV Pack",
+          "ref": "ethernetblkslib/TLV Pack",
+          "since": "R2026b+",
+          "intent": "Pack a type and value into a type-length-value (TLV) byte stream — use for building TLV-encoded Ethernet payloads"
+        },
+        {
+          "block": "TLV Unpack",
+          "ref": "ethernetblkslib/TLV Unpack",
+          "since": "R2026b+",
+          "intent": "Split a type-length-value (TLV) byte stream into its type, length, and value — use for decoding TLV-encoded Ethernet payloads"
+        },
+        {
+          "block": "lwIP Network Interface",
+          "ref": "ethernetblkslib/lwIP Network Interface",
+          "since": "R2026b+",
+          "intent": "Run an lwIP TCP/IP network interface with configurable MAC, VLAN, IP address, protocol, and port — use for sending and receiving IP traffic over Automotive Ethernet"
+        },
+        {
+          "block": "ISignalIPduToSystemSignals",
+          "ref": "ethernetblkslib/ISignalIPduToSystemSignals",
+          "since": "R2026b+",
+          "intent": "Unpack an ISignalIPdu byte payload into its system signals as a bus — use for decoding PDUs received over Automotive Ethernet"
+        },
+        {
+          "block": "SystemSignalsToISignalIPdu",
+          "ref": "ethernetblkslib/SystemSignalsToISignalIPdu",
+          "since": "R2026b+",
+          "intent": "Pack system signals from a bus into an ISignalIPdu byte payload — use for building PDUs to send over Automotive Ethernet"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:33",
-  "generatedAtDatenum": 740309.995532199
+  "generatedAt": "2026-12-14T01:03:09",
+  "generatedAtDatenum": 740330.04385768517
 }

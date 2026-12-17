@@ -696,10 +696,10 @@
       "library": "Communications Toolbox",
       "kbFolder": "communications-toolbox",
       "category": "modulation",
-      "hash": "f35f051ca610321718ccbcfa4189e88c81665c20a9bd2a6f52e805df48e8728f",
+      "hash": "ece18ed1dcac09cfcb8fddff5724881e3f2fa929d7afc38e8eb50a882ee43c54",
       "fm": {
         "title": "Modulation",
-        "description": "Analog and digital baseband modulators/demodulators (48 blocks)",
+        "description": "Analog and digital baseband modulators/demodulators (54 blocks)",
         "tags": [
           "toolbox-kb",
           "communications-toolbox",
@@ -1001,6 +1001,42 @@
           "ref": "commdigbbndtcm2/Rectangular QAM TCM Encoder",
           "since": "R2023a+",
           "intent": "Convolutionally encode binary data and modulate using the quadrature amplitude modulation method. The Trellis structure parameter must be a valid MATLAB trellis structure. To check if a structure is a valid trellis structure, use the istrellis function in MATLAB."
+        },
+        {
+          "block": "General QAM Demodulator Baseband",
+          "ref": "commdigbbndam3/General QAM\nDemodulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Demodulate the input signal using the quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. When you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation. When you set the 'Output type' parameter to 'Bit', the size of signal constellation must be an integer power of two and the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio Decision types are of the same data type as the input values."
+        },
+        {
+          "block": "General QAM Modulator Baseband",
+          "ref": "commdigbbndam3/General QAM\nModulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Modulate the input signal using the quadrature amplitude modulation method. This block accepts a scalar or column vector input signal."
+        },
+        {
+          "block": "M-PAM Demodulator Baseband",
+          "ref": "commdigbbndam3/M-PAM\nDemodulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Demodulate the input signal using the pulse amplitude modulation method. This block accepts a scalar or column vector input signal. The output signal can be either bits or integers. When you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol."
+        },
+        {
+          "block": "M-PAM Modulator Baseband",
+          "ref": "commdigbbndam3/M-PAM\nModulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Modulate the input signal using the pulse amplitude modulation method. This block accepts a scalar or column vector input signal. The input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol."
+        },
+        {
+          "block": "Rectangular QAM Demodulator Baseband",
+          "ref": "commdigbbndam3/Rectangular QAM\nDemodulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Demodulate the input signal using the rectangular quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. When you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation. When you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio decision types are of the same data type as the input values."
+        },
+        {
+          "block": "Rectangular QAM Modulator Baseband",
+          "ref": "commdigbbndam3/Rectangular QAM\nModulator\nBaseband",
+          "since": "R2023a+",
+          "intent": "Modulate the input signal using the rectangular quadrature amplitude modulation method. This block accepts a scalar or column vector input signal. The input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol."
         }
       ],
       "conflict": []
@@ -1011,10 +1047,10 @@
       "library": "Communications Toolbox",
       "kbFolder": "communications-toolbox",
       "category": "rf-impairments",
-      "hash": "abd65fd74466d75730a67599ee2bf48f4c801b72f7b90fa4a8e6a23c7f9591af",
+      "hash": "ee02b5ae6047aa793f2107a93113709c780b1f11b9bf77383efb78eb1bdb0e9f",
       "fm": {
         "title": "Rf impairments",
-        "description": "RF impairment models and their correction (13 blocks)",
+        "description": "RF impairment models and their correction (16 blocks)",
         "tags": [
           "toolbox-kb",
           "communications-toolbox",
@@ -1108,6 +1144,24 @@
           "ref": "commrflib2/Sample-Rate Match",
           "since": "R2023a+",
           "intent": "Upsample the input signals with different sample rates to a common output sample rate."
+        },
+        {
+          "block": "I/Q Compensator Coefficient to Imbalance",
+          "ref": "commrfcorlib/I//Q Compensator\nCoefficient to Imbalance",
+          "since": "R2023a+",
+          "intent": "Convert I/Q imbalance compensator coefficient into amplitude imbalance (dB) and phase imbalance (deg)."
+        },
+        {
+          "block": "I/Q Imbalance",
+          "ref": "commrflib2/I//Q\nImbalance",
+          "since": "R2023a+",
+          "intent": "Apply an imbalance to the in-phase and quadrature components of a complex baseband signal. This block accepts a scalar or column vector input signal."
+        },
+        {
+          "block": "I/Q Imbalance to Compensator Coefficient",
+          "ref": "commrfcorlib/I//Q Imbalance to\nCompensator Coefficient",
+          "since": "R2023a+",
+          "intent": "Convert amplitude imbalance (dB) and phase imbalance (deg) into I/Q imbalance compensator coefficient."
         }
       ],
       "conflict": []
@@ -1118,10 +1172,10 @@
       "library": "Communications Toolbox",
       "kbFolder": "communications-toolbox",
       "category": "synchronization",
-      "hash": "7ce71b8635fbc9062cbe49837281ff25381ec413c45cb719b159b0521b6ce5c5",
+      "hash": "0d13931c813f6de083d05a3d9e73145efe0c2ac2f489d2125f7fa7ac08d46ad7",
       "fm": {
         "title": "Synchronization",
-        "description": "Carrier, symbol, and frame synchronization (5 blocks)",
+        "description": "Carrier, symbol, and frame synchronization (6 blocks)",
         "tags": [
           "toolbox-kb",
           "communications-toolbox",
@@ -1130,7 +1184,7 @@
           "symbol synchronizer",
           "preamble"
         ],
-        "status": "stable"
+        "status": "draft"
       },
       "rows": [
         {
@@ -1162,6 +1216,12 @@
           "ref": "commsync2/Symbol Synchronizer",
           "since": "R2023a+",
           "intent": "Recover symbol timing and produce one sample per symbol — use for timing recovery at the receiver."
+        },
+        {
+          "block": "Discrete-Time VCO",
+          "ref": "commsynccomp2/Discrete-Time\nVCO",
+          "since": "R2023a+",
+          "intent": "Generate a discrete-time output signal whose frequency changes in response to the amplitude variations of the input signal. The input signal must be a scalar."
         }
       ],
       "conflict": []
@@ -1350,6 +1410,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:15",
-  "generatedAtDatenum": 740309.99532310187
+  "generatedAt": "2026-12-14T18:54:08",
+  "generatedAtDatenum": 740330.78759935184
 }

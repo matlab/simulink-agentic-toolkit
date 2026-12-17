@@ -50,6 +50,7 @@ Skills for authoring custom Model Advisor checks and running compliance reviews 
 | `simulink-explain-missing-coverage` | Explain why Simulink Coverage objectives went uncovered — separate provably-dead outcomes (SLDV) from reachable-but-untested ones, trace each to its controllable inputs (Model Slicer), and recommend a test, filter, or design review (requires Simulink Coverage, Design Verifier, Simulink Check) |
 | `design-verifier-fix-incompatibility` | Make a Simulink model compatible with Simulink Design Verifier — diagnose incompatibilities, apply fixes to a copy, and optionally verify consistency (requires Simulink Design Verifier) |
 | `simulink-test-model` | Test Simulink models via two paths — ephemeral Gherkin-based tests (`model_test`) for quick validation, or persistent Simulink Test cases authored from requirements or behavioral specs |
+| `simulink-author-test-inputs` | Author input signals for Simulink Test cases (constants, waveforms, phased profiles, CSV logs, reactive Test Sequences), then attach and map them to the test case and check by simulation that they reach the behavior under test (requires Simulink Test) |
 
 ### [Simulink Simulation](simulink-simulation/)
 
@@ -85,6 +86,7 @@ Skills for code generation
 | `simulink-convert-to-single-precision` | Convert a double-precision Simulink system or subsystem to single precision (requires Fixed-Point Designer) |
 | `simulink-code-inspector-check-compatibility` | Verify Simulink model compatibility with SLCI code inspection and fix incompatibilities (requires Simulink Code Inspector) |
 | `simulink-code-inspector-trace-inspection-failure` | Trace SLCI code inspection failures to root-cause incompatibilities or known limitations (requires Simulink Code Inspector) |
+| `simulink-code-inspector-reduce-model` | Reduce a Simulink model to a minimal, compilable reproduction of SLCI inspection failures for debugging and bug reports (requires Simulink Code Inspector) |
 
 ### [Code Verification](code-verification/)
 
@@ -148,6 +150,7 @@ Author the appearance of custom Simulink blocks, such as dynamic SVG block icons
 | Skill | Description |
 |-------|---------------------------|
 | `simulink-create-block-icon` | Create and register dynamic SVG icons on Simulink blocks — visibility conditions, live text, equations, shaped frames, first-fit sizing, resize behavior, and port labels, authored the MathWorks-recommended IconEditor way and editable in the IconEditor |
+| `simulink-author-audit-mask` | Create, modify, audit, and debug Simulink block masks — parameters (including custom tables), dialog layouts, callbacks, mask initialization, constraints, promotion, self-modifiable and variant masks, and tunability in generated code; review a mask against audit rules with severity and fix |
 
 ---
 

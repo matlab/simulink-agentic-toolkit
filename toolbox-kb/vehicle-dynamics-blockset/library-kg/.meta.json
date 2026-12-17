@@ -478,8 +478,319 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "brakes",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "brakes",
+      "hash": "b245beb05a7327ac834703a127d83d4df409aa37b0bf2a12759785d58ac3920f",
+      "fm": {
+        "title": "Brakes",
+        "description": "Brake actuators and anti-lock brake system controllers (2 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "brake",
+          "abs",
+          "anti-lock",
+          "friction"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Anti-Lock Brake System",
+          "ref": "autolibsharedabs/Anti-Lock Brake System",
+          "since": "R2025a+",
+          "intent": "Compute normalized brake control from driver commands and vehicle and wheel states to prevent wheel lock-up during braking"
+        },
+        {
+          "block": "Rotational Brake",
+          "ref": "autolibsharedcoupling/Rotational Brake",
+          "since": "R2024b+",
+          "intent": "Model a rotational friction brake actuator with disc, drum, mapped, or external maximum torque modes"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "steering",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "steering",
+      "hash": "6be664a0f6c95315f812d72d644d4bc85a0855a41b894585a657c8f9c8816cae",
+      "fm": {
+        "title": "Steering",
+        "description": "Kinematic, mapped, and dynamic steering system models (3 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "steering",
+          "ackerman",
+          "rack and pinion",
+          "wheel angle"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Kinematic Steering",
+          "ref": "vehdynlibsteering/Kinematic Steering",
+          "since": "R2023a+",
+          "intent": "Compute wheel steer angles from a kinematic steering model configured as ideal Ackerman, rack-and-pinion, or parallel steering"
+        },
+        {
+          "block": "Mapped Steering",
+          "ref": "vehdynlibsteering/Mapped Steering",
+          "since": "R2023a+",
+          "intent": "Compute wheel steer angles from lookup tables using a mapped steering model with a speed-dependent option"
+        },
+        {
+          "block": "Steering System",
+          "ref": "vehdynlibsteering/Steering System",
+          "since": "R2023a+",
+          "intent": "Model dynamic steering with Ackermann or rack-and-pinion mechanisms, steering shaft, and input options"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "suspensions",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "suspensions",
+      "hash": "5e8a43b06fe14c7adb7be57dfd322d5b3ee3c214c9f54cda445917eee3a5dde6",
+      "fm": {
+        "title": "Suspensions",
+        "description": "Independent and solid axle vehicle suspension models (10 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "suspension",
+          "solid axle",
+          "independent",
+          "spring",
+          "kinematics and compliance"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Independent Suspension - Air Spring",
+          "ref": "vehdynlibsuspension/Independent Suspension - Air Spring",
+          "since": "R2023b+",
+          "intent": "Model an air spring independent vehicle suspension for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Independent Suspension - Double Wishbone",
+          "ref": "vehdynlibsuspension/Independent Suspension - Double Wishbone",
+          "since": "R2023a+",
+          "intent": "Model a double wishbone independent vehicle suspension for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Independent Suspension - K and C",
+          "ref": "vehdynlibsuspension/Independent Suspension - K and C",
+          "since": "R2023a+",
+          "intent": "Model a two-axle kinematics and compliance independent suspension parameterized from shock, bounce, roll, and compliance tests"
+        },
+        {
+          "block": "Independent Suspension - MacPherson",
+          "ref": "vehdynlibsuspension/Independent Suspension - MacPherson",
+          "since": "R2023a+",
+          "intent": "Model a MacPherson independent vehicle suspension for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Independent Suspension - Mapped",
+          "ref": "vehdynlibsuspension/Independent Suspension - Mapped",
+          "since": "R2023a+",
+          "intent": "Model a mapped independent vehicle suspension for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Solid Axle Suspension",
+          "ref": "vehdynlibsuspension/Solid Axle Suspension",
+          "since": "R2023a+",
+          "intent": "Model a solid axle vehicle suspension for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Solid Axle Suspension - Air Spring",
+          "ref": "vehdynlibsuspension/Solid Axle Suspension - Air Spring",
+          "since": "R2023b+",
+          "intent": "Model a solid axle vehicle suspension with air springs for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Solid Axle Suspension - Coil Spring",
+          "ref": "vehdynlibsuspension/Solid Axle Suspension - Coil Spring",
+          "since": "R2023a+",
+          "intent": "Model a solid axle vehicle suspension with coil springs for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Solid Axle Suspension - Leaf Spring",
+          "ref": "vehdynlibsuspension/Solid Axle Suspension - Leaf Spring",
+          "since": "R2023a+",
+          "intent": "Model a solid axle vehicle suspension with leaf springs for multiple axles and multiple wheels per axle"
+        },
+        {
+          "block": "Solid Axle Suspension - Mapped",
+          "ref": "vehdynlibsuspension/Solid Axle Suspension - Mapped",
+          "since": "R2023a+",
+          "intent": "Model a mapped solid axle vehicle suspension for multiple axles and multiple wheels per axle"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "vehicle-body",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "vehicle-body",
+      "hash": "09ce8449de884fa4d7f5939341eb01f409c93ea3491c3cd7127b015945e4790d",
+      "fm": {
+        "title": "Vehicle body",
+        "description": "Rigid vehicle and trailer body 3DOF and 6DOF equations of motion (5 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "vehicle body",
+          "trailer",
+          "3dof",
+          "6dof",
+          "yaw",
+          "equations of motion"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Trailer Body 3DOF",
+          "ref": "vehdynlibeom/Trailer Body 3DOF",
+          "since": "R2023a+",
+          "intent": "Model a one-, two-, or three-axle rigid trailer body in longitudinal, lateral, and yaw motion with drag and axle load transfer"
+        },
+        {
+          "block": "Trailer Body 6DOF",
+          "ref": "vehdynlibeom/Trailer Body 6DOF",
+          "since": "R2023a+",
+          "intent": "Model a one-, two-, or three-axle rigid trailer body in six DOF translational and rotational motion with drag and suspension forces"
+        },
+        {
+          "block": "Vehicle Body 3DOF Three Axles",
+          "ref": "vehdynlibeom/Vehicle Body 3DOF Three Axles",
+          "since": "R2023a+",
+          "intent": "Model a rigid three-axle vehicle body in longitudinal, lateral, and yaw motion as a single-track or dual-track vehicle"
+        },
+        {
+          "block": "Vehicle Body 6DOF",
+          "ref": "vehdynlibeom/Vehicle Body 6DOF",
+          "since": "R2023a+",
+          "intent": "Model a rigid two-axle vehicle body in six DOF translational and rotational motion with drag and suspension-driven axle load transfer"
+        },
+        {
+          "block": "Vehicle Body 6DOF Three Axles",
+          "ref": "vehdynlibeom/Vehicle Body 6DOF Three Axles",
+          "since": "R2023a+",
+          "intent": "Model a rigid three-axle tractor body in six DOF translational and rotational motion with drag and suspension-driven axle load transfer"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "wheels-tires",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "wheels-tires",
+      "hash": "535a57b755d89c31c45f3a0731c244da437f2faf6801b0c53e45fc321ff9eca0",
+      "fm": {
+        "title": "Wheels tires",
+        "description": "Tire and wheel models with slip, brake, and Magic Formula scaling options (6 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "tire",
+          "wheel",
+          "magic formula",
+          "slip",
+          "tydex"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Combined Slip Wheel 2DOF",
+          "ref": "vehdynlibtire/Combined Slip Wheel 2DOF",
+          "since": "R2023a+",
+          "intent": "Model combined longitudinal and lateral tire behavior with Magic Formula equations, vertical and rotational DOF, and disc, drum, or mapped brakes"
+        },
+        {
+          "block": "Combined Slip Wheel CPI",
+          "ref": "vehdynlibtire/Combined Slip Wheel CPI",
+          "since": "R2023a+",
+          "intent": "Model combined-slip Magic Formula tire behavior with vertical and rotational DOF, compliant with the CPI Tydex tire interface standard"
+        },
+        {
+          "block": "Combined Slip Wheel STI",
+          "ref": "vehdynlibtire/Combined Slip Wheel STI",
+          "since": "R2023a+",
+          "intent": "Model combined-slip Magic Formula tire behavior with vertical and rotational DOF, compliant with the STI Tydex tire interface standard"
+        },
+        {
+          "block": "Dugoff Wheel 2DOF",
+          "ref": "vehdynlibtire/Dugoff Wheel 2DOF",
+          "since": "R2023a+",
+          "intent": "Model a simplified Dugoff combined-slip tire with vertical and rotational DOF, needing fewer parameters than Magic Formula, with brake options"
+        },
+        {
+          "block": "Fiala Wheel 2DOF",
+          "ref": "vehdynlibtire/Fiala Wheel 2DOF",
+          "since": "R2023a+",
+          "intent": "Model a simplified Fiala combined-slip tire with vertical and rotational DOF, needing fewer parameters than Magic Formula, with brake options"
+        },
+        {
+          "block": "Scale Factors",
+          "ref": "vehdynlibtire/Scale Factors",
+          "since": "R2026b+",
+          "intent": "Create Magic Formula tire scale factors as constant parameters or dynamic inputs for the ScaleFctrs port of tire blocks"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "sensors",
+      "kind": "toolbox",
+      "library": "Vehicle Dynamics Blockset",
+      "kbFolder": "vehicle-dynamics-blockset",
+      "category": "sensors",
+      "hash": "5b3e15499e6a24c20441665eb8c86692b7a3c296e1ee2018ac9a0efed70e94de",
+      "fm": {
+        "title": "Sensors",
+        "description": "Vehicle sensor models such as inertial measurement units that output measured motion signals (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vehicle-dynamics-blockset",
+          "sensor",
+          "IMU",
+          "inertial",
+          "accelerometer",
+          "gyroscope"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Three-axis Inertial Measurement Unit",
+          "ref": "vehdynlibsens/Three-axis Inertial Measurement Unit",
+          "since": "R2023a+",
+          "intent": "Implement a three-axis inertial measurement unit (IMU) sensor model for use in vehicle dynamics simulations"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-25T15:26:10",
-  "generatedAtDatenum": 740311.64317268517
+  "generatedAt": "2026-12-14T18:54:13",
+  "generatedAtDatenum": 740330.78765548614
 }

@@ -1,7 +1,7 @@
 {
   "libraryName": "Wireless HDL Toolbox",
   "generatedAt": "2026-08-19T14:31:18",
-  "blockCount": 3,
+  "blockCount": 60,
   "blocks": [
     {
       "name": "Error Detection and Correction",
@@ -28,6 +28,519 @@
       "description": "",
       "category": "",
       "maskType": "Utilities",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Frequency Estimator",
+      "referenceBlock": "whdlsync/Frequency Estimator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Timing Estimator",
+      "referenceBlock": "whdlsync/Timing Estimator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "CCSDS LDPC Decoder",
+      "referenceBlock": "whdledac/CCSDS LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CCSDS LDPC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "CCSDS LDPC Encoder",
+      "referenceBlock": "whdledac/CCSDS LDPC Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CCSDS LDPC Encoder",
+      "introducedIn": "2025a"
+    },
+    {
+      "name": "CCSDS RS Decoder",
+      "referenceBlock": "whdledac/CCSDS RS Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CCSDS RS Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "CCSDS RS Encoder",
+      "referenceBlock": "whdledac/CCSDS RS Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CCSDS RS Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Depuncturer",
+      "referenceBlock": "whdledac/Depuncturer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Depuncturer",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DVB-S2 BCH Decoder",
+      "referenceBlock": "whdledac/DVB-S2 BCH Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2 BCH Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DVB-S2 LDPC Decoder",
+      "referenceBlock": "whdledac/DVB-S2 LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2 LDPC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DVB-S2 Symbol Demodulator",
+      "referenceBlock": "whdlmod/DVB-S2 Symbol Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2 Symbol Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DVB-S2 Symbol Modulator",
+      "referenceBlock": "whdlmod/DVB-S2 Symbol Modulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2 Symbol Modulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DVB-S2X BCH Decoder",
+      "referenceBlock": "whdledac/DVB-S2X BCH Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2X BCH Decoder",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "DVB-S2X LDPC Decoder",
+      "referenceBlock": "whdledac/DVB-S2X LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DVB-S2X LDPC Decoder",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FFT 1536",
+      "referenceBlock": "whdlmod/FFT 1536",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FFT 1536",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "FIL Frame To Samples",
+      "referenceBlock": "whdlio/FIL Frame To Samples",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FIL Frame To Samples",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "FIL Samples To Frame",
+      "referenceBlock": "whdlio/FIL Samples To Frame",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FIL Samples To Frame",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Frame To Samples",
+      "referenceBlock": "whdlio/Frame To Samples",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Frame To Samples",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "GMSK Demodulator",
+      "referenceBlock": "whdlmod/GMSK Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "GMSK Demodulator",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "GMSK Modulator",
+      "referenceBlock": "whdlmod/GMSK Modulator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "GMSK Modulator",
+      "introducedIn": "2024a"
+    },
+    {
+      "name": "LTE Convolutional Decoder",
+      "referenceBlock": "whdledac/LTE Convolutional Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Convolutional Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Convolutional Encoder",
+      "referenceBlock": "whdledac/LTE Convolutional Encoder",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Convolutional Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE CRC Decoder",
+      "referenceBlock": "whdledac/LTE CRC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE CRC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE CRC Encoder",
+      "referenceBlock": "whdledac/LTE CRC Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE CRC Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Gold Sequence Generator",
+      "referenceBlock": "whdlutilities/LTE Gold Sequence Generator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Gold Sequence Generator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE OFDM Demodulator",
+      "referenceBlock": "whdlmod/LTE OFDM Demodulator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE OFDM Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE OFDM Modulator",
+      "referenceBlock": "whdlmod/LTE OFDM Modulator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE OFDM Modulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Symbol Demodulator",
+      "referenceBlock": "whdlmod/LTE Symbol Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Symbol Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Symbol Modulator",
+      "referenceBlock": "whdlmod/LTE Symbol Modulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Symbol Modulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Turbo Decoder",
+      "referenceBlock": "whdledac/LTE Turbo Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Turbo Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LTE Turbo Encoder",
+      "referenceBlock": "whdledac/LTE Turbo Encoder",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LTE Turbo Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR CRC Decoder",
+      "referenceBlock": "whdledac/NR CRC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR CRC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR CRC Encoder",
+      "referenceBlock": "whdledac/NR CRC Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR CRC Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR LDPC Decoder",
+      "referenceBlock": "whdledac/NR LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR LDPC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR LDPC Encoder",
+      "referenceBlock": "whdledac/NR LDPC Encoder",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR LDPC Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR Polar Decoder",
+      "referenceBlock": "whdledac/NR Polar Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR Polar Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR Polar Encoder",
+      "referenceBlock": "whdledac/NR Polar Encoder",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR Polar Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR Symbol Demodulator",
+      "referenceBlock": "whdlmod/NR Symbol Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR Symbol Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "NR Symbol Modulator",
+      "referenceBlock": "whdlmod/NR Symbol Modulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "NR Symbol Modulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "OFDM Channel Estimator",
+      "referenceBlock": "whdlmod/OFDM Channel Estimator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "OFDM Channel Estimator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Puncturer",
+      "referenceBlock": "whdledac/Puncturer",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Puncturer",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "RS Decoder",
+      "referenceBlock": "whdledac/RS Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RS Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "RS Encoder",
+      "referenceBlock": "whdledac/RS Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RS Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sample Control Bus Creator",
+      "referenceBlock": "whdlutilities/Sample Control\nBus Creator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Sample Control Bus Creator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Sample Control Bus Selector",
+      "referenceBlock": "whdlutilities/Sample Control\nBus Selector",
+      "blockType": "BusSelector",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Samples To Frame",
+      "referenceBlock": "whdlio/Samples To Frame",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Samples To Frame",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Symbol Demodulator",
+      "referenceBlock": "whdlmod/Symbol Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Symbol Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Symbol Modulator",
+      "referenceBlock": "whdlmod/Symbol Modulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Symbol Modulator",
+      "introducedIn": "2025a"
+    },
+    {
+      "name": "WGN Generator",
+      "referenceBlock": "whdlutilities/WGN Generator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "WGN Generator",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "WLAN LDPC Decoder",
+      "referenceBlock": "whdledac/WLAN LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "WLAN LDPC Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "APP Decoder",
+      "referenceBlock": "whdledac/APP Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "APP Decoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Convolutional Encoder",
+      "referenceBlock": "whdledac/Convolutional Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Convolutional Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "LDPC Decoder",
+      "referenceBlock": "whdledac/LDPC Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LDPC Decoder",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "LDPC Encoder",
+      "referenceBlock": "whdledac/LDPC Encoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "LDPC Encoder",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "OFDM Demodulator",
+      "referenceBlock": "whdlmod/OFDM Demodulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "OFDM Demodulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "OFDM Equalizer",
+      "referenceBlock": "whdlmod/OFDM Equalizer",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "OFDM Equalizer",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "OFDM Modulator",
+      "referenceBlock": "whdlmod/OFDM Modulator",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "OFDM Modulator",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Viterbi Decoder",
+      "referenceBlock": "whdledac/Viterbi Decoder",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Viterbi Decoder",
       "introducedIn": "2023a"
     }
   ],

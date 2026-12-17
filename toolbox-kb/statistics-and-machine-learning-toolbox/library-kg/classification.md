@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Classification
-description: Predict discrete class labels from trained classification models (20 blocks)
+description: Predict discrete class labels from trained classification models (21 blocks)
 tags: [toolbox-kb, statistics-and-machine-learning-toolbox, classification, classify, svm, discriminant, naivebayes, ecoc, knn]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Statistics and Machine Learning Toolbox
 kb_folder: statistics-and-machine-learning-toolbox
 category: classification
-block_count: 20
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:33Z" }
+block_count: 21
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:08Z" }
 ---
 
 # Classification
@@ -41,3 +41,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:33Z" }
 | IncrementalClassificationNaiveBayes Fit | statsIncremental/Classification/NaiveBayes/IncrementalClassificationNaiveBayes Fit | R2025a+ | Train naive Bayes classification model for incremental learning |
 | IncrementalClassificationNaiveBayes Predict | statsIncremental/Classification/NaiveBayes/IncrementalClassificationNaiveBayes Predict | R2025a+ | Predict labels for naive Bayes incremental classification models |
 | RegressionSVM Predict | statsLibrary/Regression/RegressionSVM Predict | R2023a+ | Predict responses using support vector machine regression model |
+| ClassificationXGBoost Predict | statsLibrary/Classification/ClassificationXGBoost Predict | R2026b+ | Classify observations using classification XGBoost models |

@@ -1,7 +1,7 @@
 {
   "libraryName": "SoC Blockset",
   "generatedAt": "2026-08-19T15:22:59",
-  "blockCount": 112,
+  "blockCount": 120,
   "blocks": [
     {
       "name": "SoC Bus Creator",
@@ -1010,6 +1010,78 @@
       "category": "",
       "maskType": "TestbenchTask",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "ADC To Vector",
+      "referenceBlock": "xilinxrfsoclib/ADC To Vector",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "ADC To Vector",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Aurora 64B66B",
+      "referenceBlock": "socauroralib/Aurora 64B66B",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Aurora 64B66B",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "HDMI Rx",
+      "referenceBlock": "xilinxsocvisionlib/HDMI Rx",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "HDMI Rx",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "HDMI Tx",
+      "referenceBlock": "xilinxsocvisionlib/HDMI Tx",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "HDMI Tx",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "RF Data Converter",
+      "referenceBlock": "xilinxrfsoclib/RF Data Converter",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RF Data Converter",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "RFDC Bus Creator",
+      "referenceBlock": "xilinxrfsoclib/RFDC Bus Creator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RFDC Bus Creator",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "RFDC Bus Selector",
+      "referenceBlock": "xilinxrfsoclib/RFDC Bus Selector",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RFDC Bus Selector",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Vector To DAC",
+      "referenceBlock": "xilinxrfsoclib/Vector To DAC",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Vector To DAC",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

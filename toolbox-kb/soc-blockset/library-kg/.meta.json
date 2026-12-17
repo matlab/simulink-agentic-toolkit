@@ -315,10 +315,10 @@
       "library": "SoC Blockset",
       "kbFolder": "soc-blockset",
       "category": "peripherals",
-      "hash": "d2ddec8bfc2936ea21a4fa8967ee5e382e9d6cdc3dc34ed6813166d12c42fa6a",
+      "hash": "162bfb2acd397ef764182772166eb487ffc1a17e82b40447182a50ba81d2b3d0",
       "fm": {
         "title": "Peripherals",
-        "description": "Peripheral device interface models for ADC, audio, video, PWM, and digital I/O (7 blocks)",
+        "description": "Peripheral device interface models for ADC, audio, video, PWM, and digital I/O (15 blocks)",
         "tags": [
           "toolbox-kb",
           "soc-blockset",
@@ -373,6 +373,54 @@
           "ref": "peripheralslib/Video Display Interface",
           "since": "R2023a+",
           "intent": "Model a video output peripheral for driving a display from the SoC"
+        },
+        {
+          "block": "ADC To Vector",
+          "ref": "xilinxrfsoclib/ADC To Vector",
+          "since": "R2026b+",
+          "intent": "Convert concatenated 16-bit ADC input samples into a vector output sized by the samples per clock setting"
+        },
+        {
+          "block": "Aurora 64B66B",
+          "ref": "socauroralib/Aurora 64B66B",
+          "since": "R2026b+",
+          "intent": "Provide high-speed serial communication over the Xilinx Aurora interface with streaming data input and output and transceiver loopback control"
+        },
+        {
+          "block": "HDMI Rx",
+          "ref": "xilinxsocvisionlib/HDMI Rx",
+          "since": "R2026b+",
+          "intent": "Simulate the HDMI Rx interface, converting a video stream to 16-bit YCbCr 4:2:2 pixels with a pixelcontrol bus for SoC Builder workflows"
+        },
+        {
+          "block": "HDMI Tx",
+          "ref": "xilinxsocvisionlib/HDMI Tx",
+          "since": "R2026b+",
+          "intent": "Simulate the HDMI Tx interface, converting 16-bit YCbCr 4:2:2 pixels and a pixelcontrol bus to video frames for SoC Builder workflows"
+        },
+        {
+          "block": "RF Data Converter",
+          "ref": "xilinxrfsoclib/RF Data Converter",
+          "since": "R2026b+",
+          "intent": "Provide RF data path interfaces between hardware logic and up to 16 ADC and 16 DAC channels with packed 16-bit samples"
+        },
+        {
+          "block": "RFDC Bus Creator",
+          "ref": "xilinxrfsoclib/RFDC Bus Creator",
+          "since": "R2026b+",
+          "intent": "Combine control signals into an RF Data Converter real-time interface compatible bus, including ADC threshold controls for RFSoC devices"
+        },
+        {
+          "block": "RFDC Bus Selector",
+          "ref": "xilinxrfsoclib/RFDC Bus Selector",
+          "since": "R2026b+",
+          "intent": "Separate an RF Data Converter real-time interface compatible bus into individual threshold control signals for RFSoC devices"
+        },
+        {
+          "block": "Vector To DAC",
+          "ref": "xilinxrfsoclib/Vector To DAC",
+          "since": "R2026b+",
+          "intent": "Convert vector inputs into concatenated 16-bit DAC output samples, ordering the first sample as LSB and the last as MSB"
         }
       ],
       "conflict": []
@@ -926,6 +974,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:35",
-  "generatedAtDatenum": 740309.99555076391
+  "generatedAt": "2026-12-14T18:54:12",
+  "generatedAtDatenum": 740330.78764266206
 }

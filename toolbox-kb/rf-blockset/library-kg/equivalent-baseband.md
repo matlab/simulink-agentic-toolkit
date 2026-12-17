@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Equivalent baseband
-description: "Equivalent-baseband RF chain components (amplifiers, mixers, filters, lines) (28 blocks)"
+description: "Equivalent-baseband RF chain components (amplifiers, mixers, filters, lines) (38 blocks)"
 tags: [toolbox-kb, rf-blockset, equivalent baseband]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: RF Blockset
 kb_folder: rf-blockset
 category: equivalent-baseband
-block_count: 28
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
+block_count: 38
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T12:55:49Z" }
 ---
 
 # Equivalent baseband
@@ -49,3 +49,13 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:25Z" }
 | RLCG Transmission Line | rftxlines1/RLCG Transmission Line | R2023a+ | Model an RLCG transmission line. |
 | Transmission Line | rftxlines1/Transmission Line | R2023a+ | Model a transmission line. |
 | Two-Wire Transmission Line | rftxlines1/Two-Wire Transmission Line | R2023a+ | Model a two-wire transmission line. |
+| Input Port | rfports1/Input Port | R2023a+ | Connection block from Simulink to RF Blockset physical blocks. The RF Blockset physical blocks use a baseband-equivalent modeling technique. This technique models a bandwidth of 1/(Sample time), centered at the specified Center frequency parameter value. This frequency value corresponds to 0 Hz in the baseband-equivalent model. The block provides the option to interpret the Simulink signal as either the incident power wave to the RF system or the source voltage of the RF system. The 'Incident power wave' option is the most common RF modeling interpretation, while the 'Source voltage' option is provided for backwards compatibility. If the input Simulink signal is the incident power wave, the output of the RF system is the transmitted power wave. If the input is the source voltage, the output is the load voltage. The block controls the modeling of RF Blockset physical blocks between this block and the Output Port block using: - FIR filters to model the frequency-dependent characteristics - Look-up tables to model the nonlinear behaviors Optional guard bands can be specified as a fraction of the modeling bandwidth. The guards bands are implemented by applying a Tukey window to the frequency response. Modeling delay may be added to improve the response of the FIR filters. |
+| Output Port | rfports1/Output Port | R2023a+ | Connection block from RF Blockset physical blocks to Simulink. After running a simulation, various parameters of the RF system that is delimited by an Input Port block and this Output Port block can be visualized. |
+| Series C | rfseriesshuntrlcs1/Series C | R2023a+ | A series capacitive (C) element. |
+| Series L | rfseriesshuntrlcs1/Series L | R2023a+ | A series inductive (L) element. |
+| Series R | rfseriesshuntrlcs1/Series R | R2023a+ | A series resistive (R) element. |
+| Series RLC | rfseriesshuntrlcs1/Series RLC | R2023a+ | A series combination of resistive (R), inductive (L), and capacitive (C) elements. This block can model a combination of any, all, or none of these three elements. Elements will be included or excluded depending upon the specified parameter values. To exclude the resistive element, set the resistance value to 0 ohms. To exclude the inductive element, set the inductance value to 0 henries. To exclude the capacitive element, set the capacitance value to Inf farads. If all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal. |
+| Shunt C | rfseriesshuntrlcs1/Shunt C | R2023a+ | A shunt capacitive (C) element. |
+| Shunt L | rfseriesshuntrlcs1/Shunt L | R2023a+ | A shunt inductive (L) element. |
+| Shunt R | rfseriesshuntrlcs1/Shunt R | R2023a+ | A shunt resistive (R) element. |
+| Shunt RLC | rfseriesshuntrlcs1/Shunt RLC | R2023a+ | A shunt combination of resistive (R), inductive (L), and capacitive (C) elements. This block can model a combination of any, all, or none of these three elements. Elements will be included or excluded depending upon the specified parameter values. To exclude the resistive element, set the resistance value to Inf ohms. To exclude the inductive element, set the inductance value to Inf henries. To exclude the capacitive element, set the capacitance value to 0 farads. If all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal. |

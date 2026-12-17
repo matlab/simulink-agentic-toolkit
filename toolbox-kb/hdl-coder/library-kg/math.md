@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Math
-description: "Arithmetic, trigonometric, and matrix math operations (90 blocks)"
+description: "Arithmetic, trigonometric, and matrix math operations (93 blocks)"
 tags: [toolbox-kb, hdl-coder, math, arithmetic, trigonometry, gain, product, sum, matrix]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: HDL Coder
 kb_folder: hdl-coder
 category: math
-block_count: 90
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
+block_count: 93
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T13:24:10Z" }
 ---
 
 # Math
@@ -111,3 +111,6 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
 | Increment Real World | hdlsllib/Math Operations/Increment Real World | R2023a+ | Increase the Real World Value of Signal by 1.0 Overflows will always wrap. |
 | Increment Stored Integer | hdlsllib/Math Operations/Increment Stored Integer | R2023a+ | Increase the Stored Value of Signal by 1 Floating Point signals are increased by 1.0 Overflows will always wrap. |
 | Vector Concatenate | hdlsllib/Signal Routing/Vector Concatenate | R2023a+ | Concatenate inputs into a single vector — use to combine signals along one dimension. |
+| rSqrt | HDLMathLib/rSqrt | R2023a+ | rSqrt block with control ports and simulates with latency |
+| SqrtLUT | HDLMathLib/SqrtLUT | R2026a+ | Compute the square root using a lookup table — use for HDL-friendly square-root operations. |
+| Cos+jSin | HDLMathLib/Cos+jSin | R2023a+ | Computes Cos+jSin using CORDIC approximation method with control ports and simulates with latency |

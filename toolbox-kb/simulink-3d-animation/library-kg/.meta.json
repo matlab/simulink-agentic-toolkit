@@ -6,10 +6,10 @@
       "library": "Simulink 3D Animation",
       "kbFolder": "simulink-3d-animation",
       "category": "actors",
-      "hash": "2d5fee1097a399b17074151a8d9a6a23636c53f1fc0a2692ef2a3c71ae288956",
+      "hash": "80a5558a6f1ec665c64af19dd0d9db532f0a4867b8a57c77bf3d826c13445b80",
       "fm": {
         "title": "Actors",
-        "description": "3D actors and vehicles in the virtual scene (4 blocks)",
+        "description": "3D actors and vehicles in the virtual scene (9 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink-3d-animation",
@@ -45,6 +45,36 @@
           "ref": "sl3dlib/Simulation 3D/Actors/Simulation 3D Vehicle with Ground Following",
           "since": "R2024a+",
           "intent": "Spawn a 3D vehicle that follows terrain elevation — use for realistic vehicle visualization on roads with grade changes"
+        },
+        {
+          "block": "Simulation 3D Dolly",
+          "ref": "sim3dautolib/Simulation 3D Dolly",
+          "since": "R2023a+",
+          "intent": "Place a dolly trailer in the 3D visualization environment from translation and rotation inputs, with selectable dolly type and initial position."
+        },
+        {
+          "block": "Simulation 3D Motorcycle",
+          "ref": "sim3dautolib/Simulation 3D Motorcycle",
+          "since": "R2023a+",
+          "intent": "Place a motorcycle in the 3D visualization environment from translation and rotation inputs, with selectable type, color, and initial position."
+        },
+        {
+          "block": "Simulation 3D Tractor",
+          "ref": "sim3dautolib/Simulation 3D Tractor",
+          "since": "R2023a+",
+          "intent": "Place a six-wheel tractor in the 3D visualization environment from translation and rotation inputs, with selectable type, color, and initial position."
+        },
+        {
+          "block": "Simulation 3D Trailer",
+          "ref": "sim3dautolib/Simulation 3D Trailer",
+          "since": "R2023a+",
+          "intent": "Place a trailer in the 3D visualization environment from translation and rotation inputs, with selectable trailer type and initial position."
+        },
+        {
+          "block": "Simulation 3D Vehicle",
+          "ref": "sim3dautolib/Simulation 3D Vehicle",
+          "since": "R2023a+",
+          "intent": "Place a four-wheel vehicle in the 3D visualization environment from translation and rotation inputs, with selectable type, color, and initial position."
         }
       ],
       "conflict": []
@@ -92,10 +122,10 @@
       "library": "Simulink 3D Animation",
       "kbFolder": "simulink-3d-animation",
       "category": "sensors",
-      "hash": "9a39a7aa3b8d1f1bebe92ca2322ec246f3f49cab2f674fb5458ad1382343a419",
+      "hash": "c2225d25250077688e77888762eb791375832d2b81a679b2e14dea69e87ed725",
       "fm": {
         "title": "Sensors",
-        "description": "Virtual sensor models for perception testing (7 blocks)",
+        "description": "Virtual sensor models for perception testing (10 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink-3d-animation",
@@ -149,6 +179,24 @@
           "ref": "sl3dlib/Simulation 3D/Sensors/Simulation 3D Ultrasonic Sensor",
           "since": "R2024a+",
           "intent": "Simulate a single ultrasonic sensor in the 3D scene — use for testing proximity detection at close range"
+        },
+        {
+          "block": "Simulation 3D Probabilistic Radar",
+          "ref": "sim3dprobsensorlib/Simulation 3D Probabilistic Radar",
+          "since": "R2023a+",
+          "intent": "Model a probabilistic radar sensor in the 3D scene that outputs object detection reports with configurable accuracy, bias, and detection parameters."
+        },
+        {
+          "block": "Simulation 3D Terrain Sensor",
+          "ref": "sim3dgroundtruthsensorlib/Simulation 3D Terrain Sensor",
+          "since": "R2023a+",
+          "intent": "Attach a multipoint virtual terrain sensor to a vehicle actor using ray origins, directions, lengths, and number of wheels in the 3D environment."
+        },
+        {
+          "block": "Vehicle Terrain Sensor",
+          "ref": "sim3dlib/Vehicle Terrain Sensor",
+          "since": "R2023a+",
+          "intent": "Determine distances from the vehicle tires to the terrain and distances to objects in front of the vehicle in the 3D scene."
         }
       ],
       "conflict": []
@@ -159,10 +207,10 @@
       "library": "Simulink 3D Animation",
       "kbFolder": "simulink-3d-animation",
       "category": "utilities",
-      "hash": "0df942401f76f4c1f7ecb08e235e225978ad14f4fd237aca76849d3625ffc72e",
+      "hash": "d8f24c5a4640adc4e7d58c2314120331057113ac925554aecc1d7cfa3ba6aab6",
       "fm": {
         "title": "Utilities",
-        "description": "Scene utilities and data exchange (7 blocks)",
+        "description": "Scene utilities and data exchange (8 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink-3d-animation",
@@ -216,11 +264,139 @@
           "ref": "sl3dlib/Simulation 3D/Utilities/Simulation 3D Video Writer",
           "since": "R2025a+",
           "intent": "Record video from the 3D simulation scene — use for capturing rendered footage for review or documentation"
+        },
+        {
+          "block": "Environment",
+          "ref": "sl3dlib/Simulation 3D/Environment",
+          "since": "R2024a+",
+          "intent": "Configure the environment of the Simulation 3D scene."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "vr-world-interface",
+      "kind": "toolbox",
+      "library": "Simulink 3D Animation",
+      "kbFolder": "simulink-3d-animation",
+      "category": "vr-world-interface",
+      "hash": "af6d80098bd3ad0ea0fdf54e28fd27c01f4d0a6371ee4e1c90d46af70554b91a",
+      "fm": {
+        "title": "Vr world interface",
+        "description": "Legacy Virtual Reality (VRML) world interface blocks and coordinate/rotation utilities (16 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "simulink-3d-animation",
+          "vr",
+          "vrml",
+          "virtual world",
+          "vr sink",
+          "vr source",
+          "rotation"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "MATLAB to VR Coordinates",
+          "ref": "vrlib/Utilities/MATLAB to\nVR Coordinates",
+          "since": "R2023a+",
+          "intent": "Convert MATLAB coordinates to VR coordinates by transforming point [x y z] into [x z -y]."
+        },
+        {
+          "block": "Normalize Vector",
+          "ref": "vrlib/Utilities/Normalize Vector",
+          "since": "R2023a+",
+          "intent": "Normalize an input vector to the parallel unit vector, outputting zeros when its modulus is below a specified threshold."
+        },
+        {
+          "block": "Rotation Between 2 Vectors",
+          "ref": "vrlib/Utilities/Rotation Between\n2 Vectors",
+          "since": "R2023a+",
+          "intent": "Calculate the VRML axis-angle rotation that transforms one 3x1 input vector into a second 3x1 input vector."
+        },
+        {
+          "block": "Rotation Matrix to VR Rotation",
+          "ref": "vrlib/Utilities/Rotation Matrix\nto VR Rotation",
+          "since": "R2023a+",
+          "intent": "Convert a 3x3 rotation matrix or 9-element vector into the axis/angle rotation representation used in VR worlds."
+        },
+        {
+          "block": "Viewpoint Direction to VR Orientation",
+          "ref": "vrlib/Utilities/Viewpoint Direction\nto VR Orientation",
+          "since": "R2023a+",
+          "intent": "Convert a 3-element viewpoint direction vector into the corresponding 4-element VR viewpoint orientation rotation."
+        },
+        {
+          "block": "VR Placeholder",
+          "ref": "vrlib/VR Placeholder",
+          "since": "R2023a+",
+          "intent": "Generate a vector of VR Placeholder signals to mask unused or unaffected components of VRML fields."
+        },
+        {
+          "block": "VR RigidBodyTree",
+          "ref": "vrlib/VR RigidBodyTree",
+          "since": "R2023a+",
+          "intent": "Insert and display a Robotics System Toolbox rigidBodyTree object in a virtual world in the configuration given by the Config input."
+        },
+        {
+          "block": "VR Rotation to Rotation Matrix",
+          "ref": "vrlib/Utilities/VR Rotation to\nRotation Matrix",
+          "since": "R2023a+",
+          "intent": "Convert the axis/angle rotation representation used in VR worlds into a 3x3 rotation matrix."
+        },
+        {
+          "block": "VR Signal Expander",
+          "ref": "vrlib/VR Signal Expander",
+          "since": "R2023a+",
+          "intent": "Expand an input vector into a fully qualified VRML field signal, filling unspecified positions with VR Placeholder values."
+        },
+        {
+          "block": "VR Sink",
+          "ref": "vrlib/VR Sink",
+          "since": "R2023a+",
+          "intent": "Write Simulink signals to selected fields of a virtual world to control the VR scene."
+        },
+        {
+          "block": "VR Source",
+          "ref": "vrlib/VR Source",
+          "since": "R2023a+",
+          "intent": "Read selected fields of a virtual world into Simulink as block outputs."
+        },
+        {
+          "block": "VR Text Output",
+          "ref": "vrlib/VR Text Output",
+          "since": "R2023a+",
+          "intent": "Format input values with an sprintf-style format string and display the result in a Text node of the virtual world."
+        },
+        {
+          "block": "VR to MATLAB Coordinates",
+          "ref": "vrlib/Utilities/VR to MATLAB\nCoordinates",
+          "since": "R2023a+",
+          "intent": "Convert VR coordinates to MATLAB coordinates by transforming point [x y z] into [x -z y]."
+        },
+        {
+          "block": "VR To Video",
+          "ref": "vrlib/VR To Video",
+          "since": "R2023a+",
+          "intent": "Write Simulink signals to selected virtual world fields, with the video output port enabled."
+        },
+        {
+          "block": "VR Tracer",
+          "ref": "vrlib/VR Tracer",
+          "since": "R2023a+",
+          "intent": "Trace the trajectory of an object in a virtual scene by placing markers or line segments at regular time steps."
+        },
+        {
+          "block": "Cross Product",
+          "ref": "vrlib/Utilities/Cross Product",
+          "since": "R2023a+",
+          "intent": "Compute the cross product of two 3x1 vectors — legacy (removed) virtual reality utility for vector and rotation calculations."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:29",
-  "generatedAtDatenum": 740309.99547964125
+  "generatedAt": "2026-12-14T18:54:11",
+  "generatedAtDatenum": 740330.78763832175
 }

@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Ports subsystems
-description: "Ports, subsystems, and control-flow blocks (27 blocks)"
+description: "Ports, subsystems, and control-flow blocks (29 blocks)"
 tags: [toolbox-kb, hdl-coder, inport, outport, subsystem, enable, trigger, if, switch case, model]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: HDL Coder
 kb_folder: hdl-coder
 category: ports-subsystems
-block_count: 27
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
+block_count: 29
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:03Z" }
 ---
 
 # Ports subsystems
@@ -48,3 +48,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:23Z" }
 | Out Bus Element | hdlsllib/Sinks/Out Bus Element | R2023a+ | Subsystem output port that contributes a bus element — use for bus-based subsystem interfaces. |
 | In1 | hdlsllib/Sources/In1 | R2023a+ | Inport that brings a signal into a subsystem or model — use to define an input interface. |
 | In Bus Element | hdlsllib/Sources/In Bus Element | R2023a+ | Subsystem input port that selects a bus element — use for bus-based subsystem interfaces. |
+| Task Trigger | proctasklib/Task Trigger | R2026b+ | Triggers execution of a task in your application. The task is represented in the Task Manager block. Connect the block output to the event port of the respective task in the Task Manager block. |
+| Testbench Task | prociodatalib/Testbench Task | R2026b+ | Represents the effects of a task that is not part of your application. This block can be used to model the impact of a task that will compete for the processor time with your application. The block should be matched to a task in the Task Manager. The code is not generated for the testbench task. |

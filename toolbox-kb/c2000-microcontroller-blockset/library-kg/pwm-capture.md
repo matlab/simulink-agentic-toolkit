@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Pwm capture
-description: PWM generation and pulse/encoder capture (66 blocks)
+description: PWM generation and pulse/encoder capture (69 blocks)
 tags: [toolbox-kb, c2000-microcontroller-blockset, pwm, epwm, ecap, eqep, capture, encoder]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: pwm-capture
-block_count: 66
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 69
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:01Z" }
 ---
 
 # Pwm capture
@@ -87,3 +87,6 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | eCAP | c29H85xlib/eCAP | R2026a+ | Capture the timing of input pulse edges (enhanced Capture) — use to measure period, frequency, or duty cycle. |
 | ePWM | c29H85xlib/ePWM | R2025a+ | Generate enhanced PWM waveforms — use to drive motor phases, power converters, and switching stages. |
 | eQEP | c29H85xlib/eQEP | R2026a+ | Decode a quadrature encoder (enhanced QEP) — use to measure position and speed from an encoder. |
+| MCPWM | c28E12xlib/MCPWM | R2026b+ | Generate PWM signals on output pins with the MCPWM peripheral of F28E12x C2000 processors — use for motor or power-converter switching on F28E12x targets |
+| eCAP | c28E12xlib/eCAP | R2026b+ | Capture the timing of input pulse edges (enhanced Capture) — use to measure period, frequency, or duty cycle. |
+| eQEP | c28E12xlib/eQEP | R2026b+ | Decode a quadrature encoder (enhanced QEP) — use to measure position and speed from an encoder. |

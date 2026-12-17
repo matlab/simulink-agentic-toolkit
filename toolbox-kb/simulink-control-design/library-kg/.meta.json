@@ -62,10 +62,10 @@
       "library": "Simulink Control Design",
       "kbFolder": "simulink-control-design",
       "category": "constraint-enforcement",
-      "hash": "db4bef3ef6973bacdc8a1165cf3b83239fb753d621038cb943f4d322cb642343",
+      "hash": "d420ccac14766f3bcfc09c0d08855b11159dd732db85ff027aa4cb44f94e25e9",
       "fm": {
         "title": "Constraint enforcement",
-        "description": "Safety constraint and passivity enforcement (4 blocks)",
+        "description": "Safety constraint and passivity enforcement (5 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink-control-design",
@@ -101,6 +101,12 @@
           "ref": "slctrl_constraint/Passivity Enforcement",
           "since": "R2023b+",
           "intent": "Enforce passivity on control signals — use for guaranteeing stable interaction with unknown passive environments"
+        },
+        {
+          "block": "Control Lyapunov Function",
+          "ref": "slctrl_constraint/Control Lyapunov Function",
+          "since": "R2026b+",
+          "intent": "Adjust a nominal control input to satisfy Lyapunov stability and optional barrier constraints within bounds — use for safety and stability filters on a controller"
         }
       ],
       "conflict": []
@@ -437,6 +443,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:30",
-  "generatedAtDatenum": 740309.99549755792
+  "generatedAt": "2026-12-14T01:19:47",
+  "generatedAtDatenum": 740330.05541350693
 }

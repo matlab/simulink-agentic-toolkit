@@ -1,7 +1,7 @@
 {
   "libraryName": "SerDes Toolbox",
   "generatedAt": "2026-08-19T14:31:09",
-  "blockCount": 7,
+  "blockCount": 20,
   "blocks": [
     {
       "name": "Automatic Gain Control",
@@ -64,6 +64,123 @@
       "description": "",
       "category": "",
       "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "AMI",
+      "referenceBlock": "serdesUtilities/AMI",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "AMI",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "Analog Channel",
+      "referenceBlock": "serdesUtilities/Analog Channel",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "AnalogChannel",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "CDR",
+      "referenceBlock": "serdesDatapath/CDR",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CDR",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "CTLE",
+      "referenceBlock": "serdesDatapath/CTLE",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "CTLE",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DFECDR",
+      "referenceBlock": "serdesDatapath/DFECDR",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DFECDR",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "DFEClkFwd",
+      "referenceBlock": "serdesDatapath/DFEClkFwd",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DFEClkFwd",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "FFE",
+      "referenceBlock": "serdesDatapath/FFE",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "FFE",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "IBIS-AMI clock_times",
+      "referenceBlock": "serdesUtilities/IBIS-AMI clock_times",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "IBIS_clock",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "PassThrough",
+      "referenceBlock": "serdesDatapath/PassThrough",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "PassThrough",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "SaturatingAmplifier",
+      "referenceBlock": "serdesDatapath/SaturatingAmplifier",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "SaturatingAmplifier",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Stimulus",
+      "referenceBlock": "serdesUtilities/Stimulus",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Stimulus",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "AGC",
+      "referenceBlock": "serdesDatapath/AGC",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "AGC",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "VGA",
+      "referenceBlock": "serdesDatapath/VGA",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VGA",
       "introducedIn": "2023a"
     }
   ],

@@ -74,10 +74,10 @@
       "library": "Embedded Coder Support Package for Renesas RA Microcontrollers",
       "kbFolder": "embedded-coder-support-package-for-renesas-ra-microcontrollers",
       "category": "timing",
-      "hash": "9f073933fd600653709771571b31a04ca7a8e933cb6d5bfbbc286ee4dd612938",
+      "hash": "b75a6d2f219cd1156b72d8e34003fb8e22b314ab9e9cbd3fbcf60d45ebd6541c",
       "fm": {
         "title": "Timing",
-        "description": "Timer and interrupt management on Renesas RA (3 blocks)",
+        "description": "Timer and interrupt management on Renesas RA (7 blocks)",
         "tags": [
           "toolbox-kb",
           "embedded-coder-support-package-for-renesas-ra-microcontrollers",
@@ -107,11 +107,35 @@
           "ref": "ra6basedlib/Three-Phase PWM",
           "since": "R2026a+",
           "intent": "Generate three-phase PWM waveforms on Renesas RA — use for driving BLDC motors or three-phase inverters in motor control applications"
+        },
+        {
+          "block": "Analog To Digital Converter (r_adc)",
+          "ref": "ra6basedlib/Analog To Digital Converter (r_adc)",
+          "since": "R2026b+",
+          "intent": "Convert an analog input to a digital value with the r_adc ADC peripheral — use for reading analog sensors on Renesas RA microcontrollers"
+        },
+        {
+          "block": "Port Output Enable(GPT)",
+          "ref": "ra6basedlib/Port Output Enable(GPT)",
+          "since": "R2026b+",
+          "intent": "Start, stop, and monitor GPT PWM outputs through the Port Output Enable (POEG) peripheral — use for software PWM shutdown and output protection on Renesas RA microcontrollers"
+        },
+        {
+          "block": "SPI",
+          "ref": "ra6basedlib/SPI",
+          "since": "R2026b+",
+          "intent": "Write data to and read data from an SPI peripheral device — use for SPI communication on Renesas RA microcontrollers"
+        },
+        {
+          "block": "Timer",
+          "ref": "ra6basedlib/Timer",
+          "since": "R2026b+",
+          "intent": "Run the GPT or AGT timer peripheral — use for timing, counting, or periodic events on Renesas RA microcontrollers"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:21",
-  "generatedAtDatenum": 740309.99538837967
+  "generatedAt": "2026-12-14T01:03:03",
+  "generatedAtDatenum": 740330.04378780094
 }

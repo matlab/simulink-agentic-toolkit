@@ -1,7 +1,7 @@
 {
   "libraryName": "Communications Toolbox",
   "generatedAt": "2026-09-28T19:13:24",
-  "blockCount": 172,
+  "blockCount": 182,
   "blocks": [
     {
       "name": "AWGN Channel",
@@ -2064,6 +2064,126 @@
       "maskType": "Unipolar to Bipolar Converter",
       "maskDescription": "Convert a unipolar signal in the range [0, M-1], where M is the M-ary number,  into a bipolar signal.",
       "pathCategory": "Utility Blocks",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Discrete-Time VCO",
+      "referenceBlock": "commsynccomp2/Discrete-Time\nVCO",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Discrete-Time VCO",
+      "maskDescription": "Generate a discrete-time output signal whose frequency changes in response to the amplitude variations of the input signal. The input signal must be a scalar.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "General QAM Demodulator Baseband",
+      "referenceBlock": "commdigbbndam3/General QAM\nDemodulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "General QAM Demodulator Baseband",
+      "maskDescription": "Demodulate the input signal using the quadrature amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.\n\nWhen you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation.\n\nWhen you set the 'Output type' parameter to 'Bit', the size of signal constellation must be an integer power of two and the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio Decision types are of the same data type as the input values.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "General QAM Modulator Baseband",
+      "referenceBlock": "commdigbbndam3/General QAM\nModulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "General QAM Modulator Baseband",
+      "maskDescription": "Modulate the input signal using the quadrature amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "M-PAM Demodulator Baseband",
+      "referenceBlock": "commdigbbndam3/M-PAM\nDemodulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "M-PAM Demodulator Baseband",
+      "maskDescription": "Demodulate the input signal using the pulse amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.\n\nThe output signal can be either bits or integers. When you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "M-PAM Modulator Baseband",
+      "referenceBlock": "commdigbbndam3/M-PAM\nModulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "M-PAM Modulator Baseband",
+      "maskDescription": "Modulate the input signal using the pulse amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.\n\nThe input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "I/Q Compensator Coefficient to Imbalance",
+      "referenceBlock": "commrfcorlib/I//Q Compensator\nCoefficient to Imbalance",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "I/Q Compensator Coefficient to Imbalance",
+      "maskDescription": "Convert I/Q imbalance compensator coefficient into amplitude imbalance (dB) and phase imbalance (deg).",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "I/Q Imbalance",
+      "referenceBlock": "commrflib2/I//Q\nImbalance",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "I/Q Imbalance",
+      "maskDescription": "Apply an imbalance to the in-phase and quadrature components of a complex baseband signal.\n\nThis block accepts a scalar or column vector input signal.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "I/Q Imbalance to Compensator Coefficient",
+      "referenceBlock": "commrfcorlib/I//Q Imbalance to\nCompensator Coefficient",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "I/Q Imbalance to Compensator Coefficient",
+      "maskDescription": "Convert amplitude imbalance (dB) and phase imbalance (deg) into I/Q imbalance compensator coefficient.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rectangular QAM Demodulator Baseband",
+      "referenceBlock": "commdigbbndam3/Rectangular QAM\nDemodulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Rectangular QAM Demodulator Baseband",
+      "maskDescription": "Demodulate the input signal using the rectangular quadrature amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.\n\nWhen you set the 'Output type' parameter to 'Integer', the block always performs Hard decision demodulation.\n\nWhen you set the 'Output type' parameter to 'Bit', the output width is an integer multiple of the number of bits per symbol. In this case, the 'Decision type' parameter allows you to select 'Hard decision' demodulation, 'Log-likelihood ratio' or 'Approximate log-likelihood ratio'. The output values for Log-likelihood ratio and Approximate log-likelihood ratio decision types are of the same data type as the input values.",
+      "pathCategory": "",
+      "metadataQuality": "high",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Rectangular QAM Modulator Baseband",
+      "referenceBlock": "commdigbbndam3/Rectangular QAM\nModulator\nBaseband",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "Rectangular QAM Modulator Baseband",
+      "maskDescription": "Modulate the input signal using the rectangular quadrature amplitude modulation method.\n\nThis block accepts a scalar or column vector input signal.\n\nThe input signal can be either bits or integers. When you set the 'Input type' parameter to 'Bit', the input width must be an integer multiple of the number of bits per symbol.",
+      "pathCategory": "",
       "metadataQuality": "high",
       "introducedIn": "2023a"
     }

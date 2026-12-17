@@ -43,10 +43,10 @@
       "library": "Statistics and Machine Learning Toolbox",
       "kbFolder": "statistics-and-machine-learning-toolbox",
       "category": "classification",
-      "hash": "12e82fa94974a2548474b798041556751f1ff904e7b698e2467757ce9b8b5b05",
+      "hash": "be5f43b49fd59a09dabf526f72b07183a60df75b95c17462258b559bb0000de6",
       "fm": {
         "title": "Classification",
-        "description": "Predict discrete class labels from trained classification models (20 blocks)",
+        "description": "Predict discrete class labels from trained classification models (21 blocks)",
         "tags": [
           "toolbox-kb",
           "statistics-and-machine-learning-toolbox",
@@ -180,6 +180,12 @@
           "ref": "statsLibrary/Regression/RegressionSVM Predict",
           "since": "R2023a+",
           "intent": "Predict responses using support vector machine regression model"
+        },
+        {
+          "block": "ClassificationXGBoost Predict",
+          "ref": "statsLibrary/Classification/ClassificationXGBoost Predict",
+          "since": "R2026b+",
+          "intent": "Classify observations using classification XGBoost models"
         }
       ],
       "conflict": []
@@ -267,10 +273,10 @@
       "library": "Statistics and Machine Learning Toolbox",
       "kbFolder": "statistics-and-machine-learning-toolbox",
       "category": "regression",
-      "hash": "9768559696ff125b479d44ddfff550ff410d68343c571a0ae8429881c9d8cb62",
+      "hash": "d119deadda590c404ce3f5fa5a7ffbb2d65fe9e23ed3b54ca84e4ae81dd66385",
       "fm": {
         "title": "Regression",
-        "description": "Predict continuous responses from trained regression models (10 blocks)",
+        "description": "Predict continuous responses from trained regression models (11 blocks)",
         "tags": [
           "toolbox-kb",
           "statistics-and-machine-learning-toolbox",
@@ -342,11 +348,17 @@
           "ref": "statsLibrary/Regression/RegressionTree Predict",
           "since": "R2023a+",
           "intent": "Predict responses using regression tree"
+        },
+        {
+          "block": "RegressionXGBoost Predict",
+          "ref": "statsLibrary/Regression/RegressionXGBoost Predict",
+          "since": "R2026b+",
+          "intent": "Predict responses using regression XGBoost models"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:33",
-  "generatedAtDatenum": 740309.99552307872
+  "generatedAt": "2026-12-14T01:03:08",
+  "generatedAtDatenum": 740330.04384380789
 }

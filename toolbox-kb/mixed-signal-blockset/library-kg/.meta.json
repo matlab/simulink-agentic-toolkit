@@ -48,10 +48,10 @@
       "library": "Mixed-Signal Blockset",
       "kbFolder": "mixed-signal-blockset",
       "category": "adc-foundation",
-      "hash": "e177a119fe53be88f23a24ad18cfc8eba2cd6ed3fbee09b1846a00637b22a24f",
+      "hash": "1458e311d330cef5a96dacce9bb1027fe34e051e1599721499536954ea2d63b5",
       "fm": {
         "title": "Adc foundation",
-        "description": "ADC building blocks and modulators (5 blocks)",
+        "description": "ADC building blocks and modulators (7 blocks)",
         "tags": [
           "toolbox-kb",
           "mixed-signal-blockset",
@@ -93,6 +93,18 @@
           "ref": "msbAdcFoundation/Sampling Clock Source",
           "since": "R2023a+",
           "intent": "Generate a sampling clock with jitter — use for providing realistic clock signals to ADC models"
+        },
+        {
+          "block": "CT Integrator",
+          "ref": "msbAdcFoundation/CT Integrator",
+          "since": "R2026b+",
+          "intent": "Behavioral continuous-time integrator for continuous-time delta-sigma modulators — use for building CT DSM loop filters"
+        },
+        {
+          "block": "DSM DAC",
+          "ref": "msbAdcFoundation/DSM DAC",
+          "since": "R2026b+",
+          "intent": "Behavioral DAC with INL, gain, offset, and clock-jitter non-idealities — use for the feedback DAC in delta-sigma modulator models"
         }
       ],
       "conflict": []
@@ -340,7 +352,7 @@
       "library": "Mixed-Signal Blockset",
       "kbFolder": "mixed-signal-blockset",
       "category": "utilities",
-      "hash": "5f2d22376d1176bbb4e12b759517a1c4362543f5dc74db153fbead7091d985bf",
+      "hash": "ece2d67c65973880ce069c8143d6d267077774a3717eb18ad324a107a25aa513",
       "fm": {
         "title": "Utilities",
         "description": "General mixed-signal utilities and measurements (14 blocks)",
@@ -407,7 +419,7 @@
         },
         {
           "block": "Eye Measurement",
-          "ref": "msbUtilities/Eye Measurement",
+          "ref": "msbSharedMeasurement/Eye Measurement",
           "since": "R2024a+",
           "intent": "Measure eye diagram parameters — use for extracting eye height, width, and jitter from serial signals"
         },
@@ -443,8 +455,89 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "dac-architectures",
+      "kind": "toolbox",
+      "library": "Mixed-Signal Blockset",
+      "kbFolder": "mixed-signal-blockset",
+      "category": "dac-architectures",
+      "hash": "2f8435a305bbf3363e9e1a713c1f8e8bfb572bfa1682b167e717cb713a78cdc2",
+      "fm": {
+        "title": "Dac architectures",
+        "description": "Complete DAC architecture models (2 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "mixed-signal-blockset",
+          "dac",
+          "binary weighted",
+          "r-2r",
+          "segmented",
+          "digital-to-analog"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Binary Weighted DAC",
+          "ref": "msbDacArchitectures/Binary Weighted DAC",
+          "since": "R2023a+",
+          "intent": "Model an N-bit binary-weighted DAC based on the R-2R resistor architecture."
+        },
+        {
+          "block": "Segmented DAC",
+          "ref": "msbDacArchitectures/Segmented DAC",
+          "since": "R2023a+",
+          "intent": "Convert a large digital input word to analog using up to five binary-weighted segment DACs working together."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "dac-measurements",
+      "kind": "toolbox",
+      "library": "Mixed-Signal Blockset",
+      "kbFolder": "mixed-signal-blockset",
+      "category": "dac-measurements",
+      "hash": "1a6c37da7370026698c305777b63d0f4b9b8dc1018e4a9a6214d3390d02392e3",
+      "fm": {
+        "title": "Dac measurements",
+        "description": "DAC performance measurement (3 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "mixed-signal-blockset",
+          "dac",
+          "snr",
+          "sfdr",
+          "enob",
+          "static error",
+          "testbench"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "DAC AC Measurement",
+          "ref": "msbDacMeasurements/DAC AC Measurement",
+          "since": "R2023a+",
+          "intent": "Measure SNR, SINAD, SFDR, ENOB, noise floor, and settling time of a DAC output."
+        },
+        {
+          "block": "DAC DC Measurement",
+          "ref": "msbDacMeasurements/DAC DC Measurement",
+          "since": "R2023a+",
+          "intent": "Measure static errors and DC performance metrics of a DAC output."
+        },
+        {
+          "block": "DAC Testbench",
+          "ref": "msbDacMeasurements/DAC Testbench",
+          "since": "R2023a+",
+          "intent": "Measure AC or DC performance metrics of a DAC output in a testbench."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:24",
-  "generatedAtDatenum": 740309.99541797454
+  "generatedAt": "2026-12-14T18:25:48",
+  "generatedAtDatenum": 740330.76791890047
 }

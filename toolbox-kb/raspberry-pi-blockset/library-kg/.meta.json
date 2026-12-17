@@ -6,10 +6,10 @@
       "library": "Raspberry Pi Blockset",
       "kbFolder": "raspberry-pi-blockset",
       "category": "raspberry-pi",
-      "hash": "9df0e59ad711fefb3f41b177c7c9c35b2ea32117790edbb606aa4cf740d7cb76",
+      "hash": "4704f77f2b0044c340875452a15f8a99950375946b0eb3492792a3bdd5ecdfb2",
       "fm": {
         "title": "Raspberry pi",
-        "description": "Raspberry Pi hardware peripheral and sensor access (8 blocks)",
+        "description": "Raspberry Pi hardware peripheral and sensor access (82 blocks)",
         "tags": [
           "toolbox-kb",
           "raspberry-pi-blockset",
@@ -69,11 +69,455 @@
           "ref": "raspberrypilib/Utilities",
           "since": "R2023a+",
           "intent": "Access utility functions on Raspberry Pi — use for system control, timing, file operations, or shell command execution on the Pi"
+        },
+        {
+          "block": "8x8 RGB LED Matrix",
+          "ref": "sensehatlib/8x8 RGB LED Matrix\n",
+          "since": "R2026a+",
+          "intent": "Control pixel colors of the Sense HAT 8x8 RGB LED Matrix by writing individual pixels or displaying an 8x8 image."
+        },
+        {
+          "block": "ADS1x15",
+          "ref": "raspberrypiBasiclib/ADS1x15",
+          "since": "R2026a+",
+          "intent": "Read digital output data from the ADC result registers of ADS1015 and ADS1115 ADCs on Raspberry Pi."
+        },
+        {
+          "block": "BME280 Pressure Sensor",
+          "ref": "raspberrypienvironmentalsensorslib/BME280 Pressure Sensor",
+          "since": "R2026a+",
+          "intent": "Measure barometric air pressure, relative humidity, and ambient temperature from a BME280 sensor, with a data-freshness status output."
+        },
+        {
+          "block": "BMM150 Magnetometer",
+          "ref": "raspberrypiIMUsensorslib/BMM150 Magnetometer",
+          "since": "R2026a+",
+          "intent": "Measure magnetic field along X, Y, and Z axes in microtesla from a BMM150 sensor, with a data-freshness status output."
+        },
+        {
+          "block": "BMP280 Pressure Sensor",
+          "ref": "raspberrypienvironmentalsensorslib/BMP280 Pressure Sensor",
+          "since": "R2026a+",
+          "intent": "Measure barometric air pressure and ambient temperature from a BMP280 sensor, with a data-freshness status output."
+        },
+        {
+          "block": "eSpeak Text to Speech",
+          "ref": "raspberrypiAVlib/eSpeak Text to Speech",
+          "since": "R2026a+",
+          "intent": "Convert ASCII text input into speech with the eSpeak synthesizer and play it on the default audio device."
+        },
+        {
+          "block": "Joystick",
+          "ref": "sensehatlib/Joystick",
+          "since": "R2026a+",
+          "intent": "Read the current position of the Sense HAT five-position joystick as a uint8 value from 0 to 5."
+        },
+        {
+          "block": "LPS25H Pressure Sensor",
+          "ref": "sensehatlib/LPS25H Pressure Sensor",
+          "since": "R2026a+",
+          "intent": "Measure barometric air pressure in hectopascal and ambient temperature in degrees Celsius from the Sense HAT LPS25H sensor."
+        },
+        {
+          "block": "LSM9DS1 IMU Sensor",
+          "ref": "sensehatlib/LSM9DS1 IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration, angular rate, and magnetic field along X, Y, and Z axes from the Sense HAT LSM9DS1 IMU."
+        },
+        {
+          "block": "NNG Receive",
+          "ref": "raspberrypiCommlib/NNG Receive",
+          "since": "R2026a+",
+          "intent": "Receive data through nanomsg-next-gen (NNG) using the publish/subscribe protocol and output it as an Nx1 array."
+        },
+        {
+          "block": "NNG Send",
+          "ref": "raspberrypiCommlib/NNG Send",
+          "since": "R2026a+",
+          "intent": "Send scalar or vector data through nanomsg-next-gen (NNG) using the publish/subscribe protocol."
+        },
+        {
+          "block": "Pan Tilt Hat",
+          "ref": "raspberrypiBasiclib/Pan Tilt Hat",
+          "since": "R2026a+",
+          "intent": "Control pan and tilt motions of a Pan Tilt HAT using the PCA9685-based PWM driver, with angles from -90 to 90 degrees."
+        },
+        {
+          "block": "Raspberry Pi Camera Video Capture",
+          "ref": "raspberrypiAVlib/Raspberry Pi Camera Video Capture",
+          "since": "R2026b+",
+          "intent": "Capture live video from a Raspberry Pi CSI camera module using the libcamera driver framework."
+        },
+        {
+          "block": "RTSP Video Stream Receive",
+          "ref": "raspberrypiAVlib/RTSP Video Stream Receive",
+          "since": "R2026a+",
+          "intent": "Receive video frames from a network RTSP stream on Raspberry Pi and output one image frame per sample time."
+        },
+        {
+          "block": "RTSP Video Stream Transmit",
+          "ref": "raspberrypiAVlib/RTSP Video Stream Transmit",
+          "since": "R2026a+",
+          "intent": "Stream image data from Raspberry Pi to the network over an RTSP video stream."
+        },
+        {
+          "block": "Serial Read",
+          "ref": "raspberrypiCommlib/Serial Read",
+          "since": "R2026a+",
+          "intent": "Read data from a serial device on Raspberry Pi and output the received values as an Nx1 array."
+        },
+        {
+          "block": "Serial Write",
+          "ref": "raspberrypiCommlib/Serial Write",
+          "since": "R2026a+",
+          "intent": "Write an Nx1 or 1xN array of data to a serial device from Raspberry Pi."
+        },
+        {
+          "block": "SSD1306 OLED Display",
+          "ref": "raspberrypiBasiclib/SSD1306 OLED Display",
+          "since": "R2026a+",
+          "intent": "Display text or an image buffer at a specified position on an SSD1306 OLED display connected to Raspberry Pi."
+        },
+        {
+          "block": "Standard Servo Write",
+          "ref": "raspberrypiBasiclib/Standard Servo Write",
+          "since": "R2026a+",
+          "intent": "Set the shaft position of a standard servo motor to an angle between 0 and 180 degrees from Raspberry Pi."
+        },
+        {
+          "block": "TMP102 Temperature Sensor",
+          "ref": "raspberrypienvironmentalsensorslib/TMP102 Temperature Sensor",
+          "since": "R2026a+",
+          "intent": "Read ambient temperature in degrees Celsius from a TMP102 sensor, with optional alert-pin threshold limits."
+        },
+        {
+          "block": "WebSocket Publish",
+          "ref": "raspberrypiNetworklib/WebSocket Publish",
+          "since": "R2026a+",
+          "intent": "Publish up to 10 one-dimensional data arrays in JSON format from a WebSocket server hosted on Raspberry Pi."
+        },
+        {
+          "block": "WebSocket Subscribe",
+          "ref": "raspberrypiNetworklib/WebSocket Subscribe",
+          "since": "R2026a+",
+          "intent": "Subscribe to JSON data received by a WebSocket server and output up to 10 signals with a validity status."
+        },
+        {
+          "block": "ADXL34x Accelerometer",
+          "ref": "raspberrypiIMUsensorslib/ADXL34x Accelerometer",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration along X, Y, and Z axes from an ADXL34x family accelerometer as a 1x3 vector in m/s^2."
+        },
+        {
+          "block": "ALSA Audio Capture",
+          "ref": "raspberrypiAVlib/ALSA Audio Capture",
+          "since": "R2026a+",
+          "intent": "Capture audio from the sound card using the ALSA driver framework, outputting an NxC array of samples per channel."
+        },
+        {
+          "block": "ALSA Audio Playback",
+          "ref": "raspberrypiAVlib/ALSA Audio Playback",
+          "since": "R2026a+",
+          "intent": "Send NxC int8, int16, or int32 audio data to the sound card for playback using the ALSA driver framework."
+        },
+        {
+          "block": "Audio File Read",
+          "ref": "raspberrypiAVlib/Audio File Read",
+          "since": "R2026a+",
+          "intent": "Read audio frames from an audio file selected on the host PC, outputting an NxC int16 array per channel."
+        },
+        {
+          "block": "BMI160 IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/BMI160 IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration, angular rate, and temperature from a BMI160 sensor, plus magnetic field via a secondary BMM150 sensor."
+        },
+        {
+          "block": "CAN FD Receive",
+          "ref": "raspberrypiCommlib/CAN FD Receive",
+          "since": "R2026b+",
+          "intent": "Receive CAN FD messages from a CAN interface as a raw uint8 array or as a Simulink CAN Msg bus signal."
+        },
+        {
+          "block": "CAN FD Transmit",
+          "ref": "raspberrypiCommlib/CAN FD Transmit",
+          "since": "R2026b+",
+          "intent": "Transmit CAN FD messages over a CAN interface from a raw uint8 array or a CAN FD Pack bus signal, with optional bit rate switching."
+        },
+        {
+          "block": "CAN Receive",
+          "ref": "raspberrypiCommlib/CAN Receive",
+          "since": "R2026a+",
+          "intent": "Receive CAN messages from a CAN network as a raw uint8 array or as a Simulink CAN Msg bus signal."
+        },
+        {
+          "block": "CAN Transmit",
+          "ref": "raspberrypiCommlib/CAN Transmit",
+          "since": "R2026a+",
+          "intent": "Transmit CAN messages to a CAN network from a raw uint8 array or a bus signal from a CAN Pack block."
+        },
+        {
+          "block": "CCS811 Air Quality Sensor",
+          "ref": "raspberrypienvironmentalsensorslib/CCS811 Air Quality Sensor",
+          "since": "R2026a+",
+          "intent": "Measure equivalent CO2 (eCO2) and equivalent total volatile organic compound (eTVOC) concentration from a CCS811 air quality sensor."
+        },
+        {
+          "block": "Encoder",
+          "ref": "raspberrypiBasiclib/Encoder",
+          "since": "R2026a+",
+          "intent": "Measure the rotation of a motor as an int32 encoder tick count, with reset each sample or on a non-zero input."
+        },
+        {
+          "block": "External Interrupt",
+          "ref": "raspberrypiBasiclib/External Interrupt",
+          "since": "R2026a+",
+          "intent": "Trigger a downstream function-call subsystem from an interrupt service routine when the selected external interrupt occurs."
+        },
+        {
+          "block": "GPIO Read",
+          "ref": "raspberrypiBasiclib/GPIO Read",
+          "since": "R2026a+",
+          "intent": "Read the logical value of a Raspberry Pi GPIO pin configured as an input."
+        },
+        {
+          "block": "GPIO Write",
+          "ref": "raspberrypiBasiclib/GPIO Write",
+          "since": "R2026a+",
+          "intent": "Set the logical value of a Raspberry Pi GPIO pin configured as an output."
+        },
+        {
+          "block": "HTS221 Humidity Sensor",
+          "ref": "sensehatlib/HTS221 Humidity Sensor",
+          "since": "R2026a+",
+          "intent": "Measure relative humidity in percent and ambient temperature in degrees Celsius from the Sense HAT HTS221 humidity sensor."
+        },
+        {
+          "block": "HTTP Client",
+          "ref": "raspberrypiNetworklib/HTTP Client",
+          "since": "R2026a+",
+          "intent": "Send and receive data to and from an HTTP server over an HTTP(S) connection, with status, error, and response outputs."
+        },
+        {
+          "block": "I2C Controller Read",
+          "ref": "raspberrypiCommlib/I2C Controller Read",
+          "since": "R2026a+",
+          "intent": "Read data from an I2C peripheral device or an I2C peripheral device register, outputting an Nx1 array."
+        },
+        {
+          "block": "I2C Controller Write",
+          "ref": "raspberrypiCommlib/I2C Controller Write",
+          "since": "R2026a+",
+          "intent": "Write an array of data to an I2C peripheral device or an I2C peripheral device register."
+        },
+        {
+          "block": "ICM20948 IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/ICM20948 IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration, angular velocity, magnetic field along X, Y, and Z axes, and temperature from an ICM20948 IMU sensor."
+        },
+        {
+          "block": "LED",
+          "ref": "raspberrypiBasiclib/LED",
+          "since": "R2026a+",
+          "intent": "Turn a built-in LED on the Raspberry Pi board on or off."
+        },
+        {
+          "block": "LPS22HB Pressure Sensor",
+          "ref": "raspberrypienvironmentalsensorslib/LPS22HB Pressure Sensor",
+          "since": "R2026a+",
+          "intent": "Measure barometric air pressure in Pascal and ambient temperature in degrees Celsius from an LPS22HB pressure sensor."
+        },
+        {
+          "block": "LSM303C IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM303C IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration, magnetic field along X, Y, and Z axes, and temperature from an LSM303C IMU sensor."
+        },
+        {
+          "block": "LSM6DS3 IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DS3 IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DS3 IMU sensor."
+        },
+        {
+          "block": "LSM6DS3H IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DS3H IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DS3H IMU sensor."
+        },
+        {
+          "block": "LSM6DSL IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DSL IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DSL IMU sensor."
+        },
+        {
+          "block": "LSM6DSM IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DSM IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DSM IMU sensor."
+        },
+        {
+          "block": "LSM6DSO IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DSO IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DSO IMU sensor."
+        },
+        {
+          "block": "LSM6DSR IMU Sensor",
+          "ref": "raspberrypiIMUsensorslib/LSM6DSR IMU Sensor",
+          "since": "R2026a+",
+          "intent": "Measure linear acceleration and angular velocity along X, Y, and Z axes, and temperature from an LSM6DSR IMU sensor."
+        },
+        {
+          "block": "MQTT Publish",
+          "ref": "raspberrypiIOTlib/MQTT Publish",
+          "since": "R2026a+",
+          "intent": "Publish a string or uint8 ASCII payload to an MQTT broker on a specified topic, with optional retain flag."
+        },
+        {
+          "block": "MQTT Subscribe",
+          "ref": "raspberrypiIOTlib/MQTT Subscribe",
+          "since": "R2026a+",
+          "intent": "Subscribe to an MQTT topic and receive messages from the broker as an ASCII uint8 array, with selectable QoS."
+        },
+        {
+          "block": "Modbus TCP/IP Client Read",
+          "ref": "raspberrypiNetworklib/Modbus TCP//IP Client Read",
+          "since": "R2026a+",
+          "intent": "Read boolean or uint16 data from register(s) of a Modbus server device on the network as a Modbus TCP/IP client."
+        },
+        {
+          "block": "Modbus TCP/IP Client Write",
+          "ref": "raspberrypiNetworklib/Modbus TCP//IP Client Write",
+          "since": "R2026a+",
+          "intent": "Write boolean or uint16 data to specific register(s) of a Modbus server device over TCP/IP as a Modbus client."
+        },
+        {
+          "block": "Modbus TCP/IP Server Read",
+          "ref": "raspberrypiNetworklib/Modbus TCP//IP Server Read",
+          "since": "R2026a+",
+          "intent": "Read a register on the Raspberry Pi acting as a Modbus TCP/IP server device, outputting data and read status."
+        },
+        {
+          "block": "Modbus TCP/IP Server Write",
+          "ref": "raspberrypiNetworklib/Modbus TCP//IP Server Write",
+          "since": "R2026a+",
+          "intent": "Write boolean or uint16 data to specific register(s) of the Raspberry Pi acting as a Modbus TCP/IP server device."
+        },
+        {
+          "block": "PWM",
+          "ref": "raspberrypiBasiclib/PWM",
+          "since": "R2026a+",
+          "intent": "Generate a PWM square waveform on a specified output pin, with block input setting the duty cycle from 0 to 1."
+        },
+        {
+          "block": "Protocol Decoder",
+          "ref": "raspberrypiutilitieslib/Protocol Decoder",
+          "since": "R2026a+",
+          "intent": "Decode a uint8 byte stream into signals for specified packet fields, with header, terminator, and optional checksum validation."
+        },
+        {
+          "block": "Protocol Encoder",
+          "ref": "raspberrypiutilitieslib/Protocol Encoder",
+          "since": "R2026a+",
+          "intent": "Encode input data into a uint8 byte stream using a specified packet structure, header, terminator, and optional checksum."
+        },
+        {
+          "block": "SDL Video Display",
+          "ref": "raspberrypiAVlib/SDL Video Display",
+          "since": "R2026a+",
+          "intent": "Display a video stream on the Raspberry Pi using the Simple DirectMedia Layer (SDL) multimedia library."
+        },
+        {
+          "block": "SPI Controller Transfer",
+          "ref": "raspberrypiCommlib/SPI Controller Transfer",
+          "since": "R2026a+",
+          "intent": "Write data to and read data from an SPI peripheral device, outputting an array of the same size and type as the input."
+        },
+        {
+          "block": "SPI Register Read",
+          "ref": "raspberrypiCommlib/SPI Register Read",
+          "since": "R2026a+",
+          "intent": "Read data of specified type and length from registers of an SPI peripheral device, outputting an Nx1 array."
+        },
+        {
+          "block": "SPI Register Write",
+          "ref": "raspberrypiCommlib/SPI Register Write",
+          "since": "R2026a+",
+          "intent": "Write block input data to registers of an SPI peripheral device starting at a specified register address."
+        },
+        {
+          "block": "TCP/IP Receive",
+          "ref": "raspberrypiNetworklib/TCP//IP Receive",
+          "since": "R2026a+",
+          "intent": "Receive TCP/IP packets from another TCP/IP host on a network in server or client connection mode."
+        },
+        {
+          "block": "TCP/IP Send",
+          "ref": "raspberrypiNetworklib/TCP//IP Send",
+          "since": "R2026a+",
+          "intent": "Send TCP/IP packets to another TCP/IP host on a network in server or client connection mode."
+        },
+        {
+          "block": "TalkBack Read",
+          "ref": "raspberrypiIOTlib/TalkBack Read",
+          "since": "R2026a+",
+          "intent": "Read commands from a TalkBack ID queue on the ThingSpeak IoT analytics platform as a string or ASCII vector."
+        },
+        {
+          "block": "TalkBack Write",
+          "ref": "raspberrypiIOTlib/TalkBack Write",
+          "since": "R2026a+",
+          "intent": "Write commands to a TalkBack ID on the ThingSpeak IoT analytics platform, executed when the trigger input is non-zero."
+        },
+        {
+          "block": "ThingSpeak Read",
+          "ref": "raspberrypiIOTlib/ThingSpeak Read",
+          "since": "R2026a+",
+          "intent": "Read data stored in a ThingSpeak channel on the MathWorks IoT analytics platform."
+        },
+        {
+          "block": "ThingSpeak Write",
+          "ref": "raspberrypiIOTlib/ThingSpeak Write",
+          "since": "R2026a+",
+          "intent": "Send numeric scalar data to fields of a ThingSpeak channel on the MathWorks IoT analytics platform at a set update interval."
+        },
+        {
+          "block": "UDP Receive",
+          "ref": "raspberrypiNetworklib/UDP Receive",
+          "since": "R2026a+",
+          "intent": "Receive UDP packets from another UDP host on a network at the specified local IP port."
+        },
+        {
+          "block": "UDP Send",
+          "ref": "raspberrypiNetworklib/UDP Send",
+          "since": "R2026a+",
+          "intent": "Send UDP packets to another UDP host on a network at a specified remote IP address and port."
+        },
+        {
+          "block": "Ultrasonic Sensor",
+          "ref": "raspberrypisensorlib/Ultrasonic Sensor",
+          "since": "R2026a+",
+          "intent": "Measure the distance to an object in meters using an ultrasonic sensor, outputting 0 when out of range."
+        },
+        {
+          "block": "V4L2 Video Capture",
+          "ref": "raspberrypiAVlib/V4L2 Video Capture",
+          "since": "R2026a+",
+          "intent": "Capture video from a USB camera using the V4L2 driver framework, with configurable image size and pixel format."
+        },
+        {
+          "block": "VL53L0X Time Of Flight Sensor",
+          "ref": "raspberrypisensorlib/VL53L0X Time Of Flight Sensor",
+          "since": "R2026a+",
+          "intent": "Measure distance to a target in millimeters over a 25-degree field of view using a VL53L0X time-of-flight sensor."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:26",
-  "generatedAtDatenum": 740309.99544621527
+  "generatedAt": "2026-12-14T18:54:11",
+  "generatedAtDatenum": 740330.78763369215
 }

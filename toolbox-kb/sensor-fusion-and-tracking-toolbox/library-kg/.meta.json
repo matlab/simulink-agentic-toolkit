@@ -140,10 +140,10 @@
       "library": "Sensor Fusion and Tracking Toolbox",
       "kbFolder": "sensor-fusion-and-tracking-toolbox",
       "category": "scenario-utilities",
-      "hash": "2aded52183f9bd1bc0c679d44db7354da0423f08596ab8d2964569338cd3d82f",
+      "hash": "b71304bd35cdca22f857ff2bc46e287df4f5ac23bcf6d984594f5f3b3f6ae357",
       "fm": {
         "title": "Scenario utilities",
-        "description": "Scenario readers, sensors, and data utilities (5 blocks)",
+        "description": "Scenario readers, sensors, and data utilities (6 blocks)",
         "tags": [
           "toolbox-kb",
           "sensor-fusion-and-tracking-toolbox",
@@ -185,6 +185,12 @@
           "ref": "trackingutilitieslib/Track Concatenation",
           "since": "R2023a+",
           "intent": "Merge track lists from multiple trackers — use for combining tracks before feeding into a track-to-track fuser"
+        },
+        {
+          "block": "GPS",
+          "ref": "mspsensorlib/GPS",
+          "since": "R2023a+",
+          "intent": "Simulate noise-corrupted GPS position and velocity measurements from true motion using the WGS84 earth model — use for testing navigation and fusion filters"
         }
       ],
       "conflict": []
@@ -261,8 +267,64 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "uncategorized",
+      "kind": "toolbox",
+      "library": "Sensor Fusion and Tracking Toolbox",
+      "kbFolder": "sensor-fusion-and-tracking-toolbox",
+      "category": "uncategorized",
+      "hash": "6ecb9e5172782e0dbd199fb85d61b9d72bafdca0cdc8158962054715c6bd9adf",
+      "fm": {
+        "title": "Uncategorized",
+        "description": "Blocks for Uncategorized (6 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "sensor-fusion-and-tracking-toolbox"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "AHRS",
+          "ref": "mspfiltlib/AHRS",
+          "since": "R2023a+",
+          "intent": "Estimate orientation using an Attitude and Heading Reference System filter — use for fusing accelerometer, gyroscope, and magnetometer data into robust orientation estimates"
+        },
+        {
+          "block": "Complementary Filter",
+          "ref": "mspfiltlib/Complementary Filter",
+          "since": "R2023a+",
+          "intent": "Estimate orientation using a complementary filter — use for lightweight sensor fusion of accelerometer and gyroscope with tunable trust between sensors"
+        },
+        {
+          "block": "IMU Filter",
+          "ref": "mspfiltlib/IMU Filter",
+          "since": "R2023b+",
+          "intent": "Estimate orientation from IMU data using a Kalman-based filter — use for accurate attitude estimation from noisy accelerometer and gyroscope measurements"
+        },
+        {
+          "block": "ecompass",
+          "ref": "mspfiltlib/ecompass",
+          "since": "R2024a+",
+          "intent": "Compute heading from accelerometer and magnetometer readings — use for determining magnetic north direction in tilt-compensated compass applications"
+        },
+        {
+          "block": "IMU",
+          "ref": "mspsensorlib/IMU",
+          "since": "R2023a+",
+          "intent": "Simulate inertial measurement unit sensor readings — use for generating realistic accelerometer and gyroscope measurements with configurable noise models"
+        },
+        {
+          "block": "INS",
+          "ref": "mspsensorlib/INS",
+          "since": "R2023a+",
+          "intent": "Simulate inertial navigation system and GNSS/GPS outputs by adding noise to input position, velocity, and orientation — use for testing navigation and fusion algorithms"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:28",
-  "generatedAtDatenum": 740309.995463044
+  "generatedAt": "2026-12-14T01:54:13",
+  "generatedAtDatenum": 740330.079323206
 }

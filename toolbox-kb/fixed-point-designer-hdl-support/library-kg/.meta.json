@@ -122,10 +122,10 @@
       "library": "Fixed-Point Designer HDL Support",
       "kbFolder": "fixed-point-designer-hdl-support",
       "category": "math-operations",
-      "hash": "52ed1dc41db938cca26b3de20c7dc3197264bf3875a1774408ee5147cad1b2bc",
+      "hash": "2a35620f9243a9c4f91f64e85d1e7fac02e2a82693e5fb1b15de034350f1a26b",
       "fm": {
         "title": "Math operations",
-        "description": "HDL-optimized scalar math functions (10 blocks)",
+        "description": "HDL-optimized scalar math functions (19 blocks)",
         "tags": [
           "toolbox-kb",
           "fixed-point-designer-hdl-support",
@@ -202,6 +202,60 @@
           "ref": "embeddedMatrixLib/Math Operations/Real Reciprocal HDL Optimized",
           "since": "R2023a+",
           "intent": "Compute 1/x optimized for HDL — use for reciprocal computation in FPGA signal processing"
+        },
+        {
+          "block": "Exp HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Exp HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the base-e exponential with an HDL-optimized implementation — use for exp in fixed-point HDL designs"
+        },
+        {
+          "block": "Log10 HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Log10 HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the base-10 logarithm with an HDL-optimized implementation — use for log10 in fixed-point HDL designs"
+        },
+        {
+          "block": "Log2 HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Log2 HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the base-2 logarithm with an HDL-optimized implementation — use for log2 in fixed-point HDL designs"
+        },
+        {
+          "block": "Logarithm HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Logarithm HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute an arbitrary-base logarithm with an HDL-optimized implementation — use for logarithms of any base in fixed-point HDL designs"
+        },
+        {
+          "block": "Natural Logarithm HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Natural Logarithm HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the natural (base-e) logarithm with an HDL-optimized implementation — use for ln in fixed-point HDL designs"
+        },
+        {
+          "block": "Pow10 HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Pow10 HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the base-10 exponential (10^u) with an HDL-optimized implementation — use for 10^u in fixed-point HDL designs"
+        },
+        {
+          "block": "Pow2 HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Pow2 HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute the base-2 exponential (2^u) with an HDL-optimized implementation — use for 2^u in fixed-point HDL designs"
+        },
+        {
+          "block": "Power HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Power HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute an arbitrary-base exponential with an HDL-optimized implementation — use for b^u in fixed-point HDL designs"
+        },
+        {
+          "block": "Real Reciprocal Square Root HDL Optimized",
+          "ref": "embeddedMatrixLib/Math Operations/Real Reciprocal Square Root HDL Optimized",
+          "since": "R2026b+",
+          "intent": "Compute y = 1/sqrt(|u|) for a real input with optimized HDL code — use for vector normalization in fixed-point HDL designs"
         }
       ],
       "conflict": []
@@ -332,8 +386,34 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "uncategorized",
+      "kind": "toolbox",
+      "library": "Fixed-Point Designer HDL Support",
+      "kbFolder": "fixed-point-designer-hdl-support",
+      "category": "uncategorized",
+      "hash": "caff5bf950f47b673ca19cdb784927fbff7332c85a84a807ebc3efe438a1f2ff",
+      "fm": {
+        "title": "Uncategorized",
+        "description": "Blocks for Uncategorized (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "fixed-point-designer-hdl-support"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Extract MSB",
+          "ref": "embeddedMatrixLib/Logic and Bit Operations/Extract MSB",
+          "since": "R2026b+",
+          "intent": "Extract the most significant bit of the input — use for bit-level logic in fixed-point HDL designs"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:21",
-  "generatedAtDatenum": 740309.99539207178
+  "generatedAt": "2026-12-14T01:19:43",
+  "generatedAtDatenum": 740330.0553656019
 }

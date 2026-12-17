@@ -6,7 +6,7 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "control-references",
-      "hash": "03ada866637945ad62ac125e8889daac2aafa6398ff875d86b449ea2a730414a",
+      "hash": "a906895af4a87bfd252051fb898df0704e41abe25a4882e7857a44f9e5cc5e9a",
       "fm": {
         "title": "Control references",
         "description": "Torque/current/speed reference generators and feed-forward blocks that produce commands for FOC and vector control loops (17 blocks)",
@@ -25,7 +25,7 @@
       "rows": [
         {
           "block": "ACIM Control Reference",
-          "ref": "mcblib/Controls/Control Reference/ACIM Control Reference",
+          "ref": "mcbcontrolslib/ACIM Control Reference",
           "since": "R2023a+",
           "intent": "Compute id/iq current references for an induction motor from a torque or speed command — use as the outer setpoint block inside an ACIM field-oriented control loop"
         },
@@ -49,43 +49,43 @@
         },
         {
           "block": "DQ Limiter",
-          "ref": "mcblib/Controls/Control Reference/DQ Limiter",
+          "ref": "mcbcontrolslib/DQ Limiter",
           "since": "R2023a+",
           "intent": "Saturate d and q current or voltage vectors while preserving their angle — use to enforce inverter voltage limits or maximum current envelopes without distorting the commanded direction"
         },
         {
           "block": "LUT based ACIM Control Reference",
-          "ref": "mcblib/Controls/Control Reference/LUT based ACIM Control Reference",
+          "ref": "mcbacimnonlinearlib/LUT based ACIM Control Reference",
           "since": "R2026a+",
           "intent": "Look up id/iq current references for an induction motor from precomputed tables indexed by torque and speed — use when torque linearity across the operating envelope matters more than analytical simplicity"
         },
         {
           "block": "LUT based PMSM Control Reference",
-          "ref": "mcblib/Controls/Control Reference/LUT based PMSM Control Reference",
+          "ref": "mcbpmsmnonlinearlib/LUT based PMSM Control Reference",
           "since": "R2023a+",
           "intent": "Look up id/iq current references for a PMSM from precomputed torque/speed tables — use for MTPA and field-weakening operation of interior PMSMs where closed-form solutions are inaccurate"
         },
         {
           "block": "LUT based SynRM Control Reference",
-          "ref": "mcblib/Controls/Control Reference/LUT based SynRM Control Reference",
+          "ref": "mcbsynrmnonlinearlib/LUT based SynRM Control Reference",
           "since": "R2024a+",
           "intent": "Look up id/iq current references for a synchronous reluctance motor from precomputed tables — use to achieve optimal torque-per-ampere operation across the full SynRM operating map"
         },
         {
           "block": "MTPA Control Reference",
-          "ref": "mcblib/Controls/Control Reference/MTPA Control Reference",
+          "ref": "mcbcontrolslib/MTPA Control Reference",
           "since": "R2023a+",
           "intent": "Compute maximum torque per ampere (MTPA) d/q current references analytically from motor parameters — use for interior PMSMs to minimize copper losses at a given torque command"
         },
         {
           "block": "PMSM FeedForward Control",
-          "ref": "mcblib/Controls/Control Reference/PMSM FeedForward Control",
+          "ref": "mcbpmsmnonlinearlib/PMSM FeedForward Control",
           "since": "R2023a+",
           "intent": "Add decoupling voltage feed-forward terms for PMSM FOC — use to cancel back-EMF and cross-axis coupling and improve current-loop transient response"
         },
         {
           "block": "PMSM Torque Estimator",
-          "ref": "mcblib/Controls/Control Reference/PMSM Torque Estimator",
+          "ref": "mcbpmsmnonlinearlib/PMSM Torque Estimator",
           "since": "R2023a+",
           "intent": "Estimate PMSM electromagnetic torque from measured d/q currents and machine parameters — use for torque feedback, monitoring, or verification without a torque sensor"
         },
@@ -97,25 +97,25 @@
         },
         {
           "block": "SRM Commutation",
-          "ref": "mcblib/Controls/Control Reference/SRM Commutation",
+          "ref": "mcbsrmlib/SRM Commutation",
           "since": "R2023a+",
           "intent": "Sequence phase excitation for a switched reluctance motor based on rotor position — use as the electrical commutation logic for SRM drives"
         },
         {
           "block": "Six Step Commutation",
-          "ref": "mcblib/Controls/Control Reference/Six Step Commutation",
+          "ref": "mcbcontrolslib/Six Step Commutation",
           "since": "R2023a+",
           "intent": "Drive a BLDC motor in six-step (trapezoidal) commutation based on Hall sensor states — use for simple, robust BLDC control without full field-oriented control"
         },
         {
           "block": "SynRM FeedForward Control",
-          "ref": "mcblib/Controls/Control Reference/SynRM FeedForward Control",
+          "ref": "mcbsynrmnonlinearlib/SynRM FeedForward Control",
           "since": "R2024a+",
           "intent": "Add voltage feed-forward decoupling for a synchronous reluctance motor FOC loop — use to compensate cross-axis coupling and improve dynamic response"
         },
         {
           "block": "SynRM Torque Estimator",
-          "ref": "mcblib/Controls/Control Reference/SynRM Torque Estimator",
+          "ref": "mcbsynrmnonlinearlib/SynRM Torque Estimator",
           "since": "R2024a+",
           "intent": "Estimate synchronous reluctance motor torque from d/q currents and saturated inductance data — use for torque feedback or monitoring in SynRM drives"
         },
@@ -134,10 +134,10 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "controllers",
-      "hash": "a30422ae313b425a8a6495b901c76192ecc732d48495f58d00db6be80b8f0ea9",
+      "hash": "175e8df4b350323bef4faf664a6b9db3c817115c88ae5eed709be92479033ad8",
       "fm": {
         "title": "Controllers",
-        "description": "Closed-loop current, speed, and voltage controllers plus autotuning and gain-selection helpers (8 blocks)",
+        "description": "Closed-loop current, speed, and voltage controllers plus autotuning and gain-selection helpers (15 blocks)",
         "tags": [
           "toolbox-kb",
           "motor-control-blockset",
@@ -160,25 +160,25 @@
         },
         {
           "block": "FOC Default Controller Gains",
-          "ref": "mcblib/Controls/Controllers/FOC Default Controller Gains",
+          "ref": "mcbcontrollergainlib/FOC Default Controller Gains",
           "since": "R2023b+",
           "intent": "Compute default PI gains for current, speed, and flux loops from motor parameters and bandwidth targets — use as a starting point before autotuning or hand tuning"
         },
         {
           "block": "Field Oriented Control Autotuner",
-          "ref": "mcblib/Controls/Controllers/Field Oriented Control Autotuner",
+          "ref": "focautotunershared/Field Oriented Control Autotuner",
           "since": "R2023a+",
           "intent": "Run a closed-loop system-identification and gain-tuning routine on a live FOC drive — use to derive current, speed, and field-weakening PI gains automatically on target hardware"
         },
         {
           "block": "Field-Oriented Current Controller",
-          "ref": "mcblib/Controls/Controllers/Field-Oriented Current Controller",
+          "ref": "mcbfoclib/Field-Oriented Current Controller",
           "since": "R2023b+",
           "intent": "Regulate d and q axis currents to their references with decoupled PI loops and voltage limiting — use as the inner current loop of any FOC-based motor drive"
         },
         {
           "block": "I-F Controller",
-          "ref": "mcblib/Controls/Controllers/I-F Controller",
+          "ref": "mcbpmsmiflib/I-F Controller",
           "since": "R2024a+",
           "intent": "Drive a PMSM in open-loop current mode with a rotating angle ramp — use during sensorless startup before the position observer converges"
         },
@@ -190,15 +190,57 @@
         },
         {
           "block": "Sensorless Six-Step Commutation",
-          "ref": "mcblib/Controls/Controllers/Sensorless Six-Step Commutation",
+          "ref": "mcbsensorlesssixsteplib/Sensorless Six-Step Commutation",
           "since": "R2025a+",
           "intent": "Perform BLDC six-step commutation using back-EMF zero-crossing detection instead of Hall sensors — use for low-cost BLDC drives without position feedback"
         },
         {
           "block": "VbyF Controller",
-          "ref": "mcblib/Controls/Controllers/VbyF Controller",
+          "ref": "mcbpmsmvflib/VbyF Controller",
           "since": "R2023b+",
           "intent": "Produce a stator voltage reference proportional to frequency for scalar V/F control of induction motors — use when full-vector control is unnecessary, e.g. fans and pumps"
+        },
+        {
+          "block": "PI Controller",
+          "ref": "mcblib/Control/Induction Machine/Controllers/PI Controller",
+          "since": "R2026b+",
+          "intent": "Discrete PI controller with anti-windup and output saturation tailored for motor-control loops — use to build custom current, speed, position, or flux regulators"
+        },
+        {
+          "block": "PFC Current Controller",
+          "ref": "pccpfclib/PFC Current Controller",
+          "since": "R2026b+",
+          "intent": "Regulate inductor current in a power factor correction boost converter using discrete-time PI control with saturation, anti-windup, and external reset"
+        },
+        {
+          "block": "PFC Voltage Controller",
+          "ref": "pccpfclib/PFC Voltage Controller ",
+          "since": "R2026b+",
+          "intent": "Regulate DC bus voltage in a power factor correction boost converter using discrete-time PI control with saturation, anti-windup, and external reset"
+        },
+        {
+          "block": "PR Controller",
+          "ref": "mcbpccprcontrollerlib/PR Controller",
+          "since": "R2026b+",
+          "intent": "Track sinusoidal AC signals at a specified resonant frequency using an ideal or damped proportional-resonant controller"
+        },
+        {
+          "block": "Resonant Converter Gains",
+          "ref": "pccresonantconvlib/Resonant Converter Gains",
+          "since": "R2026b+",
+          "intent": "Compute voltage controller gains for an LLC resonant converter using direct frequency control, output as a bus for the Resonant Voltage Controller"
+        },
+        {
+          "block": "Resonant Voltage Controller",
+          "ref": "pccresonantconvlib/Resonant Voltage Controller ",
+          "since": "R2026b+",
+          "intent": "Regulate resonant converter output voltage with a PI or higher-order compensator producing frequency or time-shift control output"
+        },
+        {
+          "block": "Soft Charge Control",
+          "ref": "pccsoftcharge/Soft Charge Control",
+          "since": "R2026b+",
+          "intent": "Generate thyristor gate pulses that ramp turn-on time to soft-charge the DC bus capacitor in a totem-pole PFC"
         }
       ],
       "conflict": []
@@ -209,7 +251,7 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "inverters",
-      "hash": "c3ed0bb3b1ca0a1c6f89d1095890ed6127c2bb0a1f94f12c041f47a6a91f6a5c",
+      "hash": "4bdd65eba6cc8f68113789fcd6005db9a0155a79d6d7eea089989339172542ff",
       "fm": {
         "title": "Inverters",
         "description": "Average-value inverter models that convert DC bus voltage and modulation signals into three-phase output for simulation (2 blocks)",
@@ -227,13 +269,13 @@
       "rows": [
         {
           "block": "Average-Value Inverter",
-          "ref": "mcblib/Electrical Systems/Inverters/Average-Value Inverter",
+          "ref": "mcbplantlib/Average-Value Inverter",
           "since": "R2023a+",
           "intent": "Model a three-phase inverter as an ideal voltage source proportional to duty cycle — use for fast, non-switching plant simulations of FOC loops when switching harmonics are not of interest"
         },
         {
           "block": "BLDC Average-Value Inverter",
-          "ref": "mcblib/Electrical Systems/Inverters/BLDC Average-Value Inverter",
+          "ref": "mcbplantlib/BLDC Average-Value Inverter",
           "since": "R2023a+",
           "intent": "Average-value inverter model tailored for six-step BLDC commutation — use in trapezoidal-drive simulations where individual switching events can be abstracted away"
         }
@@ -246,10 +288,10 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "math-transforms",
-      "hash": "e2d94667fe77350ef4651c45171745efd11babbd6646ef1c6ca6b8295163db0f",
+      "hash": "f47cc2cacc5fdf9d08b746a18c943aecf57bbbd29fe6b05fa2b1409a5d540723",
       "fm": {
         "title": "Math transforms",
-        "description": "Clarke/Park and multi-phase transforms, PWM math, and trig utilities used inside FOC and vector-control math paths (12 blocks)",
+        "description": "Clarke/Park and multi-phase transforms, PWM math, and trig utilities used inside FOC and vector-control math paths (15 blocks)",
         "tags": [
           "toolbox-kb",
           "motor-control-blockset",
@@ -266,19 +308,19 @@
       "rows": [
         {
           "block": "3-Phase Sine Voltage Generator",
-          "ref": "mcblib/Controls/Math Transforms/3-Phase Sine Voltage Generator",
+          "ref": "mcbcontrolslib/3-Phase Sine Voltage Generator",
           "since": "R2023a+",
           "intent": "Generate a balanced three-phase sinusoidal voltage set from a magnitude and frequency command — use to drive AC motor models open-loop or synthesize test stimuli"
         },
         {
           "block": "6-Phase Inverse VSD Transform",
-          "ref": "mcblib/Controls/Math Transforms/6-Phase Inverse VSD Transform",
+          "ref": "mcbmultiphasemathlib/6-Phase Inverse VSD Transform",
           "since": "R2024b+",
           "intent": "Convert alpha/beta reference voltages back to six-phase (dual three-phase) output — use to drive six-phase inverters after control computations are done in the reduced frame"
         },
         {
           "block": "6-Phase VSD Transform",
-          "ref": "mcblib/Controls/Math Transforms/6-Phase VSD Transform",
+          "ref": "mcbmultiphasemathlib/6-Phase VSD Transform",
           "since": "R2024b+",
           "intent": "Apply the Vector Space Decomposition transform to convert six measured phase currents into two orthogonal subspaces — use for control of six-phase motors and to isolate harmonic content"
         },
@@ -308,7 +350,7 @@
         },
         {
           "block": "PWM Reference Generator",
-          "ref": "mcblib/Controls/Math Transforms/PWM Reference Generator",
+          "ref": "mcbcontrolslib/PWM Reference Generator",
           "since": "R2023a+",
           "intent": "Generate space-vector or sine-triangle PWM duty cycles from three-phase voltage references — use to drive a three-phase inverter from an FOC or vector controller"
         },
@@ -335,6 +377,24 @@
           "ref": "mcblib/Controls/Math Transforms/atan2",
           "since": "R2023a+",
           "intent": "Compute the four-quadrant arctangent using an embedded-optimized implementation — use to recover electrical angles from alpha/beta components on fixed-point targets"
+        },
+        {
+          "block": "Quadrature Oscillator",
+          "ref": "mcbpccquadosclib/Quadrature Oscillator",
+          "since": "R2026b+",
+          "intent": "Generate sine and cosine waves from an input angular frequency in radians per second"
+        },
+        {
+          "block": "Clarke to Park Angle Transform",
+          "ref": "mcbeeMathTransformLib/Clarke to Park\nAngle Transform",
+          "since": "R2024b+",
+          "intent": "Convert alpha-beta-zero components in a stationary reference frame to dq0 components in a rotating reference frame"
+        },
+        {
+          "block": "Park to Clarke Angle Transform",
+          "ref": "mcbeeMathTransformLib/Park to Clarke\nAngle Transform",
+          "since": "R2024b+",
+          "intent": "Convert dq0 components in a rotating reference frame to alpha-beta-zero components in a stationary reference frame"
         }
       ],
       "conflict": []
@@ -345,10 +405,10 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "motors",
-      "hash": "9cef12d1e33f0a7109cc05f97443b22a922cb227fb231dc8a498ddd4f86e509f",
+      "hash": "60c9c13e2b05b8a4ce35315044e4950bdb07f4404104cbe670011bad37808b76",
       "fm": {
         "title": "Motors",
-        "description": "Electric machine models for BLDC, induction, and PMSM motors used as plants in motor-control simulations (4 blocks)",
+        "description": "Electric machine models for BLDC, induction, and PMSM motors used as plants in motor-control simulations (10 blocks)",
         "tags": [
           "toolbox-kb",
           "motor-control-blockset",
@@ -364,27 +424,63 @@
       "rows": [
         {
           "block": "BLDC",
-          "ref": "mcblib/Electrical Systems/Motors/BLDC",
+          "ref": "autolibbldc/BLDC",
           "since": "R2023a+",
           "intent": "Trapezoidal back-EMF permanent-magnet motor model — use as the plant in six-step commutated BLDC drive simulations"
         },
         {
           "block": "Induction Motor",
-          "ref": "mcblib/Electrical Systems/Motors/Induction Motor",
+          "ref": "autolibim/Induction Motor",
           "since": "R2023a+",
           "intent": "Squirrel-cage induction machine model with configurable equivalent-circuit parameters — use as the plant for scalar V/F, direct torque, or vector-control simulations"
         },
         {
           "block": "Interior PMSM",
-          "ref": "mcblib/Electrical Systems/Motors/Interior PMSM",
+          "ref": "autolibpmsminterior/Interior PMSM",
           "since": "R2023a+",
           "intent": "Interior permanent-magnet synchronous machine model with saliency (Ld ≠ Lq) — use as the plant for MTPA, field-weakening, and reluctance-torque studies"
         },
         {
           "block": "Surface Mount PMSM",
-          "ref": "mcblib/Electrical Systems/Motors/Surface Mount PMSM",
+          "ref": "autolibpmsmexterior/Surface Mount PMSM",
           "since": "R2023a+",
           "intent": "Surface-mount permanent-magnet synchronous machine model with symmetric d/q inductance — use as the plant for FOC studies on non-salient PMSMs"
+        },
+        {
+          "block": "BLDC Configuration",
+          "ref": "mcbhdlplantlib/BLDC Configuration",
+          "since": "R2023b+",
+          "intent": "Configure BLDC system parameters and generate the multiplexed Config input signal for the BLDC HDL motor model"
+        },
+        {
+          "block": "BLDC HDL",
+          "ref": "mcbhdlplantlib/BLDC HDL",
+          "since": "R2023b+",
+          "intent": "Model a three-phase BLDC motor with trapezoidal back-EMF, driven by a Config input and load torque or speed, with integrator reset"
+        },
+        {
+          "block": "Induction Motor Configuration",
+          "ref": "mcbhdlplantlib/Induction Motor Configuration",
+          "since": "R2023a+",
+          "intent": "Configure induction motor system parameters and generate the multiplexed Config input signal for the Induction Motor HDL model"
+        },
+        {
+          "block": "Induction Motor HDL",
+          "ref": "mcbhdlplantlib/Induction Motor HDL",
+          "since": "R2023a+",
+          "intent": "Model a three-phase induction motor driven by phase voltages, a Config input, and load torque or speed, with integrator reset"
+        },
+        {
+          "block": "PMSM Configuration",
+          "ref": "mcbhdlplantlib/PMSM Configuration",
+          "since": "R2023a+",
+          "intent": "Configure PMSM system parameters and generate the multiplexed Config input signal for the PMSM HDL motor model"
+        },
+        {
+          "block": "PMSM HDL",
+          "ref": "mcbhdlplantlib/PMSM HDL",
+          "since": "R2023a+",
+          "intent": "Model a three-phase PMSM with sinusoidal back-EMF, driven by a Config input and load torque or speed, with integrator reset"
         }
       ],
       "conflict": []
@@ -395,7 +491,7 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "parameter-estimation",
-      "hash": "3602c1835b4c1e659f42350379a0c63b4ae04085956b97a75d66aa9eb19b1fdd",
+      "hash": "f0d5329ee78d1d59f5a5f523cccd8189a68c85b801200cb84104bf2dde210e33",
       "fm": {
         "title": "Parameter estimation",
         "description": "Blocks that identify motor electrical and mechanical parameters (Rs, Ld, Lq, Rr, inertia, friction) from measured data (10 blocks)",
@@ -415,61 +511,61 @@
       "rows": [
         {
           "block": "Id0 Estimator",
-          "ref": "mcblib/Parameter Estimation/ACIM Parameter Estimation/Id0 Estimator",
+          "ref": "mcbacimparamestlib/Id0 Estimator",
           "since": "R2023a+",
           "intent": "Identify the zero-current bias of the d-axis in an induction motor during commissioning — use as one step of the ACIM parameter identification workflow"
         },
         {
           "block": "Mechanical Parameter Estimator",
-          "ref": "mcblib/Parameter Estimation/ACIM Parameter Estimation/Mechanical Parameter Estimator",
+          "ref": "mcbacimparamestlib/Mechanical Parameter Estimator",
           "since": "R2023a+",
           "intent": "Identify motor inertia and viscous friction from a spin-down or acceleration test — use to obtain mechanical plant parameters for speed-loop tuning"
         },
         {
           "block": "Parameter Estimation Configurator",
-          "ref": "mcblib/Parameter Estimation/ACIM Parameter Estimation/Parameter Estimation Configurator",
+          "ref": "mcbacimparamestlib/Parameter Estimation Configurator",
           "since": "R2023a+",
           "intent": "Sequence and configure the motor parameter identification tests (signal injection, dwell times, ramps) — use as the top-level orchestrator of the commissioning workflow"
         },
         {
           "block": "Rr L Estimator",
-          "ref": "mcblib/Parameter Estimation/ACIM Parameter Estimation/Rr L Estimator",
+          "ref": "mcbacimparamestlib/Rr L Estimator",
           "since": "R2023a+",
           "intent": "Estimate the rotor resistance and rotor inductance of an induction motor from injected test signals — use during ACIM commissioning to obtain rotor-side equivalent-circuit values"
         },
         {
           "block": "Rs Estimator",
-          "ref": "mcblib/Parameter Estimation/ACIM Parameter Estimation/Rs Estimator",
+          "ref": "mcbacimparamestlib/Rs Estimator",
           "since": "R2023a+",
           "intent": "Estimate stator resistance by injecting a DC current and measuring the resulting voltage — use during commissioning of PMSM, induction, or SynRM drives"
         },
         {
           "block": "Ld Estimator",
-          "ref": "mcblib/Parameter Estimation/PMSM Parameter Estimation/Ld Estimator",
+          "ref": "mcbpmsmparamestlib/Ld Estimator",
           "since": "R2023a+",
           "intent": "Estimate the d-axis inductance of a PMSM from high-frequency current injection — use during commissioning to obtain the inductance needed for accurate current-loop tuning and MTPA lookups"
         },
         {
           "block": "Lq Estimator",
-          "ref": "mcblib/Parameter Estimation/PMSM Parameter Estimation/Lq Estimator",
+          "ref": "mcbpmsmparamestlib/Lq Estimator",
           "since": "R2023a+",
           "intent": "Estimate the q-axis inductance of a PMSM from high-frequency current injection — use during commissioning to characterize saliency and populate MTPA tables"
         },
         {
           "block": "Mechanical Parameter Estimator",
-          "ref": "mcblib/Parameter Estimation/PMSM Parameter Estimation/Mechanical Parameter Estimator",
+          "ref": "mcbpmsmparamestlib/Mechanical Parameter Estimator",
           "since": "R2023a+",
           "intent": "Identify motor inertia and viscous friction from a spin-down or acceleration test — use to obtain mechanical plant parameters for speed-loop tuning"
         },
         {
           "block": "Parameter Estimation Configurator",
-          "ref": "mcblib/Parameter Estimation/PMSM Parameter Estimation/Parameter Estimation Configurator",
+          "ref": "mcbpmsmparamestlib/Parameter Estimation Configurator",
           "since": "R2023a+",
           "intent": "Sequence and configure the motor parameter identification tests (signal injection, dwell times, ramps) — use as the top-level orchestrator of the commissioning workflow"
         },
         {
           "block": "Rs Estimator",
-          "ref": "mcblib/Parameter Estimation/PMSM Parameter Estimation/Rs Estimator",
+          "ref": "mcbpmsmparamestlib/Rs Estimator",
           "since": "R2023a+",
           "intent": "Estimate stator resistance by injecting a DC current and measuring the resulting voltage — use during commissioning of PMSM, induction, or SynRM drives"
         }
@@ -532,7 +628,7 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "sensor-decoders",
-      "hash": "4e0c563efae565800dd69723c4e859eca2213867f72d718d679bd749316854cb",
+      "hash": "bf14c09c50b41edbf560af046e63a52cc9d02ccb98f27c2e3f3446e6369cfc2a",
       "fm": {
         "title": "Sensor decoders",
         "description": "Position/speed decoders for Hall, quadrature encoder, and resolver sensors, plus watchdog and speed-measurement helpers (7 blocks)",
@@ -552,31 +648,31 @@
       "rows": [
         {
           "block": "Hall Speed and Position",
-          "ref": "mcblib/Sensor Decoders/Hall Speed and Position",
+          "ref": "mcbpositiondecoderlib/Hall Speed and Position",
           "since": "R2023a+",
           "intent": "Decode Hall-sensor A/B/C states into electrical angle and rotor speed — use to obtain position/speed feedback for BLDC drives and low-resolution PMSM applications"
         },
         {
           "block": "Hall Validity",
-          "ref": "mcblib/Sensor Decoders/Hall Validity",
+          "ref": "mcbpositiondecoderlib/Hall Validity",
           "since": "R2023a+",
           "intent": "Detect illegal Hall-sensor state transitions such as all-high or all-low patterns — use to flag broken Hall sensors or wiring errors so the drive can go into a safe state"
         },
         {
           "block": "Mechanical to Electrical Position",
-          "ref": "mcblib/Sensor Decoders/Mechanical to Electrical Position",
+          "ref": "mcbpositiondecoderlib/Mechanical to Electrical Position",
           "since": "R2023a+",
           "intent": "Convert mechanical shaft angle to electrical angle using the pole-pair count and apply modulo wrapping — use anywhere a mechanical sensor feeds an electrical control loop"
         },
         {
           "block": "Quadrature Decoder",
-          "ref": "mcblib/Sensor Decoders/Quadrature Decoder",
+          "ref": "mcbpositiondecoderlib/Quadrature Decoder",
           "since": "R2023a+",
           "intent": "Decode A/B encoder pulses into an accumulated count, direction, and index reset — use to convert incremental encoder feedback into position and speed for high-resolution servos"
         },
         {
           "block": "Resolver Decoder",
-          "ref": "mcblib/Sensor Decoders/Resolver Decoder",
+          "ref": "mcbresolverdecoderlib/Resolver Decoder",
           "since": "R2023a+",
           "intent": "Demodulate resolver sine/cosine channels and excitation to recover rotor angle — use for motor-control feedback in high-vibration or high-temperature environments where encoders are unsuitable"
         },
@@ -588,7 +684,7 @@
         },
         {
           "block": "Speed Measurement",
-          "ref": "mcblib/Sensor Decoders/Speed Measurement",
+          "ref": "mcbpositiondecoderlib/Speed Measurement",
           "since": "R2023a+",
           "intent": "Differentiate an accumulated position with configurable filtering to produce a low-noise speed estimate — use to close speed loops from encoder or resolver feedback"
         }
@@ -601,7 +697,7 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "sensorless-estimators",
-      "hash": "e55aa1c24b99fd52541bfbed35e105112036275f57b951b31721a59ca241bc3d",
+      "hash": "6f3e5ca5766d8d49c4bef334c983c2b520cd73c5d7898e657c94886b31531418",
       "fm": {
         "title": "Sensorless estimators",
         "description": "Rotor position and speed observers that eliminate the need for a physical position sensor (4 blocks)",
@@ -620,25 +716,25 @@
       "rows": [
         {
           "block": "Extended EMF Observer",
-          "ref": "mcblib/Sensorless Estimators/Extended EMF Observer",
+          "ref": "mcbsensorlessestimatorlib/Extended EMF Observer",
           "since": "R2023a+",
           "intent": "Estimate rotor position of a salient PMSM from extended back-EMF at medium-to-high speed — use for sensorless FOC of interior PMSMs above the low-speed region"
         },
         {
           "block": "Flux Observer",
-          "ref": "mcblib/Sensorless Estimators/Flux Observer",
+          "ref": "mcbpositiondecoderlib/Flux Observer",
           "since": "R2023a+",
           "intent": "Estimate stator flux and rotor angle by integrating the voltage equation with drift compensation — use as the position observer for medium- to high-speed sensorless FOC"
         },
         {
           "block": "Pulsating High Freq Observer",
-          "ref": "mcblib/Sensorless Estimators/Pulsating High Freq Observer",
+          "ref": "mcbsensorlessestimatorlib/Pulsating High Freq Observer",
           "since": "R2023a+",
           "intent": "Inject a high-frequency voltage signal on the d-axis and demodulate the resulting current ripple to extract rotor position — use for sensorless PMSM control at zero and low speed where back-EMF is too small"
         },
         {
           "block": "Sliding Mode Observer",
-          "ref": "mcblib/Sensorless Estimators/Sliding Mode Observer",
+          "ref": "mcbsensorlessestimatorlib/Sliding Mode Observer",
           "since": "R2023a+",
           "intent": "Estimate back-EMF and rotor angle using a sliding-mode current observer — use for robust sensorless PMSM position estimation in the presence of parameter variation"
         }
@@ -651,10 +747,10 @@
       "library": "Motor Control Blockset",
       "kbFolder": "motor-control-blockset",
       "category": "signal-management",
-      "hash": "05754ef3db398e47968f33b7a37132831a90a623bcb6c8f8a77b9b888dc69515",
+      "hash": "61a412ad62b529a644fca241c1ad3222482d0d46b2f8680763fab84df607bd10",
       "fm": {
         "title": "Signal management",
-        "description": "Signal packing, filtering, PLLs, dead-time compensation, and protocol codecs for embedded motor-control signal paths (12 blocks)",
+        "description": "Signal packing, filtering, PLLs, dead-time compensation, and protocol codecs for embedded motor-control signal paths (14 blocks)",
         "tags": [
           "toolbox-kb",
           "motor-control-blockset",
@@ -695,7 +791,7 @@
         },
         {
           "block": "Dead-Time Compensator",
-          "ref": "mcblib/Signal Management/Dead-Time Compensator",
+          "ref": "mcbdeadtimecomplib/Dead-Time Compensator",
           "since": "R2024a+",
           "intent": "Compensate inverter dead-time distortion by adding a current-sign-dependent voltage offset — use to restore output-voltage linearity in FOC drives at low modulation index"
         },
@@ -740,11 +836,117 @@
           "ref": "mcblib/Signal Management/Vector plot",
           "since": "R2023a+",
           "intent": "Visualize two-dimensional vector quantities (e.g. alpha/beta or d/q) as an animated diagram during simulation — use to inspect FOC transforms and current-vector trajectories"
+        },
+        {
+          "block": "Position Compensation",
+          "ref": "mcbpccposcomplib/Position Compensation",
+          "since": "R2026b+",
+          "intent": "Compensate rotor angle for the one-sample delay between current sample time and the next PWM update — use to sharpen FOC current tracking at high electrical frequencies"
+        },
+        {
+          "block": "SOGI PLL",
+          "ref": "mcbsogipll/SOGI PLL",
+          "since": "R2026a+",
+          "intent": "Estimate phase angle (or sine and cosine) and angular frequency of a single-phase sinusoidal signal using a SOGI phase-locked loop"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "uncategorized",
+      "kind": "toolbox",
+      "library": "Motor Control Blockset",
+      "kbFolder": "motor-control-blockset",
+      "category": "uncategorized",
+      "hash": "e938701f7b2f38b823d09744249da82553c8077c25bcdc41c60ee9948e962c0a",
+      "fm": {
+        "title": "Uncategorized",
+        "description": "Blocks for Uncategorized (3 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "motor-control-blockset"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Overmodulation",
+          "ref": "mcblib/Math Transforms/Overmodulation",
+          "since": "R2026b+",
+          "intent": "Extend reference voltages beyond the SVPWM linear modulation limit with single-zone overmodulation — use for raising inverter output voltage in motor control"
+        },
+        {
+          "block": "PWM Phase Shift",
+          "ref": "mcblib/Math Transforms/PWM Phase Shift",
+          "since": "R2026b+",
+          "intent": "Phase-shift the three-phase PWM pulses so phase currents can be reconstructed in sector transitions — use with single-shunt field-oriented control"
+        },
+        {
+          "block": "Phase Current Extractor",
+          "ref": "mcblib/Math Transforms/Phase Current Extractor",
+          "since": "R2026b+",
+          "intent": "Convert DC shunt currents sampled at the PWM edges into phase currents — use with single-shunt field-oriented control"
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "power-measurement",
+      "kind": "toolbox",
+      "library": "Motor Control Blockset",
+      "kbFolder": "motor-control-blockset",
+      "category": "power-measurement",
+      "hash": "15e968d5c584aebf5ef02257f2a4558c94c4c4040dc5aaebede1e06a2c042001",
+      "fm": {
+        "title": "Power measurement",
+        "description": "Electrical measurement blocks that compute RMS, active/apparent power, and harmonic distortion of sampled signals (5 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "motor-control-blockset",
+          "RMS",
+          "power",
+          "THD",
+          "harmonic",
+          "measurement",
+          "distortion factor"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Selected Frequency Amplitude",
+          "ref": "mcbpccmeasurement/Selected Frequency Amplitude",
+          "since": "R2026b+",
+          "intent": "Measure the amplitude or power of a specified sinusoidal frequency in a signal using a moving or triggered fixed window"
+        },
+        {
+          "block": "Total Power Factor",
+          "ref": "mcbpccpwrfctrlib/Total Power Factor",
+          "since": "R2026b+",
+          "intent": "Measure the total power factor of a single-phase system from voltage and current signals"
+        },
+        {
+          "block": "Power Measurement",
+          "ref": "mcbpccpwrfctrlib/Power Measurement",
+          "since": "R2026b+",
+          "intent": "Compute active and apparent power of a single-phase system from measured voltage and current signals"
+        },
+        {
+          "block": "RMS",
+          "ref": "mcbpccmeasurement/RMS",
+          "since": "R2026b+",
+          "intent": "Compute the root mean square or mean square of an input signal over a moving window or a triggered fixed window"
+        },
+        {
+          "block": "Total Harmonic Distortion",
+          "ref": "mcbpccmeasurement/Total Harmonic Distortion",
+          "since": "R2026b+",
+          "intent": "Compute total harmonic distortion or distortion factor of a sinusoidal frequency in a signal over a moving or triggered fixed window"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:35",
-  "generatedAtDatenum": 740309.99554697913
+  "generatedAt": "2026-12-14T18:54:11",
+  "generatedAtDatenum": 740330.787629294
 }

@@ -6,10 +6,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "analog-conversion",
-      "hash": "2aa8930da7fafc79f27228e301e7cc50aaef8d8a589c36b64b548a6280f40490",
+      "hash": "2d7eb6a39b0c0fc8ccc98063460fbd4b7706c18a6e5c1e291809910531eca5ee",
       "fm": {
         "title": "Analog conversion",
-        "description": "Analog-to-digital and digital-to-analog conversion peripherals including comparators (41 blocks)",
+        "description": "Analog-to-digital and digital-to-analog conversion peripherals including comparators (42 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -267,6 +267,12 @@
           "ref": "stm32nucleodiscoboardslib/STM32H7/Analog Input",
           "since": "R2026a+",
           "intent": "Read an analog voltage on a board-level pin using the mbed-based peripheral driver"
+        },
+        {
+          "block": "Analog to Digital Converter",
+          "ref": "stm32h7rsxxblockslib/Analog to Digital Converter",
+          "since": "R2026b+",
+          "intent": "Sample analog sensor voltages and convert them to digital values for processing on the STM32"
         }
       ],
       "conflict": []
@@ -410,10 +416,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "can-bus",
-      "hash": "8002c108fc818bcb1ad0e4ee6d0f8a389b2f7c0c7a2586a0fb4bca45b72a9cc3",
+      "hash": "4ac18370e010d3e4920ca76ed6f0f254247a4dcaa9c24b2373f0ccd86bea3e29",
       "fm": {
         "title": "Can bus",
-        "description": "Controller Area Network peripherals for automotive and industrial communication (24 blocks)",
+        "description": "Controller Area Network peripherals for automotive and industrial communication (30 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -569,6 +575,42 @@
           "ref": "stm32u5xxblockslib/FDCAN Write",
           "since": "R2026a+",
           "intent": "Transmit messages on a Flexible Data-rate CAN bus supporting higher bandwidth"
+        },
+        {
+          "block": "FDCAN Read",
+          "ref": "stm32h7rsxxblockslib/FDCAN Read",
+          "since": "R2026b+",
+          "intent": "Receive messages on a Flexible Data-rate CAN bus supporting higher bandwidth"
+        },
+        {
+          "block": "FDCAN Write",
+          "ref": "stm32h7rsxxblockslib/FDCAN Write",
+          "since": "R2026b+",
+          "intent": "Transmit messages on a Flexible Data-rate CAN bus supporting higher bandwidth"
+        },
+        {
+          "block": "FDCAN Read",
+          "ref": "stm32n6xxblockslib/FDCAN Read",
+          "since": "R2026b+",
+          "intent": "Receive messages on a Flexible Data-rate CAN bus supporting higher bandwidth"
+        },
+        {
+          "block": "FDCAN Write",
+          "ref": "stm32n6xxblockslib/FDCAN Write",
+          "since": "R2026b+",
+          "intent": "Transmit messages on a Flexible Data-rate CAN bus supporting higher bandwidth"
+        },
+        {
+          "block": "CAN Receive",
+          "ref": "stmnucleof7lib/CAN Receive",
+          "since": "R2026a+",
+          "intent": "Receive CAN bus messages on the STM32 as a 1x8 uint8 array or a packed Simulink bus for the CAN Unpack block"
+        },
+        {
+          "block": "CAN Transmit",
+          "ref": "stmnucleof7lib/CAN Transmit",
+          "since": "R2026a+",
+          "intent": "Transmit messages to the CAN bus from the STM32 using raw uint8 data or a Simulink bus from the CAN Pack block"
         }
       ],
       "conflict": []
@@ -579,10 +621,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "digital-io",
-      "hash": "d358dea0c6cfecd111dd66e96ad6de2b7b19f98607245fb4a4a03a8d0991d99e",
+      "hash": "060a3eeaebca56ce3d98ea84dc7e4bf05d4d7ee06c63e9fbec4922b1046ba0d2",
       "fm": {
         "title": "Digital io",
-        "description": "General-purpose digital input and output pin control for GPIO (38 blocks)",
+        "description": "General-purpose digital input and output pin control for GPIO (42 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -822,6 +864,30 @@
           "ref": "stm32nucleodiscoboardslib/STM32H7/Digital Write",
           "since": "R2026a+",
           "intent": "Set a single digital output pin on an mbed-based STM32 board"
+        },
+        {
+          "block": "Digital Port Read",
+          "ref": "stm32h7rsxxblockslib/Digital Port Read",
+          "since": "R2026b+",
+          "intent": "Read the state of one or more GPIO pins configured as digital inputs on the STM32"
+        },
+        {
+          "block": "Digital Port Write",
+          "ref": "stm32h7rsxxblockslib/Digital Port Write",
+          "since": "R2026b+",
+          "intent": "Set the state of one or more GPIO pins configured as digital outputs on the STM32"
+        },
+        {
+          "block": "Digital Port Read",
+          "ref": "stm32n6xxblockslib/Digital Port Read",
+          "since": "R2026b+",
+          "intent": "Read the state of one or more GPIO pins configured as digital inputs on the STM32"
+        },
+        {
+          "block": "Digital Port Write",
+          "ref": "stm32n6xxblockslib/Digital Port Write",
+          "since": "R2026b+",
+          "intent": "Set the state of one or more GPIO pins configured as digital outputs on the STM32"
         }
       ],
       "conflict": []
@@ -832,10 +898,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "i2c-interface",
-      "hash": "466bbf403adf8fbf7ed3039e3abb7ef8b39baa5930b20db7ba0666b03a0e0c8a",
+      "hash": "287b65044ddce8357dcc38e026276ef81b23e4a0491c6cd46615f89986cd9d0a",
       "fm": {
         "title": "I2c interface",
-        "description": "I2C bus peripherals for multi-device communication with sensors and EEPROMs (38 blocks)",
+        "description": "I2C bus peripherals for multi-device communication with sensors and EEPROMs (42 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -1075,6 +1141,30 @@
           "ref": "stm32nucleodiscoboardslib/STM32H7/I2C Master Write",
           "since": "R2026a+",
           "intent": "Write to an I2C peripheral on an mbed-based STM32 board"
+        },
+        {
+          "block": "I2C Controller Read",
+          "ref": "stm32h7rsxxblockslib/I2C Controller Read",
+          "since": "R2026b+",
+          "intent": "Read data from a peripheral device connected to the I2C bus at a specified address"
+        },
+        {
+          "block": "I2C Controller Write",
+          "ref": "stm32h7rsxxblockslib/I2C Controller Write",
+          "since": "R2026b+",
+          "intent": "Write data or commands to a peripheral device connected to the I2C bus"
+        },
+        {
+          "block": "I2C Controller Read",
+          "ref": "stm32n6xxblockslib/I2C Controller Read",
+          "since": "R2026b+",
+          "intent": "Read data from a peripheral device connected to the I2C bus at a specified address"
+        },
+        {
+          "block": "I2C Controller Write",
+          "ref": "stm32n6xxblockslib/I2C Controller Write",
+          "since": "R2026b+",
+          "intent": "Write data or commands to a peripheral device connected to the I2C bus"
         }
       ],
       "conflict": []
@@ -1218,10 +1308,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "interrupts-system",
-      "hash": "5e39400b1ceb305dc71ae968765f934d7b73b27b0086715c7865ec6819b64c22",
+      "hash": "f97368355e8ecc19104bd30a5e83b1286ac37217e9a3158c509f9057b855703d",
       "fm": {
         "title": "Interrupts system",
-        "description": "Interrupt management, math co-processors, and system-level utilities (22 blocks)",
+        "description": "Interrupt management, math co-processors, and system-level utilities (27 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -1365,6 +1455,36 @@
           "ref": "stm32lib/Blockset Name2",
           "since": "R2026a+",
           "intent": "Library identification marker that displays the blockset name in the Simulink library browser"
+        },
+        {
+          "block": "CORDIC co-processor",
+          "ref": "stm32h7rsxxblockslib/CORDIC co-processor",
+          "since": "R2026b+",
+          "intent": "Accelerate trigonometric or hyperbolic math computations using dedicated hardware for real-time signal processing"
+        },
+        {
+          "block": "Hardware Interrupt",
+          "ref": "stm32h7rsxxblockslib/Hardware Interrupt",
+          "since": "R2026b+",
+          "intent": "Trigger model execution from a hardware peripheral interrupt such as a timer or ADC completion"
+        },
+        {
+          "block": "Hardware Interrupt",
+          "ref": "stm32n6xxblockslib/Hardware Interrupt",
+          "since": "R2026b+",
+          "intent": "Trigger model execution from a hardware peripheral interrupt such as a timer or ADC completion"
+        },
+        {
+          "block": "Execution Profiler",
+          "ref": "stmutilitieslib/Execution Profiler",
+          "since": "R2026a+",
+          "intent": "Profile the execution time of functions on STM32 using DWT Timer, GPIO, or Timer measurement modes."
+        },
+        {
+          "block": "Register Read/Write",
+          "ref": "stmutilitieslib/Register Read//Write",
+          "since": "R2026a+",
+          "intent": "Read from or write to bit fields of STM32 registers using CMSIS-SVD definitions or custom start and end bit positions"
         }
       ],
       "conflict": []
@@ -1375,10 +1495,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "network-iot",
-      "hash": "22754a11132f3372c6e39183a24f19c97d4975ad61bd84c392bf41215925dd52",
+      "hash": "3835aa02906f06ae26d4091de15ae87e0327650337c2c789c0128d9ef06a6484",
       "fm": {
         "title": "Network iot",
-        "description": "Ethernet and wireless network communication using TCP, UDP, and MQTT protocols (30 blocks)",
+        "description": "Ethernet and wireless network communication using TCP, UDP, and MQTT protocols (36 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -1570,6 +1690,42 @@
           "ref": "stm32f769ilib/UDP Send",
           "since": "R2026a+",
           "intent": "Send UDP datagrams on an mbed-based STM32 board"
+        },
+        {
+          "block": "WiFi TCP Receive",
+          "ref": "stm32l475vglib/WiFi TCP Receive",
+          "since": "R2026a+",
+          "intent": "Receive TCP/IP packets over WiFi from another TCP/IP host in server or client mode, with a status output."
+        },
+        {
+          "block": "WiFi TCP Send",
+          "ref": "stm32l475vglib/WiFi TCP Send",
+          "since": "R2026a+",
+          "intent": "Send TCP/IP packets over WiFi to another TCP/IP host in server or client connection mode."
+        },
+        {
+          "block": "ThingSpeak Read",
+          "ref": "stm32l475vglib/ThingSpeak Read",
+          "since": "R2026a+",
+          "intent": "Read the most recent data from a field of a ThingSpeak channel over the Internet, with optional status output"
+        },
+        {
+          "block": "ThingSpeak Read",
+          "ref": "stmnucleolib/ThingSpeak Read",
+          "since": "R2026a+",
+          "intent": "Read the most recent data from a field of a ThingSpeak channel over the Internet, with optional status output"
+        },
+        {
+          "block": "ThingSpeak Write",
+          "ref": "stm32l475vglib/ThingSpeak Write",
+          "since": "R2026a+",
+          "intent": "Send numeric scalar signals to ThingSpeak channel fields over the Internet using a Write API Key and optional update interval"
+        },
+        {
+          "block": "ThingSpeak Write",
+          "ref": "stmnucleolib/ThingSpeak Write",
+          "since": "R2026a+",
+          "intent": "Send numeric scalar signals to ThingSpeak channel fields over the Internet using a Write API Key and optional update interval"
         }
       ],
       "conflict": []
@@ -1580,10 +1736,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "sensors",
-      "hash": "d24f855d63b3f074f48ab5ea5c027f070cd5dcac11e394a5252b9cd8e134b6d7",
+      "hash": "19fb79e837f1f303f8e971eb942a99b0407284505e460ac5c5eae35cf107ef74",
       "fm": {
         "title": "Sensors",
-        "description": "Pre-integrated sensor drivers for IMU, accelerometer, environmental, and distance (19 blocks)",
+        "description": "Pre-integrated sensor drivers for IMU, accelerometer, environmental, and distance (20 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -1709,6 +1865,12 @@
           "ref": "stm32IMUsensorslib/VL53L0X Time Of Flight Sensor",
           "since": "R2026a+",
           "intent": "Measure distance using a laser time-of-flight sensor for ranging up to two meters"
+        },
+        {
+          "block": "LIS3MDL Magnetometer Sensor",
+          "ref": "stm32l475vglib/LIS3MDL Magnetometer Sensor",
+          "since": "R2026a+",
+          "intent": "Measure magnetic field along X, Y, and Z axes and temperature from the LIS3MDL magnetometer, with per-axis data-freshness status."
         }
       ],
       "conflict": []
@@ -2032,10 +2194,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "spi-interface",
-      "hash": "70762517f8be51fe45b5db70ac6091b1bc289face2871aa963be741b72c02bd3",
+      "hash": "080f5b1a6897df5261704048cc8894f5efddf2744798d4b7a4becab4a45a0d68",
       "fm": {
         "title": "Spi interface",
-        "description": "SPI bus peripherals for high-speed synchronous communication with sensors and memory (57 blocks)",
+        "description": "SPI bus peripherals for high-speed synchronous communication with sensors and memory (60 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -2389,6 +2551,24 @@
           "ref": "stm32nucleodiscoboardslib/STM32H7/SPI Register Write",
           "since": "R2026a+",
           "intent": "Write to a specific register address on an SPI peripheral for configuration or control"
+        },
+        {
+          "block": "SPI Controller Transfer",
+          "ref": "stm32h7rsxxblockslib/SPI Controller Transfer",
+          "since": "R2026b+",
+          "intent": "Perform simultaneous read-write data exchange with a peripheral device over the SPI bus"
+        },
+        {
+          "block": "SPI Receive",
+          "ref": "stm32h7rsxxblockslib/SPI Receive",
+          "since": "R2026b+",
+          "intent": "Receive data from an SPI peripheral device"
+        },
+        {
+          "block": "SPI Transmit",
+          "ref": "stm32h7rsxxblockslib/SPI Transmit",
+          "since": "R2026b+",
+          "intent": "Send data to an SPI peripheral device"
         }
       ],
       "conflict": []
@@ -2399,10 +2579,10 @@
       "library": "STM32 Microcontroller Blockset",
       "kbFolder": "stm32-microcontroller-blockset",
       "category": "timer-pwm",
-      "hash": "dabc9c061fb4582862005864f02d6d8519423485c1683a4fcd39559de88bb61b",
+      "hash": "bc7f0a88e1975b30c51007f1f48cb9a4a87030b0d058723a9c9809cbce12590e",
       "fm": {
         "title": "Timer pwm",
-        "description": "Hardware timer peripherals for timing, PWM generation, input capture, and encoder decoding (61 blocks)",
+        "description": "Hardware timer peripherals for timing, PWM generation, input capture, and encoder decoding (65 blocks)",
         "tags": [
           "toolbox-kb",
           "stm32-microcontroller-blockset",
@@ -2780,11 +2960,35 @@
           "ref": "stm32nucleodiscoboardslib/STM32H7/PWM Output",
           "since": "R2026a+",
           "intent": "Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning"
+        },
+        {
+          "block": "Encoder",
+          "ref": "stm32h7rsxxblockslib/Encoder",
+          "since": "R2026b+",
+          "intent": "Read quadrature encoder signals to track rotational position and speed of a motor shaft"
+        },
+        {
+          "block": "PWM Output",
+          "ref": "stm32h7rsxxblockslib/PWM Output",
+          "since": "R2026b+",
+          "intent": "Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning"
+        },
+        {
+          "block": "Timer",
+          "ref": "stm32h7rsxxblockslib/Timer",
+          "since": "R2026b+",
+          "intent": "Generate precise time delays or trigger periodic events using a hardware timer on the STM32"
+        },
+        {
+          "block": "Timer Capture",
+          "ref": "stm32h7rsxxblockslib/Timer Capture",
+          "since": "R2026b+",
+          "intent": "Measure the timing of external signal edges for pulse width or frequency measurement"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-25T15:27:31",
-  "generatedAtDatenum": 740311.64411599538
+  "generatedAt": "2026-12-14T18:54:12",
+  "generatedAtDatenum": 740330.78764957178
 }

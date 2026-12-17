@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Scheduling
-description: "Interrupts, tasks, watchdog, and scheduling (52 blocks)"
+description: "Interrupts, tasks, watchdog, and scheduling (54 blocks)"
 tags: [toolbox-kb, c2000-microcontroller-blockset, interrupt, task, watchdog, event, idle, scheduling]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: scheduling
-block_count: 52
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 54
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:01Z" }
 ---
 
 # Scheduling
@@ -73,3 +73,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | Idle Task | c2000lib/Scheduling/Idle Task | R2023a+ | Run low-priority code when no other task is active — use for background processing. |
 | Software Trigger CPU<->CLA | c2000lib/Scheduling/Software Trigger CPU<->CLA | R2023a+ | Trigger a CLA task from the CPU or signal back — use to coordinate CPU/CLA execution. |
 | Task Manager | c2000lib/Scheduling/Task Manager | R2023a+ | Configure and schedule model tasks on the target — use to define task rates and priorities. |
+| Software Interrupt Trigger | c28E12xlib/Software Interrupt Trigger | R2026b+ | Trigger a software interrupt in the generated code — use to schedule a task via an ISR. |
+| Watchdog | c28E12xlib/Watchdog | R2026b+ | Configure and service the watchdog timer — use to reset the MCU if software hangs. |

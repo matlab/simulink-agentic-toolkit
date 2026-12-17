@@ -6,10 +6,10 @@
       "library": "RF Blockset",
       "kbFolder": "rf-blockset",
       "category": "circuit-envelope",
-      "hash": "a44fc75951bf48f08a8e7c00ba58c10134e814108ca88683d637f1eb86271b7d",
+      "hash": "7949007038a9f04f9a1ed5ed6ebe35feb5e63cf0e57b680e19fb506bc206c7bc",
       "fm": {
         "title": "Circuit envelope",
-        "description": "Multi-carrier circuit-envelope RF elements, sources, and utilities (51 blocks)",
+        "description": "Multi-carrier circuit-envelope RF elements, sources, and utilities (52 blocks)",
         "tags": [
           "toolbox-kb",
           "rf-blockset",
@@ -323,6 +323,12 @@
           "ref": "simrfV2util1/Outport",
           "since": "R2023a+",
           "intent": "Convert RF Blockset Circuit Envelope voltage or current to Simulink signal."
+        },
+        {
+          "block": "RF PCB",
+          "ref": "simrfV2pcbelements/RF PCB",
+          "since": "R2025a+",
+          "intent": "Model an RF PCB component in an RF Blockset circuit-envelope network."
         }
       ],
       "conflict": []
@@ -333,10 +339,10 @@
       "library": "RF Blockset",
       "kbFolder": "rf-blockset",
       "category": "equivalent-baseband",
-      "hash": "27fa47e4df2c5b8495e8cd25f6e0c14eb538fd43dbaaf226f95c82e030ae20e0",
+      "hash": "ae5608b1460abd321e544efe343b82af5b0b7d6f56c072a6018b2949a87ede2a",
       "fm": {
         "title": "Equivalent baseband",
-        "description": "Equivalent-baseband RF chain components (amplifiers, mixers, filters, lines) (28 blocks)",
+        "description": "Equivalent-baseband RF chain components (amplifiers, mixers, filters, lines) (38 blocks)",
         "tags": [
           "toolbox-kb",
           "rf-blockset",
@@ -512,6 +518,66 @@
           "ref": "rftxlines1/Two-Wire Transmission Line",
           "since": "R2023a+",
           "intent": "Model a two-wire transmission line."
+        },
+        {
+          "block": "Input Port",
+          "ref": "rfports1/Input Port",
+          "since": "R2023a+",
+          "intent": "Connection block from Simulink to RF Blockset physical blocks. The RF Blockset physical blocks use a baseband-equivalent modeling technique. This technique models a bandwidth of 1/(Sample time), centered at the specified Center frequency parameter value. This frequency value corresponds to 0 Hz in the baseband-equivalent model. The block provides the option to interpret the Simulink signal as either the incident power wave to the RF system or the source voltage of the RF system. The 'Incident power wave' option is the most common RF modeling interpretation, while the 'Source voltage' option is provided for backwards compatibility. If the input Simulink signal is the incident power wave, the output of the RF system is the transmitted power wave. If the input is the source voltage, the output is the load voltage. The block controls the modeling of RF Blockset physical blocks between this block and the Output Port block using: - FIR filters to model the frequency-dependent characteristics - Look-up tables to model the nonlinear behaviors Optional guard bands can be specified as a fraction of the modeling bandwidth. The guards bands are implemented by applying a Tukey window to the frequency response. Modeling delay may be added to improve the response of the FIR filters."
+        },
+        {
+          "block": "Output Port",
+          "ref": "rfports1/Output Port",
+          "since": "R2023a+",
+          "intent": "Connection block from RF Blockset physical blocks to Simulink. After running a simulation, various parameters of the RF system that is delimited by an Input Port block and this Output Port block can be visualized."
+        },
+        {
+          "block": "Series C",
+          "ref": "rfseriesshuntrlcs1/Series C",
+          "since": "R2023a+",
+          "intent": "A series capacitive (C) element."
+        },
+        {
+          "block": "Series L",
+          "ref": "rfseriesshuntrlcs1/Series L",
+          "since": "R2023a+",
+          "intent": "A series inductive (L) element."
+        },
+        {
+          "block": "Series R",
+          "ref": "rfseriesshuntrlcs1/Series R",
+          "since": "R2023a+",
+          "intent": "A series resistive (R) element."
+        },
+        {
+          "block": "Series RLC",
+          "ref": "rfseriesshuntrlcs1/Series RLC",
+          "since": "R2023a+",
+          "intent": "A series combination of resistive (R), inductive (L), and capacitive (C) elements. This block can model a combination of any, all, or none of these three elements. Elements will be included or excluded depending upon the specified parameter values. To exclude the resistive element, set the resistance value to 0 ohms. To exclude the inductive element, set the inductance value to 0 henries. To exclude the capacitive element, set the capacitance value to Inf farads. If all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal."
+        },
+        {
+          "block": "Shunt C",
+          "ref": "rfseriesshuntrlcs1/Shunt C",
+          "since": "R2023a+",
+          "intent": "A shunt capacitive (C) element."
+        },
+        {
+          "block": "Shunt L",
+          "ref": "rfseriesshuntrlcs1/Shunt L",
+          "since": "R2023a+",
+          "intent": "A shunt inductive (L) element."
+        },
+        {
+          "block": "Shunt R",
+          "ref": "rfseriesshuntrlcs1/Shunt R",
+          "since": "R2023a+",
+          "intent": "A shunt resistive (R) element."
+        },
+        {
+          "block": "Shunt RLC",
+          "ref": "rfseriesshuntrlcs1/Shunt RLC",
+          "since": "R2023a+",
+          "intent": "A shunt combination of resistive (R), inductive (L), and capacitive (C) elements. This block can model a combination of any, all, or none of these three elements. Elements will be included or excluded depending upon the specified parameter values. To exclude the resistive element, set the resistance value to Inf ohms. To exclude the inductive element, set the inductance value to Inf henries. To exclude the capacitive element, set the capacitance value to 0 farads. If all three elements are excluded, the block will become a direct connection from input to output and have no effect on the signal."
         }
       ],
       "conflict": []
@@ -522,10 +588,10 @@
       "library": "RF Blockset",
       "kbFolder": "rf-blockset",
       "category": "idealized-baseband",
-      "hash": "242cdd743bca192b840f85b831807773f4ad15491fb3d678ce85514a39645790",
+      "hash": "bb3faed73123abcb44114bc81c7e966666501e1a0882fc0afeb5fe1588f68196",
       "fm": {
         "title": "Idealized baseband",
-        "description": "System-level idealized baseband RF blocks with gain, noise, and nonlinearity (10 blocks)",
+        "description": "System-level idealized baseband RF blocks with gain, noise, and nonlinearity (11 blocks)",
         "tags": [
           "toolbox-kb",
           "rf-blockset",
@@ -593,11 +659,17 @@
           "ref": "rfmathmodels2/RF Budget",
           "since": "R2025a+",
           "intent": "Compute RF budget results for A chain of 2-port elements."
+        },
+        {
+          "block": "Balun",
+          "ref": "simrfV2elements/Balun",
+          "since": "R2026b+",
+          "intent": "Model a balanced-to-unbalanced conversion circuit — use for connecting differential and single-ended RF circuit sections"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:25",
-  "generatedAtDatenum": 740309.99543907412
+  "generatedAt": "2026-12-14T18:25:49",
+  "generatedAtDatenum": 740330.76793782413
 }

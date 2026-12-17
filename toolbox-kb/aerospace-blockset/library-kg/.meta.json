@@ -1528,10 +1528,10 @@
       "library": "Aerospace Blockset",
       "kbFolder": "aerospace-blockset",
       "category": "rotor-dynamics",
-      "hash": "2c74dfd9de2886b2f19212425169d14cdd85f04d24489aa06c9a1ff63718e6c7",
+      "hash": "6d501eee656b4f1f9e8d410a36e53953fb2a07d457065c36643b3d201d66a65a",
       "fm": {
         "title": "Rotor dynamics",
-        "description": "Helicopter and multirotor rotor models (4 blocks)",
+        "description": "Helicopter and multirotor rotor models (6 blocks)",
         "tags": [
           "toolbox-kb",
           "aerospace-blockset",
@@ -1567,6 +1567,18 @@
           "ref": "aerolibrotordyn/Rotor",
           "since": "R2023a+",
           "intent": "Model a complete helicopter rotor (main or tail) with collective/cyclic inputs producing thrust, torque, and hub moments"
+        },
+        {
+          "block": "Rigid Blade (Flap and Lag)",
+          "ref": "aerolibbladecomp/Rigid Blade (Flap and Lag)",
+          "since": "R2026b+",
+          "intent": "Simulate flap and lag motion of a rigid rotor blade — use for blade dynamics in helicopter and rotorcraft models"
+        },
+        {
+          "block": "Blade Element Theory",
+          "ref": "aerolibrotordyn/Blade Element Theory",
+          "since": "R2026b+",
+          "intent": "Compute rotor aerodynamic forces and moments using blade element theory — use for propeller or rotorcraft rotor load modeling"
         }
       ],
       "conflict": []
@@ -1577,10 +1589,10 @@
       "library": "Aerospace Blockset",
       "kbFolder": "aerospace-blockset",
       "category": "satellite-dynamics",
-      "hash": "b459a6edcf2adaba1d8ab45fee162d05e085f2dca1eb1ab8fa7f723fc9087024",
+      "hash": "c60d763eb3fc8a1b9f723636159e15f75e66976bddabeafdf86add26b516e8ed",
       "fm": {
         "title": "Satellite dynamics",
-        "description": "Orbit propagation, spacecraft attitude, and CubeSat vehicles (13 blocks)",
+        "description": "Orbit propagation, spacecraft attitude, and CubeSat vehicles (14 blocks)",
         "tags": [
           "toolbox-kb",
           "aerospace-blockset",
@@ -1670,6 +1682,12 @@
           "ref": "aerolibsatdyn/Spacecraft Dynamics",
           "since": "R2023a+",
           "intent": "Integrate combined translational and rotational spacecraft equations of motion — a single block for complete 6DOF spacecraft simulation"
+        },
+        {
+          "block": "Central Body Coordinate Transform",
+          "ref": "aerolibsatdyn/Central Body Coordinate Transform",
+          "since": "R2026b+",
+          "intent": "Transform coordinates between the ICRF inertial frame and a central body's fixed frame — use for spacecraft position and attitude frame conversions"
         }
       ],
       "conflict": []
@@ -1879,8 +1897,34 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "uncategorized",
+      "kind": "toolbox",
+      "library": "Aerospace Blockset",
+      "kbFolder": "aerospace-blockset",
+      "category": "uncategorized",
+      "hash": "02c40683ba0b940180c015e7de196ce913cf5e43fe86f629ec757eab570b12f0",
+      "fm": {
+        "title": "Uncategorized",
+        "description": "Blocks for Uncategorized (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "aerospace-blockset"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Kinematic Aerospace Actor",
+          "ref": "aerolibactor/Kinematic Aerospace Actor",
+          "since": "R2026b+",
+          "intent": "Simulate the kinematic motion of an aerospace or surface vehicle actor — use for scenario actors that follow prescribed motion without full dynamics"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:13",
-  "generatedAtDatenum": 740309.99529597221
+  "generatedAt": "2026-12-14T01:19:40",
+  "generatedAtDatenum": 740330.0553291667
 }

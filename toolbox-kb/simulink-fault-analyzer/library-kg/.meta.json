@@ -79,8 +79,38 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "fault-modeling",
+      "kind": "toolbox",
+      "library": "Simulink Fault Analyzer",
+      "kbFolder": "simulink-fault-analyzer",
+      "category": "fault-modeling",
+      "hash": "4c78782203a7f756076a22ebc16e9d6c1e1d95a14af3603dd818a53c40b2152f",
+      "fm": {
+        "title": "Fault modeling",
+        "description": "Containers that hold fault behavior models for fault injection (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "simulink-fault-analyzer",
+          "fault subsystem",
+          "fault injection",
+          "fault behavior",
+          "fault model"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Fault Subsystem",
+          "ref": "mwfaultblocklib/Fault Subsystem",
+          "since": "R2023b+",
+          "intent": "Model fault behaviors inside a subsystem for fault injection."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:36",
-  "generatedAtDatenum": 740309.99556421291
+  "generatedAt": "2026-12-14T18:25:51",
+  "generatedAtDatenum": 740330.767956331
 }

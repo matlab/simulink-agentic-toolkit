@@ -1,7 +1,7 @@
 {
   "libraryName": "Embedded Coder",
   "generatedAt": "2026-08-19T14:30:54",
-  "blockCount": 17,
+  "blockCount": 22,
   "blocks": [
     {
       "name": "ERT (optimized for fixed-point)",
@@ -154,6 +154,51 @@
       "description": "",
       "category": "",
       "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Async Interrupt",
+      "referenceBlock": "vxlib1/Async Interrupt",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "VxWorks Interrupt Block",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Generated S-Function",
+      "referenceBlock": "rtwlib/S-Function Target/Generated S-Function",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Task",
+      "referenceBlock": "dspbioslib/Task",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "DSP/BIOS Task",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Task Sync",
+      "referenceBlock": "vxlib1/Task Sync",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "VxWorks Task Block",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Hardware Interrupt",
+      "referenceBlock": "dspbioslib/Hardware Interrupt",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "DSP/BIOS Hardware Interrupt",
       "introducedIn": "2023a"
     }
   ],

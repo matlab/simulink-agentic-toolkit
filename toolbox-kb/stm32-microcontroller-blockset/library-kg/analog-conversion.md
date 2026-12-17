@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Analog conversion
-description: Analog-to-digital and digital-to-analog conversion peripherals including comparators (41 blocks)
+description: Analog-to-digital and digital-to-analog conversion peripherals including comparators (42 blocks)
 tags: [toolbox-kb, stm32-microcontroller-blockset, ADC, DAC, comparator, analog, voltage]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: analog-conversion
-block_count: 41
-generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
+block_count: 42
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:08Z" }
 ---
 
 # Analog conversion
@@ -62,3 +62,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
 | Analog Input | stm32nucleodiscoboardslib/MBED Based Sensors/Analog Input | R2026a+ | Read an analog voltage on a board-level pin using the mbed-based peripheral driver |
 | Analog Input | stm32nucleodiscoboardslib/STM32F7/Analog Input | R2026a+ | Read an analog voltage on a board-level pin using the mbed-based peripheral driver |
 | Analog Input | stm32nucleodiscoboardslib/STM32H7/Analog Input | R2026a+ | Read an analog voltage on a board-level pin using the mbed-based peripheral driver |
+| Analog to Digital Converter | stm32h7rsxxblockslib/Analog to Digital Converter | R2026b+ | Sample analog sensor voltages and convert them to digital values for processing on the STM32 |

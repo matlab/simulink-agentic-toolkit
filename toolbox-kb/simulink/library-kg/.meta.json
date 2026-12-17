@@ -188,10 +188,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "dashboard",
-      "hash": "363c64f668020104ea8e6d68501633429821591ddb2e77dfac0d4adddffa276e",
+      "hash": "b874b798063ad8d36efc4d71e3bb5230e787a9fcf44a6a68334689c261d04968",
       "fm": {
         "title": "Dashboard",
-        "description": "Interactive dashboard controls and displays (41 blocks)",
+        "description": "Interactive dashboard controls and displays (42 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -450,6 +450,12 @@
           "ref": "simulink/Sinks/Display",
           "since": "R2023a+",
           "intent": "Dashboard display that shows the numeric value of a connected signal — use for live readouts."
+        },
+        {
+          "block": "MultiStateImage",
+          "ref": "simulink_hmi_customizable_blocks/MultiStateImage",
+          "since": "R2026b+",
+          "intent": "Dashboard image that switches among images based on a signal value — use for multi-state visual status."
         }
       ],
       "conflict": []
@@ -1041,10 +1047,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "discrete",
-      "hash": "29039ea07eb3c9def7870fcbd4309fe1de10cc9c441f87c322d2798f134a0a3a",
+      "hash": "6b17f80605fca462082010238e9ef1fc0131c8d0c11c0fa0e53cc86b4540f814",
       "fm": {
         "title": "Discrete",
-        "description": "Discrete-time dynamics, delays, and filters (38 blocks)",
+        "description": "Discrete-time dynamics, delays, and filters (39 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -1285,6 +1291,12 @@
           "ref": "simulink/Sources/Repeating\nSequence\nStair",
           "since": "R2023a+",
           "intent": "Discrete time sequence is output, then repeated."
+        },
+        {
+          "block": "Conditional Hold",
+          "ref": "simulink/Discrete/Conditional Hold",
+          "since": "R2026b+",
+          "intent": "Hold the input signal u based on the hold signal h. - When the hold signal is false (0), the value of the output signal is the same as the current input signal. - When the hold signal is true (1), the block preserves the previously held output value."
         }
       ],
       "conflict": []
@@ -1295,10 +1307,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "logic-bit",
-      "hash": "3b9620ef049c3fbbb5e06c4c7f76a30a10048dcd09fe051f009a7b67d9d043b3",
+      "hash": "c33f6bd917ce206f55958363cfaa34d1b5ad857a51f54b2e8d5c5d09bc3051d4",
       "fm": {
         "title": "Logic bit",
-        "description": "Logical, relational, and bit operations (97 blocks)",
+        "description": "Logical, relational, and bit operations (99 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -1893,6 +1905,18 @@
           "ref": "simulink/User-Defined Functions/Terminate Function",
           "since": "R2023a+",
           "intent": "A subsystem block template containing an event-listener block set to 'Terminate' Event, a state reader and terminator blocks."
+        },
+        {
+          "block": "DateTime Time Standard Converter",
+          "ref": "simulink/DateTime/DateTime Time Standard Converter",
+          "since": "R2026b+",
+          "intent": "Convert a DateTime signal between time standards — use when components expect different time standards"
+        },
+        {
+          "block": "DateTime to Formatted String",
+          "ref": "simulink/DateTime/DateTime to Formatted String",
+          "since": "R2026b+",
+          "intent": "Convert a DateTime signal to a formatted string — use for logging or displaying dates and times"
         }
       ],
       "conflict": []
@@ -3019,10 +3043,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "signal-attributes",
-      "hash": "3ea45290609e257e8c043b0df7121fdfac771490937a7cf62ad32918c7494ae8",
+      "hash": "691124bbd36dcf39d310e8188a165acac6afff3f1c2e9e94a1bd7825f44d3acb",
       "fm": {
         "title": "Signal attributes",
-        "description": "Data type, rate, unit, and attribute handling (31 blocks)",
+        "description": "Data type, rate, unit, and attribute handling (32 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -3221,6 +3245,12 @@
           "ref": "simulink/Sources/Ramp",
           "since": "R2023a+",
           "intent": "Output a ramp signal starting at the specified time."
+        },
+        {
+          "block": "DateTime Data Type Converter",
+          "ref": "simulink/DateTime/DateTime Data Type Converter",
+          "since": "R2026b+",
+          "intent": "Convert the time points or storage data type of a DateTime signal — use to change DateTime precision or representation"
         }
       ],
       "conflict": []
@@ -3231,10 +3261,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "signal-routing",
-      "hash": "f02d7525368abe36637cebb32fc9b49cf5198662163f017adbe46d22d56fe16b",
+      "hash": "9acbd69a4b20a7edfd276ab7f89e26ed0af2460e5281c203578a20cda5db98b6",
       "fm": {
         "title": "Signal routing",
-        "description": "Buses, switches, data stores, and variants (33 blocks)",
+        "description": "Buses, switches, data stores, and variants (34 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -3447,6 +3477,12 @@
           "ref": "simulink/Signal\nRouting/Bus Element Out",
           "since": "R2023a+",
           "intent": "Outport that contributes a signal to a bus at a subsystem boundary — use for cleaner bus-based interfaces."
+        },
+        {
+          "block": "From DateTime",
+          "ref": "simulink/DateTime/From DateTime",
+          "since": "R2026b+",
+          "intent": "Extract the value of a DateTime signal — use to work with the underlying time value in ordinary signal logic"
         }
       ],
       "conflict": []
@@ -3543,10 +3579,10 @@
       "library": "Simulink",
       "kbFolder": "simulink",
       "category": "sources",
-      "hash": "d0e90eb918c1d2eeb937ea6b47069496d07aeb07081961655bc2ab4be9689140",
+      "hash": "6d65718eeac5d1c8a6d94547b99579a3155ad89d04e1c247c757f31091e71ba5",
       "fm": {
         "title": "Sources",
-        "description": "Signal generators, clocks, and constant sources (29 blocks)",
+        "description": "Signal generators, clocks, and constant sources (30 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink",
@@ -3735,6 +3771,12 @@
           "ref": "simulink/Sources/Waveform\nGenerator",
           "since": "R2023a+",
           "intent": "Generate arbitrary waveforms from equations/keywords — use for flexible custom test signals."
+        },
+        {
+          "block": "DateTime Clock",
+          "ref": "simulink/DateTime/DateTime Clock",
+          "since": "R2026b+",
+          "intent": "Output the current simulation calendar date and time as a DateTime signal — use for timestamping or calendar-based logic"
         }
       ],
       "conflict": []
@@ -3957,8 +3999,40 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "datetime",
+      "kind": "toolbox",
+      "library": "Simulink",
+      "kbFolder": "simulink",
+      "category": "datetime",
+      "hash": "16fb16f46c8770ec247628354e3afc9f7b4d7712adb406785972ab32cd1aede2",
+      "fm": {
+        "title": "Datetime",
+        "description": "Blocks for Datetime (2 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "simulink"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "DateTime to Calendar Time",
+          "ref": "simulink/DateTime/DateTime to Calendar Time",
+          "since": "R2026b+",
+          "intent": "Convert a DateTime signal to calendar time format — use for date and time-of-day logic"
+        },
+        {
+          "block": "To DateTime",
+          "ref": "simulink/DateTime/To DateTime",
+          "since": "R2026b+",
+          "intent": "Convert a time value into a DateTime signal — use to create DateTime signals for the other DateTime blocks"
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:29",
-  "generatedAtDatenum": 740309.99547468754
+  "generatedAt": "2026-12-14T01:03:06",
+  "generatedAtDatenum": 740330.04382907413
 }

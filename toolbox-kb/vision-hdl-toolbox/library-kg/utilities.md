@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Utilities
-description: "Pixel-stream control, buffering, and timing helpers (8 blocks)"
+description: "Pixel-stream control, buffering, and timing helpers (14 blocks)"
 tags: [toolbox-kb, vision-hdl-toolbox, utilities, line buffer, counter, control bus, aligner, roi, timing]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Vision HDL Toolbox
 kb_folder: vision-hdl-toolbox
 category: utilities
-block_count: 8
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:34Z" }
+block_count: 14
+generated: { by: satk-toolbox-build/1, at: "2026-12-14T12:55:53Z" }
 ---
 
 # Utilities
@@ -29,3 +29,9 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:34Z" }
 | ROI Selector | visionhdlutilities/ROI Selector | R2023a+ | Extract one or more rectangular regions of interest from a pixel stream — use to process only part of a frame in hardware. |
 | Pixel Control Bus Creator | visionhdlutilities/Pixel Control Bus Creator | R2023a+ | Creates a pixelcontrol bus. The block has 5 input ports: hStart - First pixel in a horizontal line of a frame hEnd - Last pixel in a horizontal line of a frame vStart - First pixel in the first (top) line of a frame vEnd - Last pixel in the last (bottom) line of a frame valid - Valid pixel indicator |
 | Pixel Stream FIFO | visionhdlutilities/Pixel Stream FIFO | R2023a+ | Buffer bursts of pixels into a contiguous stream |
+| FIL Frame To Pixels | visionhdlio/FIL Frame To Pixels | R2023a+ | Convert full-frame video to pixel stream for FPGA-in-the-loop. |
+| FIL Pixels To Frame | visionhdlio/FIL Pixels To Frame | R2023a+ | Convert pixel stream from FPGA-in-the-loop to full-frame video. |
+| Frame To Pixels | visionhdlio/Frame To Pixels | R2023a+ | Converts a full frame image to pixel stream. |
+| From pixelcontrol | visionhdlio/From pixelcontrol | R2026b+ | Convert a pixelcontrol bus to AXI-Stream control signals — use to interface a pixel stream with AXI-Stream hardware. |
+| Pixels To Frame | visionhdlio/Pixels To Frame | R2023a+ | Converts pixel stream to frame. |
+| To pixelcontrol | visionhdlio/To pixelcontrol | R2026b+ | Convert AXI4-Stream control signals to a pixelcontrol bus — use to bring AXI4-Stream video into Vision HDL blocks. |

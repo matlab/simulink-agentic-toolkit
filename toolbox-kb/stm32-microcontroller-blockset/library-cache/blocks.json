@@ -1,7 +1,7 @@
 {
   "libraryName": "STM32 Microcontroller Blockset",
   "generatedAt": "2026-08-19T14:31:08",
-  "blockCount": 414,
+  "blockCount": 448,
   "blocks": [
     {
       "name": "UART/USART Read",
@@ -3727,6 +3727,312 @@
       "description": "",
       "category": "",
       "maskType": "",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Analog to Digital Converter",
+      "referenceBlock": "stm32h7rsxxblockslib/Analog to Digital Converter",
+      "blockType": "stm32cube.blocks.AnalogInput",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "CORDIC co-processor",
+      "referenceBlock": "stm32h7rsxxblockslib/CORDIC co-processor",
+      "blockType": "stm32cube.blocks.CORDICDriver",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Digital Port Read",
+      "referenceBlock": "stm32h7rsxxblockslib/Digital Port Read",
+      "blockType": "stm32cube.blocks.DigitalPortRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Digital Port Write",
+      "referenceBlock": "stm32h7rsxxblockslib/Digital Port Write",
+      "blockType": "stm32cube.blocks.DigitalPortWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Encoder",
+      "referenceBlock": "stm32h7rsxxblockslib/Encoder",
+      "blockType": "stm32cube.blocks.EncoderBlock",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FDCAN Read",
+      "referenceBlock": "stm32h7rsxxblockslib/FDCAN Read",
+      "blockType": "stm32cube.blocks.FDCANRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FDCAN Write",
+      "referenceBlock": "stm32h7rsxxblockslib/FDCAN Write",
+      "blockType": "stm32cube.blocks.FDCANWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Read",
+      "referenceBlock": "stm32h7rsxxblockslib/I2C Controller Read",
+      "blockType": "stm32cube.blocks.I2CControllerRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Write",
+      "referenceBlock": "stm32h7rsxxblockslib/I2C Controller Write",
+      "blockType": "stm32cube.blocks.I2CControllerWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "PWM Output",
+      "referenceBlock": "stm32h7rsxxblockslib/PWM Output",
+      "blockType": "stm32cube.blocks.PWMOutput",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "SPI Controller Transfer",
+      "referenceBlock": "stm32h7rsxxblockslib/SPI Controller Transfer",
+      "blockType": "stm32cube.blocks.SPIControllerTransfer",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "SPI Receive",
+      "referenceBlock": "stm32h7rsxxblockslib/SPI Receive",
+      "blockType": "stm32cube.blocks.SPIControllerReceive",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "SPI Transmit",
+      "referenceBlock": "stm32h7rsxxblockslib/SPI Transmit",
+      "blockType": "stm32cube.blocks.SPIControllerTransmit",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Timer",
+      "referenceBlock": "stm32h7rsxxblockslib/Timer",
+      "blockType": "stm32cube.blocks.TimerBlock",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Timer Capture",
+      "referenceBlock": "stm32h7rsxxblockslib/Timer Capture",
+      "blockType": "stm32cube.blocks.TimerCapture",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Hardware Interrupt",
+      "referenceBlock": "stm32h7rsxxblockslib/Hardware Interrupt",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32cube.blocks.HardwareInterrupt",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Digital Port Read",
+      "referenceBlock": "stm32n6xxblockslib/Digital Port Read",
+      "blockType": "stm32cube.blocks.DigitalPortRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Digital Port Write",
+      "referenceBlock": "stm32n6xxblockslib/Digital Port Write",
+      "blockType": "stm32cube.blocks.DigitalPortWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FDCAN Read",
+      "referenceBlock": "stm32n6xxblockslib/FDCAN Read",
+      "blockType": "stm32cube.blocks.FDCANRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "FDCAN Write",
+      "referenceBlock": "stm32n6xxblockslib/FDCAN Write",
+      "blockType": "stm32cube.blocks.FDCANWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Read",
+      "referenceBlock": "stm32n6xxblockslib/I2C Controller Read",
+      "blockType": "stm32cube.blocks.I2CControllerRead",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "I2C Controller Write",
+      "referenceBlock": "stm32n6xxblockslib/I2C Controller Write",
+      "blockType": "stm32cube.blocks.I2CControllerWrite",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Hardware Interrupt",
+      "referenceBlock": "stm32n6xxblockslib/Hardware Interrupt",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32cube.blocks.HardwareInterrupt",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Execution Profiler",
+      "referenceBlock": "stmutilitieslib/Execution Profiler",
+      "blockType": "S-Function",
+      "description": "",
+      "category": "",
+      "maskType": "ExecutionProfiler",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "LIS3MDL Magnetometer Sensor",
+      "referenceBlock": "stm32l475vglib/LIS3MDL Magnetometer Sensor",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32l475vgdiscovery.LIS3MDLBlock",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "WiFi TCP Receive",
+      "referenceBlock": "stm32l475vglib/WiFi TCP Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32l475vgdiscovery.WiFiTcpReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "WiFi TCP Send",
+      "referenceBlock": "stm32l475vglib/WiFi TCP Send",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32l475vgdiscovery.WiFiTcpSend",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "CAN Receive",
+      "referenceBlock": "stmnucleof7lib/CAN Receive",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stmmbed.stm32f7.CANReceive",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "CAN Transmit",
+      "referenceBlock": "stmnucleof7lib/CAN Transmit",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stmmbed.stm32f7.CANTransmit",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "Register Read/Write",
+      "referenceBlock": "stmutilitieslib/Register Read//Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32cube.blocks.RegisterRW",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Read",
+      "referenceBlock": "stm32l475vglib/ThingSpeak Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32l475vgdiscovery.ThingSpeakRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Read",
+      "referenceBlock": "stmnucleolib/ThingSpeak Read",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stmmbed.ThingSpeakRead",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Write",
+      "referenceBlock": "stm32l475vglib/ThingSpeak Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stm32l475vgdiscovery.ThingSpeakWrite",
+      "introducedIn": "2026a"
+    },
+    {
+      "name": "ThingSpeak Write",
+      "referenceBlock": "stmnucleolib/ThingSpeak Write",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "stmmbed.ThingSpeakWrite",
       "introducedIn": "2026a"
     }
   ],

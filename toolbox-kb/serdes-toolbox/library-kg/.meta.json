@@ -6,10 +6,10 @@
       "library": "SerDes Toolbox",
       "kbFolder": "serdes-toolbox",
       "category": "serdes-datapath",
-      "hash": "f8b516773e9561c668c4537c7b168f035763fbcb8f966cee77b5a651ee4b40a8",
+      "hash": "beba5cba9cc402c1a249781e287987b271e64c0e875e97a821aec33e301f653d",
       "fm": {
         "title": "Serdes datapath",
-        "description": "High-speed serial link transmitter and receiver datapath blocks (7 blocks)",
+        "description": "High-speed serial link transmitter and receiver datapath blocks (16 blocks)",
         "tags": [
           "toolbox-kb",
           "serdes-toolbox",
@@ -63,11 +63,115 @@
           "ref": "serdesTopLevel/Datapath Blocks/Variable Gain Amplifier",
           "since": "R2023a+",
           "intent": "Amplify a signal with programmable gain — use for modeling adjustable-gain receiver stages that adapt to different channel loss conditions"
+        },
+        {
+          "block": "CDR",
+          "ref": "serdesDatapath/CDR",
+          "since": "R2023a+",
+          "intent": "Model a clock data recovery circuit that provides clock sampling times and estimates received data symbols."
+        },
+        {
+          "block": "CTLE",
+          "ref": "serdesDatapath/CTLE",
+          "since": "R2023a+",
+          "intent": "Apply a continuous time linear equalizer peaking filter to reduce distortions from lossy channels in a SerDes receiver."
+        },
+        {
+          "block": "DFECDR",
+          "ref": "serdesDatapath/DFECDR",
+          "since": "R2023a+",
+          "intent": "Equalize post-cursor intersymbol interference with an adaptive decision feedback equalizer driven by integrated clock data recovery."
+        },
+        {
+          "block": "DFEClkFwd",
+          "ref": "serdesDatapath/DFEClkFwd",
+          "since": "R2023b+",
+          "intent": "Enable clock forwarding with a programmable DFE in the receiver AMI model, using CDR only when no clock input is used."
+        },
+        {
+          "block": "FFE",
+          "ref": "serdesDatapath/FFE",
+          "since": "R2023a+",
+          "intent": "Apply a symbol-spaced FIR feed-forward equalizer to reduce distortions caused by channel loss impairments."
+        },
+        {
+          "block": "PassThrough",
+          "ref": "serdesDatapath/PassThrough",
+          "since": "R2023a+",
+          "intent": "Pass a baseband signal through unmodified, as a SerDes system placeholder or template for user-authored blocks."
+        },
+        {
+          "block": "SaturatingAmplifier",
+          "ref": "serdesDatapath/SaturatingAmplifier",
+          "since": "R2023a+",
+          "intent": "Model a saturating amplifier that scales the waveform by a soft-clipping or VinVout voltage response."
+        },
+        {
+          "block": "AGC",
+          "ref": "serdesDatapath/AGC",
+          "since": "R2023a+",
+          "intent": "Apply adaptive variable gain to the input waveform to reach a desired RMS output voltage averaged over a specified number of symbols."
+        },
+        {
+          "block": "VGA",
+          "ref": "serdesDatapath/VGA",
+          "since": "R2023a+",
+          "intent": "Model a variable gain amplifier that scales the input waveform amplitude by a user-specified gain in a SerDes datapath."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "serdes-utilities",
+      "kind": "toolbox",
+      "library": "SerDes Toolbox",
+      "kbFolder": "serdes-toolbox",
+      "category": "serdes-utilities",
+      "hash": "cdc777f86cf73dba1c5bb9bbfcf3c4832562bbba0f143fd65691aa49c51217ae",
+      "fm": {
+        "title": "Serdes utilities",
+        "description": "SerDes system setup blocks for stimulus, channel, and IBIS-AMI model generation (4 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "serdes-toolbox",
+          "stimulus",
+          "channel",
+          "ibis-ami",
+          "ami",
+          "prbs",
+          "clock_times"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "AMI",
+          "ref": "serdesUtilities/AMI",
+          "since": "R2023b+",
+          "intent": "Co-design a SerDes architecture with other vendor designs in a SerDes Toolbox model."
+        },
+        {
+          "block": "Analog Channel",
+          "ref": "serdesUtilities/Analog Channel",
+          "since": "R2023a+",
+          "intent": "Construct a channel loss model from a channel loss metric or an impulse response in a SerDes Toolbox model."
+        },
+        {
+          "block": "IBIS-AMI clock_times",
+          "ref": "serdesUtilities/IBIS-AMI clock_times",
+          "since": "R2023a+",
+          "intent": "Output recovered SerDes clock time values from the AMI_GetWave function of a generated IBIS-AMI model."
+        },
+        {
+          "block": "Stimulus",
+          "ref": "serdesUtilities/Stimulus",
+          "since": "R2023a+",
+          "intent": "Set the PRBS pattern and number of symbols to simulate in a SerDes Toolbox model."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:28",
-  "generatedAtDatenum": 740309.99546423613
+  "generatedAt": "2026-12-14T18:54:11",
+  "generatedAtDatenum": 740330.78763568285
 }

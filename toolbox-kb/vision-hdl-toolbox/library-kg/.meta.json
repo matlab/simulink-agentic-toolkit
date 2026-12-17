@@ -318,10 +318,10 @@
       "library": "Vision HDL Toolbox",
       "kbFolder": "vision-hdl-toolbox",
       "category": "utilities",
-      "hash": "ed0ad2be226f32e3747f27707fa7d999f0d1bb7cf970a68bd4997acb63a222a1",
+      "hash": "479661c543735a2247b29b74adfe5343a8dc7b3ebd816d6f6d8c06a2c83b3ed8",
       "fm": {
         "title": "Utilities",
-        "description": "Pixel-stream control, buffering, and timing helpers (8 blocks)",
+        "description": "Pixel-stream control, buffering, and timing helpers (14 blocks)",
         "tags": [
           "toolbox-kb",
           "vision-hdl-toolbox",
@@ -383,11 +383,73 @@
           "ref": "visionhdlutilities/Pixel Stream FIFO",
           "since": "R2023a+",
           "intent": "Buffer bursts of pixels into a contiguous stream"
+        },
+        {
+          "block": "FIL Frame To Pixels",
+          "ref": "visionhdlio/FIL Frame To Pixels",
+          "since": "R2023a+",
+          "intent": "Convert full-frame video to pixel stream for FPGA-in-the-loop."
+        },
+        {
+          "block": "FIL Pixels To Frame",
+          "ref": "visionhdlio/FIL Pixels To Frame",
+          "since": "R2023a+",
+          "intent": "Convert pixel stream from FPGA-in-the-loop to full-frame video."
+        },
+        {
+          "block": "Frame To Pixels",
+          "ref": "visionhdlio/Frame To Pixels",
+          "since": "R2023a+",
+          "intent": "Converts a full frame image to pixel stream."
+        },
+        {
+          "block": "From pixelcontrol",
+          "ref": "visionhdlio/From pixelcontrol",
+          "since": "R2026b+",
+          "intent": "Convert a pixelcontrol bus to AXI-Stream control signals — use to interface a pixel stream with AXI-Stream hardware."
+        },
+        {
+          "block": "Pixels To Frame",
+          "ref": "visionhdlio/Pixels To Frame",
+          "since": "R2023a+",
+          "intent": "Converts pixel stream to frame."
+        },
+        {
+          "block": "To pixelcontrol",
+          "ref": "visionhdlio/To pixelcontrol",
+          "since": "R2026b+",
+          "intent": "Convert AXI4-Stream control signals to a pixelcontrol bus — use to bring AXI4-Stream video into Vision HDL blocks."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "dl-postprocessing",
+      "kind": "toolbox",
+      "library": "Vision HDL Toolbox",
+      "kbFolder": "vision-hdl-toolbox",
+      "category": "dl-postprocessing",
+      "hash": "872036e256ec533a54f6fe59f168afe6069776bf2ae70f7aa3d0e0da46b27b3e",
+      "fm": {
+        "title": "Dl postprocessing",
+        "description": "Blocks for Dl postprocessing (1 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "vision-hdl-toolbox"
+        ],
+        "status": "draft"
+      },
+      "rows": [
+        {
+          "block": "YOLO Postprocessing",
+          "ref": "visionhdldl/YOLO Postprocessing",
+          "since": "R2026b+",
+          "intent": "Calculates bounding boxes and scores using deep learning network output for YOLO3 and YOLOv4 detectors imported from a MAT-file or a MATLAB function."
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:34",
-  "generatedAtDatenum": 740309.99554056709
+  "generatedAt": "2026-12-14T18:25:53",
+  "generatedAtDatenum": 740330.76797596063
 }

@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Serial comm
-description: "SPI, I2C, SCI/UART, and host serial communication (164 blocks)"
+description: "SPI, I2C, SCI/UART, and host serial communication (171 blocks)"
 tags: [toolbox-kb, c2000-microcontroller-blockset, spi, i2c, sci, uart, serial]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: serial-comm
-block_count: 164
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 171
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:02Z" }
 ---
 
 # Serial comm
@@ -185,3 +185,10 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | Serial Configuration | c2000lib/Test Bench Blocks/Serial Configuration | R2023a+ | Configure serial port settings (baud, parity, data bits) for host communication — use to set up a serial link before send/receive. |
 | Serial Receive | c2000lib/Test Bench Blocks/Serial Receive | R2023a+ | Receive data over the host serial port — use to read data from the connected host PC. |
 | Serial Send | c2000lib/Test Bench Blocks/Serial Send | R2023a+ | Send data over the host serial port — use to stream data to the connected host PC. |
+| I2C Receive | c28E12xlib/I2C Receive | R2026b+ | Read data from a device on the I2C bus — use to acquire data from I2C sensors or peripherals. |
+| I2C Transmit | c28E12xlib/I2C Transmit | R2026b+ | Write data to a device on the I2C bus — use to configure or send data to I2C peripherals. |
+| SCI Receive | c28E12xlib/SCI Receive | R2026b+ | Receive serial data over the SCI (UART) port — use to read data from a host or serial device. |
+| SCI Transmit | c28E12xlib/SCI Transmit | R2026b+ | Send serial data over the SCI (UART) port — use to transmit data to a host or serial device. |
+| SPI Controller Transfer | c28E12xlib/SPI Controller Transfer | R2026b+ | Perform a full-duplex SPI transfer as controller (master) — use to exchange data with an SPI peripheral in one transaction. |
+| SPI Receive | c28E12xlib/SPI Receive | R2026b+ | Read data received over the SPI bus — use to acquire data from SPI peripherals. |
+| SPI Transmit | c28E12xlib/SPI Transmit | R2026b+ | Send data over the SPI bus — use to write to SPI peripherals. |

@@ -1,7 +1,7 @@
 {
   "libraryName": "Aerospace Blockset",
   "generatedAt": "2026-08-17T12:07:54",
-  "blockCount": 222,
+  "blockCount": 226,
   "blocks": [
     {
       "name": "Linear Second-Order Actuator",
@@ -2000,6 +2000,42 @@
       "category": "",
       "maskType": "Velocity Conversion",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "Kinematic Aerospace Actor",
+      "referenceBlock": "aerolibactor/Kinematic Aerospace Actor",
+      "blockType": "KinematicBlock",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Rigid Blade (Flap and Lag)",
+      "referenceBlock": "aerolibbladecomp/Rigid Blade (Flap and Lag)",
+      "blockType": "RigidBladeFlapLag",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Blade Element Theory",
+      "referenceBlock": "aerolibrotordyn/Blade Element Theory",
+      "blockType": "BladeElementTheory",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Central Body Coordinate Transform",
+      "referenceBlock": "aerolibsatdyn/Central Body Coordinate Transform",
+      "blockType": "CentralBodyCoordTransform",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-24T14:21:53",

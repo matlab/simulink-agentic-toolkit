@@ -28,14 +28,18 @@ Run this in MATLAB:
 satk_doctor
 ```
 
-`satk_doctor` prints a health check and returns the results as YAML. It checks what only MATLAB can see and reports:
+`satk_doctor` prints a health check and returns the results as YAML. It reports:
 
 - The folder that the toolkit's MATLAB tools run from
+- The installed toolkit release and tools version
+- The location and version of the MCP server binary
 - Files remaining from a previous `setupAgenticToolkit` installation
 - MATLAB path configuration, including missing tools, packages, or path conflicts
 - MATLAB MCP Server Toolbox installation and MATLAB session sharing status
 
-To check installed toolkit versions, configured agents, and the MCP server, run the installer's `status` command in a terminal, from the folder where you downloaded the installer:
+The versions and the binary location also appear in the `versions:` block of the YAML result. `satk_doctor` also works if you installed with a custom application data folder (`--app-data`). It also warns if the installer did not install the toolkit into the MATLAB you are running, or if the tools on the path are not the installed toolbox. To install into a specific MATLAB, run `agentic-toolkit-installer install` with `--matlab-root`.
+
+To check installed skills and configured agents, run the installer's `status` command in a terminal, from the folder where you downloaded the installer:
 
 ```
 ./agentic-toolkit-installer status        # Linux and macOS

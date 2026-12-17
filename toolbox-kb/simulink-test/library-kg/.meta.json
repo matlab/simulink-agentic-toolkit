@@ -140,8 +140,45 @@
         }
       ],
       "conflict": []
+    },
+    {
+      "id": "test-sequence-assessment",
+      "kind": "toolbox",
+      "library": "Simulink Test",
+      "kbFolder": "simulink-test",
+      "category": "test-sequence-assessment",
+      "hash": "2b80e06d3f6f9e4e560be5aa1fd55e021e3f9ce5a64961278a8cd3fef88b5901",
+      "fm": {
+        "title": "Test sequence assessment",
+        "description": "Author test scenarios and assessments for a system under test with step-based logic (2 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "simulink-test",
+          "test sequence",
+          "test assessment",
+          "scenario",
+          "verify",
+          "harness"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Test Assessment",
+          "ref": "sltestlib/Test Assessment",
+          "since": "R2023a+",
+          "intent": "Assess and verify the behavior of a system under test during simulation."
+        },
+        {
+          "block": "Test Sequence",
+          "ref": "sltestlib/Test Sequence",
+          "since": "R2023a+",
+          "intent": "Create simulation test scenarios that drive inputs, function calls, and assessments for a system under test."
+        }
+      ],
+      "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:36",
-  "generatedAtDatenum": 740309.9955628356
+  "generatedAt": "2026-12-14T18:25:51",
+  "generatedAtDatenum": 740330.7679582407
 }

@@ -1,7 +1,7 @@
 {
   "libraryName": "Control System Toolbox",
   "generatedAt": "2026-09-28T19:13:54",
-  "blockCount": 24,
+  "blockCount": 25,
   "blocks": [
     {
       "name": "LTI System",
@@ -289,6 +289,18 @@
       "maskDescription": "",
       "pathCategory": "State Estimation",
       "metadataQuality": "medium",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Recursive Least Squares Estimator",
+      "referenceBlock": "ctrlSharedLib/Recursive Least Squares Estimator",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "idEstimatorsRLS",
+      "maskDescription": "Solve the linear least squares regression problem.",
+      "pathCategory": "",
+      "metadataQuality": "high",
       "introducedIn": "2023a"
     }
   ],

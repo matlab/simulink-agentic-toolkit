@@ -1,7 +1,7 @@
 {
   "libraryName": "Fixed-Point Designer HDL Support",
   "generatedAt": "2026-08-19T14:30:55",
-  "blockCount": 42,
+  "blockCount": 52,
   "blocks": [
     {
       "name": "Euler to NED Transformation HDL Optimized",
@@ -380,6 +380,96 @@
       "category": "",
       "maskType": "",
       "introducedIn": "2024a"
+    },
+    {
+      "name": "Extract MSB",
+      "referenceBlock": "embeddedMatrixLib/Logic and Bit Operations/Extract MSB",
+      "blockType": "ExtractMSB",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Exp HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Exp HDL Optimized",
+      "blockType": "ExpHDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Log10 HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Log10 HDL Optimized",
+      "blockType": "Log10HDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Log2 HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Log2 HDL Optimized",
+      "blockType": "Log2HDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Logarithm HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Logarithm HDL Optimized",
+      "blockType": "LogarithmHDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Natural Logarithm HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Natural Logarithm HDL Optimized",
+      "blockType": "NaturalLogarithmHDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Pow10 HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Pow10 HDL Optimized",
+      "blockType": "Pow10HDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Pow2 HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Pow2 HDL Optimized",
+      "blockType": "Pow2HDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Power HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Power HDL Optimized",
+      "blockType": "PowerHDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "Real Reciprocal Square Root HDL Optimized",
+      "referenceBlock": "embeddedMatrixLib/Math Operations/Real Reciprocal Square Root HDL Optimized",
+      "blockType": "RealReciprocalSquareRootHDLOptimized",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2026b"
     }
   ],
   "annotatedAt": "2026-08-20T01:00:10",

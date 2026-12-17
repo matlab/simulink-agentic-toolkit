@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Library
-description: Library entry points and device families (31 blocks)
+description: Library entry points and device families (32 blocks)
 tags: [toolbox-kb, c2000-microcontroller-blockset, library, blockset, device, family]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: C2000 Microcontroller Blockset
 kb_folder: c2000-microcontroller-blockset
 category: library
-block_count: 31
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
+block_count: 32
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:01Z" }
 ---
 
 # Library
@@ -52,3 +52,4 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:15Z" }
 | F29H85x | c29H85xlib/F29H85x | R2025a+ | Library of peripheral blocks for the F29H85x device family — browse here for that MCU's supported blocks. |
 | Blockset Name2 | c2000optimizedblks/Blockset Name2 | R2023a+ | Top-level entry point for the C2000 Microcontroller Blockset library — browse here to find peripheral, scheduling, and communication blocks. |
 | Blockset Name2 | tiiqmathlib/Blockset Name2 | R2023a+ | Top-level entry point for the C2000 Microcontroller Blockset library — browse here to find peripheral, scheduling, and communication blocks. |
+| Blockset Name2 | c28E12xlib/Blockset Name2 | R2026b+ | Top-level entry point for the C2000 Microcontroller Blockset library — browse here to find peripheral, scheduling, and communication blocks. |

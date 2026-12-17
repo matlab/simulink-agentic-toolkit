@@ -1,7 +1,7 @@
 {
   "libraryName": "Statistics and Machine Learning Toolbox",
   "generatedAt": "2026-09-28T19:20:58",
-  "blockCount": 37,
+  "blockCount": 39,
   "blocks": [
     {
       "name": "Isolation Forest Anomaly Detector",
@@ -446,6 +446,30 @@
       "pathCategory": "Regression",
       "metadataQuality": "high",
       "introducedIn": "2023a"
+    },
+    {
+      "name": "ClassificationXGBoost Predict",
+      "referenceBlock": "statsLibrary/Classification/ClassificationXGBoost Predict",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "ClassificationXGBoost Predict",
+      "maskDescription": "Classify observations using classification XGBoost models",
+      "pathCategory": "Classification",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
+    },
+    {
+      "name": "RegressionXGBoost Predict",
+      "referenceBlock": "statsLibrary/Regression/RegressionXGBoost Predict",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "RegressionXGBoost Predict",
+      "maskDescription": "Predict responses using regression XGBoost models",
+      "pathCategory": "Regression",
+      "metadataQuality": "high",
+      "introducedIn": "2026b"
     }
   ],
   "releasesScanned": [

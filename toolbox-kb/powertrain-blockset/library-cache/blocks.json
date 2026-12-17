@@ -1,7 +1,7 @@
 {
   "libraryName": "Powertrain Blockset",
   "generatedAt": "2026-09-28T19:17:56",
-  "blockCount": 63,
+  "blockCount": 64,
   "blocks": [
     {
       "name": "Gearbox",
@@ -757,6 +757,18 @@
       "maskDescription": "",
       "pathCategory": "Vehicle Scenario Builder",
       "metadataQuality": "medium",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Longitudinal Wheel",
+      "referenceBlock": "autolibshared/Longitudinal Wheel",
+      "blockType": "SubSystem",
+      "description": "",
+      "category": "",
+      "maskType": "Longitudinal Wheel",
+      "maskDescription": "Represents the longitudinal behavior of a tire characterized by the tire Magic Formula or mapped data. Block includes options for the rolling resistance and brakes.",
+      "pathCategory": "",
+      "metadataQuality": "high",
       "introducedIn": "2023a"
     }
   ],

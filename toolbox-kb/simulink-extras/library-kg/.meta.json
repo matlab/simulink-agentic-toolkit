@@ -219,10 +219,10 @@
       "library": "Simulink Extras",
       "kbFolder": "simulink-extras",
       "category": "linearization-utilities",
-      "hash": "a881d81ebb8b1e17410da124a380d0491a5cab91c3493a33ec75733d419abaa9",
+      "hash": "8afe91d8d2e8cb6d4a9e40307b431447bee1535e08a979f088b3b9b421de561f",
       "fm": {
         "title": "Linearization utilities",
-        "description": "Blocks for linearization and steady-state detection (3 blocks)",
+        "description": "Blocks for linearization and steady-state detection (4 blocks)",
         "tags": [
           "toolbox-kb",
           "simulink-extras",
@@ -252,6 +252,12 @@
           "ref": "simulink_extras/Linearization/Switched transport delay for linearization",
           "since": "R2023a+",
           "intent": "Transport delay that switches for linearization — use when standard transport delay causes issues during trim or linearization"
+        },
+        {
+          "block": "Steady State Detection",
+          "ref": "simulink_extras/Steady State/Steady State Detection",
+          "since": "R2026b+",
+          "intent": "Detect when a system reaches steady state during simulation — use for triggering measurements or stopping once signals settle"
         }
       ],
       "conflict": []
@@ -330,6 +336,6 @@
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:31",
-  "generatedAtDatenum": 740309.9955067361
+  "generatedAt": "2026-12-14T01:03:07",
+  "generatedAtDatenum": 740330.04383718746
 }

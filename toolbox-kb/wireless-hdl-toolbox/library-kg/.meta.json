@@ -6,10 +6,10 @@
       "library": "Wireless HDL Toolbox",
       "kbFolder": "wireless-hdl-toolbox",
       "category": "wireless-hdl",
-      "hash": "9d4ffb50811e1475864971d4bec43c9aa1eb2f039312d994f269fdfd82f8c53d",
+      "hash": "2dffe63a3c59b847924b7218d678096143c593a367f8b68279535fbdc43b86e1",
       "fm": {
         "title": "Wireless hdl",
-        "description": "HDL-optimized wireless communication building blocks for FPGA (3 blocks)",
+        "description": "HDL-optimized wireless communication building blocks for FPGA (58 blocks)",
         "tags": [
           "toolbox-kb",
           "wireless-hdl-toolbox",
@@ -39,11 +39,373 @@
           "ref": "whdllib/Utilities",
           "since": "R2023a+",
           "intent": "HDL-optimized utility blocks for wireless designs — use for signal conditioning, buffering, or format conversion in FPGA wireless implementations"
+        },
+        {
+          "block": "CCSDS LDPC Decoder",
+          "ref": "whdledac/CCSDS LDPC Decoder",
+          "since": "R2023a+",
+          "intent": "Decode LDPC code per the CCSDS Telemetry standard using layered belief propagation — use for HDL channel decoding in CCSDS receivers."
+        },
+        {
+          "block": "CCSDS LDPC Encoder",
+          "ref": "whdledac/CCSDS LDPC Encoder",
+          "since": "R2025a+",
+          "intent": "Encode data with LDPC code according to the CCSDS Telemetry standard — use for HDL channel coding in CCSDS transmitters."
+        },
+        {
+          "block": "CCSDS RS Decoder",
+          "ref": "whdledac/CCSDS RS Decoder",
+          "since": "R2023a+",
+          "intent": "Decode and recover a message from a Reed-Solomon (RS) codeword according to the CCSDS standard in HDL designs."
+        },
+        {
+          "block": "CCSDS RS Encoder",
+          "ref": "whdledac/CCSDS RS Encoder",
+          "since": "R2023a+",
+          "intent": "Encode a message into a Reed-Solomon (RS) codeword according to the CCSDS standard in HDL designs."
+        },
+        {
+          "block": "Depuncturer",
+          "ref": "whdledac/Depuncturer",
+          "since": "R2023a+",
+          "intent": "Depuncture data according to a puncture vector, reversing the puncturing scheme to prepare data for HDL decoding."
+        },
+        {
+          "block": "DVB-S2 BCH Decoder",
+          "ref": "whdledac/DVB-S2 BCH Decoder",
+          "since": "R2023a+",
+          "intent": "Decode and recover a message from a BCH codeword according to the DVB-S2 standard in HDL receivers."
+        },
+        {
+          "block": "DVB-S2 LDPC Decoder",
+          "ref": "whdledac/DVB-S2 LDPC Decoder",
+          "since": "R2023a+",
+          "intent": "Decode LDPC code per the DVB-S2 standard using layered belief propagation with min-sum or normalized min-sum approximation in HDL."
+        },
+        {
+          "block": "DVB-S2 Symbol Demodulator",
+          "ref": "whdlmod/DVB-S2 Symbol Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate complex constellation symbols to LLR values or data bits according to the DVB-S2 standard in HDL receivers."
+        },
+        {
+          "block": "DVB-S2 Symbol Modulator",
+          "ref": "whdlmod/DVB-S2 Symbol Modulator",
+          "since": "R2023a+",
+          "intent": "Modulate data bits to complex constellation symbols according to the DVB-S2 standard in HDL transmitters."
+        },
+        {
+          "block": "DVB-S2X BCH Decoder",
+          "ref": "whdledac/DVB-S2X BCH Decoder",
+          "since": "R2026b+",
+          "intent": "Decode and recover a message from a BCH codeword according to the DVB-S2X standard in HDL receivers."
+        },
+        {
+          "block": "DVB-S2X LDPC Decoder",
+          "ref": "whdledac/DVB-S2X LDPC Decoder",
+          "since": "R2026b+",
+          "intent": "Decode LDPC code per the DVB-S2X standard using layered belief propagation with min-sum or normalized min-sum approximation in HDL."
+        },
+        {
+          "block": "FFT 1536",
+          "ref": "whdlmod/FFT 1536",
+          "since": "R2023a+",
+          "intent": "Compute a 1536-point FFT of complex or real input — use for the LTE 15 MHz transmission bandwidth in HDL designs."
+        },
+        {
+          "block": "FIL Frame To Samples",
+          "ref": "whdlio/FIL Frame To Samples",
+          "since": "R2023a+",
+          "intent": "Convert frame-based data to a sample stream for FPGA-in-the-loop, selecting consecutive or interleaved samples from the frame."
+        },
+        {
+          "block": "FIL Samples To Frame",
+          "ref": "whdlio/FIL Samples To Frame",
+          "since": "R2023a+",
+          "intent": "Convert a sample stream from FPGA-in-the-loop back to frame-based data for frame-based testbench processing."
+        },
+        {
+          "block": "Frame To Samples",
+          "ref": "whdlio/Frame To Samples",
+          "since": "R2023a+",
+          "intent": "Convert frame-based data to a sample stream, selecting consecutive or interleaved samples — use to feed HDL wireless blocks."
+        },
+        {
+          "block": "GMSK Demodulator",
+          "ref": "whdlmod/GMSK Demodulator",
+          "since": "R2026a+",
+          "intent": "Demodulate Gaussian minimum shift keying (GMSK) modulated symbols to LLR values or bits in HDL receivers."
+        },
+        {
+          "block": "GMSK Modulator",
+          "ref": "whdlmod/GMSK Modulator",
+          "since": "R2024a+",
+          "intent": "Modulate data bits using the Gaussian minimum shift keying (GMSK) method in HDL transmitters."
+        },
+        {
+          "block": "LTE Convolutional Decoder",
+          "ref": "whdledac/LTE Convolutional Decoder",
+          "since": "R2023a+",
+          "intent": "Decode LTE tail-biting convolutionally encoded data using a wrap-around Viterbi algorithm, with hard or soft decision inputs, in HDL."
+        },
+        {
+          "block": "LTE Convolutional Encoder",
+          "ref": "whdledac/LTE Convolutional Encoder",
+          "since": "R2023a+",
+          "intent": "Encode binary samples with the LTE tail-biting convolutional code (rate 1/3, constraint length 7) in HDL designs."
+        },
+        {
+          "block": "LTE CRC Decoder",
+          "ref": "whdledac/LTE CRC Decoder",
+          "since": "R2023a+",
+          "intent": "Detect errors in LTE input data using a CRC checksum in HDL receivers."
+        },
+        {
+          "block": "LTE CRC Encoder",
+          "ref": "whdledac/LTE CRC Encoder",
+          "since": "R2023a+",
+          "intent": "Generate LTE CRC code bits and append them to the input data stream in HDL transmitters."
+        },
+        {
+          "block": "LTE Gold Sequence Generator",
+          "ref": "whdlutilities/LTE Gold Sequence Generator",
+          "since": "R2023a+",
+          "intent": "Generate an LTE Gold sequence in HDL designs."
+        },
+        {
+          "block": "LTE OFDM Demodulator",
+          "ref": "whdlmod/LTE OFDM Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate time-domain OFDM samples and return the LTE resource grid data in HDL receivers."
+        },
+        {
+          "block": "LTE OFDM Modulator",
+          "ref": "whdlmod/LTE OFDM Modulator",
+          "since": "R2023a+",
+          "intent": "Modulate LTE resource grid data and return a time-domain OFDM signal in HDL transmitters."
+        },
+        {
+          "block": "LTE Symbol Demodulator",
+          "ref": "whdlmod/LTE Symbol Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate complex LTE constellation symbols to data bits or LLR values in HDL receivers."
+        },
+        {
+          "block": "LTE Symbol Modulator",
+          "ref": "whdlmod/LTE Symbol Modulator",
+          "since": "R2023a+",
+          "intent": "Modulate data bits to complex LTE data symbols in HDL transmitters."
+        },
+        {
+          "block": "LTE Turbo Decoder",
+          "ref": "whdledac/LTE Turbo Decoder",
+          "since": "R2023a+",
+          "intent": "Decode turbo-encoded samples according to the LTE standard in HDL receivers."
+        },
+        {
+          "block": "LTE Turbo Encoder",
+          "ref": "whdledac/LTE Turbo Encoder",
+          "since": "R2023a+",
+          "intent": "Encode binary samples using the LTE turbo algorithm in HDL transmitters."
+        },
+        {
+          "block": "NR CRC Decoder",
+          "ref": "whdledac/NR CRC Decoder",
+          "since": "R2023a+",
+          "intent": "Detect errors in 5G NR input data using CRC in HDL receivers."
+        },
+        {
+          "block": "NR CRC Encoder",
+          "ref": "whdledac/NR CRC Encoder",
+          "since": "R2023a+",
+          "intent": "Generate 5G NR CRC code bits and append them to the input data in HDL transmitters."
+        },
+        {
+          "block": "NR LDPC Decoder",
+          "ref": "whdledac/NR LDPC Decoder",
+          "since": "R2023a+",
+          "intent": "Decode LDPC code per the 5G NR standard using layered belief propagation with min-sum or normalized min-sum approximation in HDL."
+        },
+        {
+          "block": "NR LDPC Encoder",
+          "ref": "whdledac/NR LDPC Encoder",
+          "since": "R2023a+",
+          "intent": "Perform LDPC encoding according to the 5G NR standard in HDL transmitters."
+        },
+        {
+          "block": "NR Polar Decoder",
+          "ref": "whdledac/NR Polar Decoder",
+          "since": "R2023a+",
+          "intent": "Decode polar-encoded samples according to the 5G NR standard in HDL receivers."
+        },
+        {
+          "block": "NR Polar Encoder",
+          "ref": "whdledac/NR Polar Encoder",
+          "since": "R2023a+",
+          "intent": "Perform polar encoding according to the 5G NR standard in HDL transmitters."
+        },
+        {
+          "block": "NR Symbol Demodulator",
+          "ref": "whdlmod/NR Symbol Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate complex NR constellation symbols to data bits or LLR values in HDL receivers."
+        },
+        {
+          "block": "NR Symbol Modulator",
+          "ref": "whdlmod/NR Symbol Modulator",
+          "since": "R2023a+",
+          "intent": "Modulate data bits to complex NR data symbols in HDL transmitters."
+        },
+        {
+          "block": "OFDM Channel Estimator",
+          "ref": "whdlmod/OFDM Channel Estimator",
+          "since": "R2023a+",
+          "intent": "Estimate the channel from input data and reference subcarriers — use for OFDM channel estimation in HDL receivers."
+        },
+        {
+          "block": "Puncturer",
+          "ref": "whdledac/Puncturer",
+          "since": "R2023a+",
+          "intent": "Puncture data according to a specified puncture vector, where 1 keeps data and 0 removes it, in HDL designs."
+        },
+        {
+          "block": "RS Decoder",
+          "ref": "whdledac/RS Decoder",
+          "since": "R2023a+",
+          "intent": "Decode and recover a message from a Reed-Solomon (RS) codeword in HDL receivers."
+        },
+        {
+          "block": "RS Encoder",
+          "ref": "whdledac/RS Encoder",
+          "since": "R2023a+",
+          "intent": "Encode a message to a Reed-Solomon (RS) codeword in HDL transmitters."
+        },
+        {
+          "block": "Sample Control Bus Creator",
+          "ref": "whdlutilities/Sample Control\nBus Creator",
+          "since": "R2023a+",
+          "intent": "Create the sample control signal bus used with Wireless HDL Toolbox blocks."
+        },
+        {
+          "block": "Sample Control Bus Selector",
+          "ref": "whdlutilities/Sample Control\nBus Selector",
+          "since": "R2023a+",
+          "intent": "Select signals from the sample control signal bus used with Wireless HDL Toolbox blocks."
+        },
+        {
+          "block": "Samples To Frame",
+          "ref": "whdlio/Samples To Frame",
+          "since": "R2023a+",
+          "intent": "Convert a sample stream to frame-based data — use to collect HDL wireless block outputs into frames."
+        },
+        {
+          "block": "Symbol Demodulator",
+          "ref": "whdlmod/Symbol Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate complex constellation symbols to LLR values or data bits in HDL wireless receivers."
+        },
+        {
+          "block": "Symbol Modulator",
+          "ref": "whdlmod/Symbol Modulator",
+          "since": "R2025a+",
+          "intent": "Modulate data bits to complex data symbols in HDL wireless transmitters."
+        },
+        {
+          "block": "WGN Generator",
+          "ref": "whdlutilities/WGN Generator",
+          "since": "R2026a+",
+          "intent": "Generate white Gaussian noise samples in HDL designs — use for noise injection or channel modeling."
+        },
+        {
+          "block": "WLAN LDPC Decoder",
+          "ref": "whdledac/WLAN LDPC Decoder",
+          "since": "R2023a+",
+          "intent": "Decode LDPC code per the WLAN standard using layered belief propagation with min-sum or normalized min-sum approximation in HDL."
+        },
+        {
+          "block": "APP Decoder",
+          "ref": "whdledac/APP Decoder",
+          "since": "R2023a+",
+          "intent": "Decode convolutionally coded LLR values using the maximum a-posteriori probability (MAP) algorithm — use for HDL soft-decision channel decoding."
+        },
+        {
+          "block": "Convolutional Encoder",
+          "ref": "whdledac/Convolutional Encoder",
+          "since": "R2023a+",
+          "intent": "Convolutionally encode binary data bits — use for HDL-optimized channel coding in FPGA-based wireless transmitters."
+        },
+        {
+          "block": "LDPC Decoder",
+          "ref": "whdledac/LDPC Decoder",
+          "since": "R2023b+",
+          "intent": "Decode quasi-cyclic LDPC (QC-LDPC) code using layered belief propagation with min-sum or normalized min-sum approximation in HDL designs."
+        },
+        {
+          "block": "LDPC Encoder",
+          "ref": "whdledac/LDPC Encoder",
+          "since": "R2023a+",
+          "intent": "Encode data with quasi-cyclic LDPC (QC-LDPC) code — use for HDL channel coding in FPGA-based wireless transmitters."
+        },
+        {
+          "block": "OFDM Demodulator",
+          "ref": "whdlmod/OFDM Demodulator",
+          "since": "R2023a+",
+          "intent": "Demodulate time-domain OFDM samples and return subcarriers — use for HDL receivers implementing custom communication protocols."
+        },
+        {
+          "block": "OFDM Equalizer",
+          "ref": "whdlmod/OFDM Equalizer",
+          "since": "R2023a+",
+          "intent": "Equalize OFDM data using channel estimate and noise variance with zero forcing (ZF) or MMSE methods in HDL designs."
+        },
+        {
+          "block": "OFDM Modulator",
+          "ref": "whdlmod/OFDM Modulator",
+          "since": "R2023a+",
+          "intent": "Modulate frequency-domain OFDM subcarriers to time-domain samples — use for HDL transmitters implementing custom communication protocols."
+        },
+        {
+          "block": "Viterbi Decoder",
+          "ref": "whdledac/Viterbi Decoder",
+          "since": "R2023a+",
+          "intent": "Decode convolutionally encoded hard or soft-decision data using a RAM-based Viterbi algorithm — use for HDL channel decoding in wireless receivers."
+        }
+      ],
+      "conflict": []
+    },
+    {
+      "id": "uncategorized",
+      "kind": "toolbox",
+      "library": "Wireless HDL Toolbox",
+      "kbFolder": "wireless-hdl-toolbox",
+      "category": "uncategorized",
+      "hash": "5c79cb58c9683a08091e6c2ec0abef21bf84aceee771bb6166f6c63589978471",
+      "fm": {
+        "title": "Uncategorized",
+        "description": "Blocks for Uncategorized (2 blocks)",
+        "tags": [
+          "toolbox-kb",
+          "wireless-hdl-toolbox"
+        ],
+        "status": "stable"
+      },
+      "rows": [
+        {
+          "block": "Frequency Estimator",
+          "ref": "whdlsync/Frequency Estimator",
+          "since": "R2026b+",
+          "intent": "Estimate carrier frequency offset with an open-loop approach — use for frequency synchronization in HDL wireless receivers"
+        },
+        {
+          "block": "Timing Estimator",
+          "ref": "whdlsync/Timing Estimator",
+          "since": "R2026b+",
+          "intent": "Cross-correlate the input with a known reference to estimate signal timing — use for timing synchronization in HDL wireless receivers"
         }
       ],
       "conflict": []
     }
   ],
-  "generatedAt": "2026-11-23T23:53:34",
-  "generatedAtDatenum": 740309.99554207176
+  "generatedAt": "2026-12-14T18:54:13",
+  "generatedAtDatenum": 740330.78765807871
 }

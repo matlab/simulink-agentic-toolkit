@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Logic bit
-description: "Logical, relational, and bit operations (97 blocks)"
+description: "Logical, relational, and bit operations (99 blocks)"
 tags: [toolbox-kb, simulink, logic, relational, bit, and, or, compare]
 status: draft
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: Simulink
 kb_folder: simulink
 category: logic-bit
-block_count: 97
-generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
+block_count: 99
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:06Z" }
 ---
 
 # Logic bit
@@ -118,3 +118,5 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-23T18:23:28Z" }
 | Reset Function | simulink/User-Defined Functions/Reset Function | R2023a+ | A subsystem block template containing an event-listener block set to 'Reset' Event with the 'Event name' parameter set to 'reset', a constant block and a state writer block. |
 | Simulink Function | simulink/User-Defined Functions/Simulink Function | R2023a+ | A subsystem block template configured as a Simulink Function containing a function-call trigger port, input and output argument blocks. |
 | Terminate Function | simulink/User-Defined Functions/Terminate Function | R2023a+ | A subsystem block template containing an event-listener block set to 'Terminate' Event, a state reader and terminator blocks. |
+| DateTime Time Standard Converter | simulink/DateTime/DateTime Time Standard Converter | R2026b+ | Convert a DateTime signal between time standards — use when components expect different time standards |
+| DateTime to Formatted String | simulink/DateTime/DateTime to Formatted String | R2026b+ | Convert a DateTime signal to a formatted string — use for logging or displaying dates and times |

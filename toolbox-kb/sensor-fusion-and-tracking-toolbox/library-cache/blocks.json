@@ -1,7 +1,7 @@
 {
   "libraryName": "Sensor Fusion and Tracking Toolbox",
   "generatedAt": "2026-08-19T14:31:09",
-  "blockCount": 27,
+  "blockCount": 34,
   "blocks": [
     {
       "name": "Global Nearest Neighbor Multi Object Tracker",
@@ -241,6 +241,69 @@
       "name": "Track Concatenation",
       "referenceBlock": "trackingutilitieslib/Track Concatenation",
       "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "AHRS",
+      "referenceBlock": "mspfiltlib/AHRS",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "Complementary Filter",
+      "referenceBlock": "mspfiltlib/Complementary Filter",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "IMU Filter",
+      "referenceBlock": "mspfiltlib/IMU Filter",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023b"
+    },
+    {
+      "name": "ecompass",
+      "referenceBlock": "mspfiltlib/ecompass",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2024a"
+    },
+    {
+      "name": "GPS",
+      "referenceBlock": "mspsensorlib/GPS",
+      "blockType": "fusion.internal.simulink.gpsSensor",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "IMU",
+      "referenceBlock": "mspsensorlib/IMU",
+      "blockType": "MATLABSystem",
+      "description": "",
+      "category": "",
+      "maskType": "",
+      "introducedIn": "2023a"
+    },
+    {
+      "name": "INS",
+      "referenceBlock": "mspsensorlib/INS",
+      "blockType": "fusion.internal.simulink.insSensor",
       "description": "",
       "category": "",
       "maskType": "",

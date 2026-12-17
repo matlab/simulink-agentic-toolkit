@@ -1,7 +1,7 @@
 ---
 type: Simulink Block Category
 title: Timer pwm
-description: "Hardware timer peripherals for timing, PWM generation, input capture, and encoder decoding (61 blocks)"
+description: "Hardware timer peripherals for timing, PWM generation, input capture, and encoder decoding (65 blocks)"
 tags: [toolbox-kb, stm32-microcontroller-blockset, timer, PWM, encoder, capture, pulse]
 status: stable
 sources:
@@ -11,8 +11,8 @@ managed_by: satk
 library: STM32 Microcontroller Blockset
 kb_folder: stm32-microcontroller-blockset
 category: timer-pwm
-block_count: 61
-generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
+block_count: 65
+generated: { by: satk-toolbox-build/1, at: "2026-12-13T19:33:08Z" }
 ---
 
 # Timer pwm
@@ -82,3 +82,7 @@ generated: { by: satk-toolbox-build/1, at: "2026-11-25T09:56:08Z" }
 | PWM Output | stm32nucleodiscoboardslib/MBED Based Sensors/PWM Output | R2026a+ | Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning |
 | PWM Output | stm32nucleodiscoboardslib/STM32F7/PWM Output | R2026a+ | Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning |
 | PWM Output | stm32nucleodiscoboardslib/STM32H7/PWM Output | R2026a+ | Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning |
+| Encoder | stm32h7rsxxblockslib/Encoder | R2026b+ | Read quadrature encoder signals to track rotational position and speed of a motor shaft |
+| PWM Output | stm32h7rsxxblockslib/PWM Output | R2026b+ | Generate a pulse-width modulated signal for motor control, LED dimming, or servo positioning |
+| Timer | stm32h7rsxxblockslib/Timer | R2026b+ | Generate precise time delays or trigger periodic events using a hardware timer on the STM32 |
+| Timer Capture | stm32h7rsxxblockslib/Timer Capture | R2026b+ | Measure the timing of external signal edges for pulse width or frequency measurement |
